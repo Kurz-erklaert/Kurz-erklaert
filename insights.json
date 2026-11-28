@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T17:33:05.188898Z",
+ "abgerufen": "2026-11-28T20:35:44.070883Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 24,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AI5TJaCULNF5BDk2lYTA"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AFMtvYItlprqJLwrGzk9"
  },
  "reels": [
   {
    "id": "18134292916691427",
    "timestamp": "2026-11-28T17:32:37+0000",
    "permalink": "https://www.instagram.com/reel/DgSzEI9hOnh/",
-   "like_count": 0,
+   "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden set",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 116,
+    "reach": 105,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 4236,
+    "ig_reels_video_view_total_time": 449092
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 194,
-    "reach": 186,
+    "views": 206,
+    "reach": 197,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6741,
-    "ig_reels_video_view_total_time": 1280837
+    "ig_reels_avg_watch_time": 6816,
+    "ig_reels_video_view_total_time": 1363272
    }
   },
   {
