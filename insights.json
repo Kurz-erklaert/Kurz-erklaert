@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-11-29T12:44:16.004877Z",
+ "abgerufen": "2026-11-29T17:32:02.539358Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 24,
-  "media_count": 41,
+  "followers_count": 25,
+  "media_count": 42,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,45 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF4bwnm2YC7F3ZbP4ZuO"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUk9bwJWBRGZkglkHu37"
  },
  "reels": [
+  {
+   "id": "18652336210022762",
+   "timestamp": "2026-11-29T17:31:32+0000",
+   "permalink": "https://www.instagram.com/reel/DgVXxReT_Mq/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18125002262330523",
    "timestamp": "2026-11-29T07:05:15+0000",
    "permalink": "https://www.instagram.com/reel/DgUQFtkhLHT/",
-   "like_count": 2,
+   "like_count": 8,
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 400,
-    "reach": 349,
-    "likes": 2,
+    "views": 819,
+    "reach": 675,
+    "likes": 8,
     "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7445,
-    "ig_reels_video_view_total_time": 2591063
+    "shares": 2,
+    "saved": 2,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 7667,
+    "ig_reels_video_view_total_time": 5160438
    }
   },
   {
@@ -195,7 +214,7 @@
    "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
    "insights": {
     "views": 1658,
-    "reach": 1496,
+    "reach": 1497,
     "likes": 15,
     "comments": 0,
     "shares": 1,
@@ -220,8 +239,8 @@
     "shares": 1,
     "saved": 7,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 12461,
-    "ig_reels_video_view_total_time": 15663935
+    "ig_reels_avg_watch_time": 12455,
+    "ig_reels_video_view_total_time": 15669176
    }
   },
   {
