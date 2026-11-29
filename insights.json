@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T20:35:44.070883Z",
+ "abgerufen": "2026-11-29T04:54:16.409934Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 24,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AFMtvYItlprqJLwrGzk9"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXT_FDWUR2Hr3_TeQ3bS"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden set",
    "insights": {
-    "views": 116,
-    "reach": 105,
+    "views": 117,
+    "reach": 106,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 4236,
-    "ig_reels_video_view_total_time": 449092
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 4394,
+    "ig_reels_video_view_total_time": 487808
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 206,
-    "reach": 197,
+    "views": 273,
+    "reach": 259,
     "likes": 3,
     "comments": 0,
-    "shares": 0,
-    "saved": 2,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6816,
-    "ig_reels_video_view_total_time": 1363272
+    "shares": 1,
+    "saved": 4,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 6440,
+    "ig_reels_video_view_total_time": 1693862
    }
   },
   {
@@ -68,8 +68,8 @@
     "shares": 1,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5832,
-    "ig_reels_video_view_total_time": 659115
+    "ig_reels_avg_watch_time": 5794,
+    "ig_reels_video_view_total_time": 660546
    }
   },
   {
@@ -87,8 +87,8 @@
     "shares": 1,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5211,
-    "ig_reels_video_view_total_time": 635769
+    "ig_reels_avg_watch_time": 5181,
+    "ig_reels_video_view_total_time": 637308
    }
   },
   {
@@ -106,8 +106,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4345,
-    "ig_reels_video_view_total_time": 482304
+    "ig_reels_avg_watch_time": 4373,
+    "ig_reels_video_view_total_time": 489832
    }
   },
   {
@@ -125,8 +125,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5756,
-    "ig_reels_video_view_total_time": 690725
+    "ig_reels_avg_watch_time": 5724,
+    "ig_reels_video_view_total_time": 692682
    }
   },
   {
@@ -144,8 +144,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8938,
-    "ig_reels_video_view_total_time": 1153058
+    "ig_reels_avg_watch_time": 8889,
+    "ig_reels_video_view_total_time": 1155684
    }
   },
   {
