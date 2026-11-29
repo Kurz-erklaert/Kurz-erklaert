@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-11-29T04:54:16.409934Z",
+ "abgerufen": "2026-11-29T07:05:40.801838Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 24,
-  "media_count": 40,
+  "media_count": 41,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXT_FDWUR2Hr3_TeQ3bS"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXEXdlc3Ph-5BG49SC5s"
  },
  "reels": [
+  {
+   "id": "18125002262330523",
+   "timestamp": "2026-11-29T07:05:15+0000",
+   "permalink": "https://www.instagram.com/reel/DgUQFtkhLHT/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18134292916691427",
    "timestamp": "2026-11-28T17:32:37+0000",
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 273,
-    "reach": 259,
+    "views": 298,
+    "reach": 270,
     "likes": 3,
     "comments": 0,
     "shares": 1,
     "saved": 4,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6440,
-    "ig_reels_video_view_total_time": 1693862
+    "ig_reels_avg_watch_time": 6299,
+    "ig_reels_video_view_total_time": 1801680
    }
   },
   {
