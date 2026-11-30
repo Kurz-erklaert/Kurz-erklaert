@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-29T20:37:33.393743Z",
+ "abgerufen": "2026-11-30T05:00:22.172165Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 25,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AyudBciX8Dy8yornUTdi"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIEe0BZ2cT9kTKnzTOEE"
  },
  "reels": [
   {
    "id": "18652336210022762",
    "timestamp": "2026-11-29T17:31:32+0000",
    "permalink": "https://www.instagram.com/reel/DgVXxReT_Mq/",
-   "like_count": 4,
+   "like_count": 5,
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 132,
-    "reach": 114,
-    "likes": 4,
+    "views": 179,
+    "reach": 155,
+    "likes": 5,
     "comments": 0,
-    "shares": 1,
+    "shares": 2,
     "saved": 1,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 10887,
-    "ig_reels_video_view_total_time": 1284707
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 9440,
+    "ig_reels_video_view_total_time": 1491531
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1167,
-    "reach": 1024,
+    "views": 1199,
+    "reach": 1061,
     "likes": 12,
     "comments": 0,
-    "shares": 2,
+    "shares": 3,
     "saved": 4,
-    "total_interactions": 18,
-    "ig_reels_avg_watch_time": 7344,
-    "ig_reels_video_view_total_time": 7513102
+    "total_interactions": 19,
+    "ig_reels_avg_watch_time": 7297,
+    "ig_reels_video_view_total_time": 7749757
    }
   },
   {
