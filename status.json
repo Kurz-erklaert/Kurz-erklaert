@@ -1,19 +1,20 @@
 {
- "stand": "2026-11-29T21:42:09+01:00",
+ "stand": "2026-11-30T21:42:48+01:00",
  "ampel": "gruen",
  "hinweise": [
-  "Veröffentlichung im Plan: erwartet 6, veröffentlicht 6.",
-  "Die letzten 20 Workflow-Läufe waren erfolgreich (per GitHub-Connector geprüft); für „Reel veröffentlichen“ und „Kennzahlen abrufen“ gab es geplante Läufe in den letzten 24 Stunden.",
-  "7 alte Reels von Mai 2025 liefern weiter keine Kennzahlen (Code 100, Invalid parameter, Typ OAuthException). Die anderen 35 sind ohne Fehler, daher nicht als Token-Fehler gewertet.",
-  "12 Videos offen, Reichweite 6 Tage. Unter 10 offenen Videos wird die Ampel gelb.",
+  "Veröffentlichung im Plan: erwartet 8, veröffentlicht 8.",
+  "Die letzten 10 Workflow-Läufe waren erfolgreich; geplante Läufe für „Reel veröffentlichen“ und „Kennzahlen abrufen“ gab es in den letzten 24 Stunden.",
+  "Kennzahlen vom 30.11. 20:35 UTC, aktuell. Meta-Token funktioniert (35 Reels ohne Fehler). 7 alte Reels von Mai 2025 liefern weiter keine Kennzahlen (Code 100, Invalid parameter), das ist bekannt und kein Token-Problem.",
+  "Warteschlange: 10 offene Videos, Reichweite 5 Tage. Knapp, aber nicht unter der Warnschwelle von 10 Videos; bald neue Folgen einreihen.",
   "Halde: 8 geprüfte Skripte sind noch nicht produziert.",
-  "Videoprüfung der 3 nächsten Videos ohne Fehler."
+  "ElevenLabs: 11,3 Prozent des Monatskontingents verbraucht, Reset am 21.12.2026.",
+  "Videoprüfung der 3 nächsten Videos (folge12, d2_03_broetchen, folge08) ohne Fehler."
  ],
- "queue_offen": 12,
- "tage_reichweite_queue": 6.0,
- "posted_anzahl": 6,
- "posted_erwartet": 6,
- "letzter_insights_abruf": "2026-11-29T20:37:33.393743Z",
+ "queue_offen": 10,
+ "tage_reichweite_queue": 5.0,
+ "posted_anzahl": 8,
+ "posted_erwartet": 8,
+ "letzter_insights_abruf": "2026-11-30T20:35:53Z",
  "halde": {
   "skript": 0,
   "geprueft": 8,
