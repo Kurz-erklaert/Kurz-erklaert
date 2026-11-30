@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-27",
+ "stand": "2026-11-30",
  "stil": "flat",
  "skripte_pro_lauf": 8,
  "ziel_geprueft_auf_halde": 10,
@@ -11,6 +11,22 @@
   "Energie",
   "Wohnen"
  ],
- "hinweise": "Skript-Autor liest dies vor jedem Lauf. Stand 27.11.: Kein Analystenbericht (claude/auswertung.md fehlt), daher Stil, Hook-Mix und Themen unverändert; stil_test 'laeuft' = keine zusätzlichen 3D-Skripte. Bedarf: Vorrat 17 (17 offene Videos, 0 offene Skripte), Ziel mindestens 20; Verbrauch 14 je Woche, daher skripte_pro_lauf von 7 auf 8 (Maximum).",
- "stil_test": "laeuft"
+ "hinweise": "Skript-Autor liest dies vor jedem Lauf. Stand 30.11. (Analystenbericht vom 30.11.): Stil-Test noch nicht wertbar (0 Reels je Gruppe mit 72 h; Analyst: unentschieden, mehr testen). Mangels Datenlage bleiben stil und stil_test unverändert, also noch keine zusätzlichen 3D-Skripte. Der Stil-Test ist jetzt als aktives Experiment eingetragen; bis 6 je Gruppe fehlen noch 4x 3d und 2x flat-dunkel (veröffentlicht oder eingeplant: 2x 3d, 4x flat-dunkel). Künftige Test-Reels ausgewogen auf 8:00/18:30, Wochentage und Themenschwierigkeit verteilen. Hook-Test nicht belastbar, weiter abwechselnd. Themen gleich gewichtet (zu wenig Reels je Kategorie). Idee laut Analyst: neue Heizen-Folge mit anderem Blickwinkel, wegen 4 Wochen Abstand zum Oberthema frühestens ab 27.12. veröffentlichen (Effekt nicht gesichert). Bedarf: Vorrat 19 (11 offene Videos, 8 geprüfte unproduzierte Skripte), Ziel mindestens 20; skripte_pro_lauf bleibt 8.",
+ "stil_test": "laeuft",
+ "experiment": {
+  "name": "Stil-Test Staffel 2",
+  "variable": "Stil",
+  "gruppen": [
+   "flat",
+   "flat-dunkel",
+   "3d"
+  ],
+  "start": "2026-11-29",
+  "mindest_n": {
+   "tendenz": 6,
+   "entscheidung": 10,
+   "mindestlaufzeit_stunden": 72
+  },
+  "entscheidung_ab": "offen: frühestens bei 10 Reels je verglichener Gruppe mit mindestens 72 Stunden Laufzeit"
+ }
 }
