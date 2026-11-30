@@ -20,3 +20,10 @@ Gilt für Skript-Autor, Faktenprüfer, Manager, Analyst. Verdichtet aus den Skil
 - Mindestens 3 bis 5 Wiederholungen je Gruppe, bevor etwas „Standard" wird. Ein viraler Ausreißer ist keine Strategie.
 - Nachträglich keine Kennzahl wechseln, keine Gruppen umdefinieren, keine Ergebnisse aussuchen.
 - Gewinner in strategie.md festhalten und über Recycling weiterverwenden; Verlierer streichen.
+
+## Konkurrenz-Muster (plan/konkurrenz_ergebnis.json)
+Wöchentlicher Scan (Mo) öffentlicher Konten. Nur zum Lernen von Themen- und Hook-Mustern, nie Texte oder Ideen 1:1 kopieren (Originalität, Urheberrecht).
+- Relevanz: deutschsprachige Konten und kleine/mittlere Größe zählen am meisten; englische/große Kanäle nur für Muster.
+- Kennzahl: engagement_je_1000_follower (Likes + 3×Kommentare je 1000 Follower). Views sind über die API nicht verfügbar.
+- Bewährtes Muster (wiesowerk): "Wer X macht, glaubt Y. Aber …" (Mythos-vs-Fakt) zu Haushaltsthemen (Spülmaschine vs. Handspülen, Strom sparen, Heizung). Als Hook-Kandidat in den 5 Varianten verwenden, wenn der Fakt stimmt.
+- Kommentar-Köder ("Kommentiere X") nicht übernehmen.
