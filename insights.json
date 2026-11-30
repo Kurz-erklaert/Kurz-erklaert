@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-30T07:32:30.576951Z",
+ "abgerufen": "2026-11-30T12:53:51.834600Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 25,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_KCJYcexNtR7m6WMCd-"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AW6JfDWATfCO3pAW9DaB"
  },
  "reels": [
   {
    "id": "18145091509614325",
    "timestamp": "2026-11-30T07:32:03+0000",
    "permalink": "https://www.instagram.com/reel/DgW39LkhPC5/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 144,
+    "reach": 132,
+    "likes": 2,
     "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 4961,
+    "ig_reels_video_view_total_time": 669777
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 189,
-    "reach": 167,
+    "views": 207,
+    "reach": 183,
     "likes": 5,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8950,
-    "ig_reels_video_view_total_time": 1530604
+    "ig_reels_avg_watch_time": 8745,
+    "ig_reels_video_view_total_time": 1644121
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1201,
-    "reach": 1065,
+    "views": 1205,
+    "reach": 1067,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7371,
-    "ig_reels_video_view_total_time": 7865129
+    "ig_reels_avg_watch_time": 7409,
+    "ig_reels_video_view_total_time": 7921025
    }
   },
   {
@@ -232,15 +232,15 @@
    "comments_count": 0,
    "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
    "insights": {
-    "views": 1660,
-    "reach": 1498,
+    "views": 1662,
+    "reach": 1500,
     "likes": 15,
     "comments": 0,
     "shares": 1,
     "saved": 6,
     "total_interactions": 22,
-    "ig_reels_avg_watch_time": 13782,
-    "ig_reels_video_view_total_time": 20618167
+    "ig_reels_avg_watch_time": 13767,
+    "ig_reels_video_view_total_time": 20623903
    }
   },
   {
