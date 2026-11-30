@@ -6,7 +6,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge01.jpg",
-    "name": "Schlafträgheit"
+    "name": "Schlafträgheit",
+    "hook": "frage"
   },
   {
     "video": "videos/folge02.mp4",
@@ -15,7 +16,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge02.jpg",
-    "name": "Brot wird hart"
+    "name": "Brot wird hart",
+    "hook": "frage"
   },
   {
     "video": "videos/folge03.mp4",
@@ -24,7 +26,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge03.jpg",
-    "name": "Schwarz vor Augen beim Aufstehen"
+    "name": "Schwarz vor Augen beim Aufstehen",
+    "hook": "frage"
   },
   {
     "video": "videos/folge04.mp4",
@@ -33,7 +36,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge04.jpg",
-    "name": "Zwiebel Tränen"
+    "name": "Zwiebel Tränen",
+    "hook": "frage"
   },
   {
     "video": "videos/s3d_heizung.mp4",
@@ -43,7 +47,8 @@
     "thema": "Heizung entlüften",
     "stil": "3d",
     "cover": "covers/s3d_heizung.jpg",
-    "name": "Heizung entlüften"
+    "name": "Heizung entlüften",
+    "hook": "versprechen"
   },
   {
     "video": "videos/s3d_kocher.mp4",
@@ -53,7 +58,8 @@
     "thema": "Wasserkocher entkalken",
     "stil": "3d",
     "cover": "covers/s3d_kocher.jpg",
-    "name": "Wasserkocher entkalken"
+    "name": "Wasserkocher entkalken",
+    "hook": "versprechen"
   },
   {
     "video": "videos/folge05.mp4",
@@ -62,7 +68,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge05.jpg",
-    "name": "Waschmaschine muffig"
+    "name": "Waschmaschine muffig",
+    "hook": "frage"
   },
   {
     "video": "videos/d2_01_apfel.mp4",
@@ -72,7 +79,8 @@
     "thema": "Apfel braun",
     "stil": "flat-dunkel",
     "cover": "covers/d2_01_apfel.jpg",
-    "name": "Apfel wird braun"
+    "name": "Apfel wird braun",
+    "hook": "fehler"
   },
   {
     "video": "videos/folge12.mp4",
@@ -81,7 +89,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge12.jpg",
-    "name": "Standby Strom"
+    "name": "Standby Strom",
+    "hook": "frage"
   },
   {
     "video": "videos/d2_03_broetchen.mp4",
@@ -91,7 +100,8 @@
     "thema": "Brötchen aufbacken",
     "stil": "flat-dunkel",
     "cover": "covers/d2_03_broetchen.jpg",
-    "name": "Brötchen aufbacken"
+    "name": "Brötchen aufbacken",
+    "hook": "fehler"
   },
   {
     "video": "videos/folge08.mp4",
@@ -100,7 +110,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge08.jpg",
-    "name": "Fenster beschlagen"
+    "name": "Fenster beschlagen",
+    "hook": "frage"
   },
   {
     "video": "videos/d2_04_handy.mp4",
@@ -110,7 +121,8 @@
     "thema": "Handy-Akku",
     "stil": "flat-dunkel",
     "cover": "covers/d2_04_handy.jpg",
-    "name": "Handy-Akku"
+    "name": "Handy-Akku",
+    "hook": "versprechen"
   },
   {
     "video": "videos/folge06.mp4",
@@ -119,7 +131,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge06.jpg",
-    "name": "Schluckauf"
+    "name": "Schluckauf",
+    "hook": "frage"
   },
   {
     "video": "videos/folge07.mp4",
@@ -128,7 +141,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge07.jpg",
-    "name": "Brille beschlägt"
+    "name": "Brille beschlägt",
+    "hook": "frage"
   },
   {
     "video": "videos/folge09.mp4",
@@ -137,7 +151,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge09.jpg",
-    "name": "Bananen werden braun"
+    "name": "Bananen werden braun",
+    "hook": "frage"
   },
   {
     "video": "videos/folge10.mp4",
@@ -146,7 +161,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge10.jpg",
-    "name": "Schrumpelfinger"
+    "name": "Schrumpelfinger",
+    "hook": "frage"
   },
   {
     "video": "videos/folge11.mp4",
@@ -155,7 +171,8 @@
     "variante": "S1",
     "stil": "flat",
     "cover": "covers/folge11.jpg",
-    "name": "Kaffee wirkt nicht"
+    "name": "Kaffee wirkt nicht",
+    "hook": "frage"
   },
   {
     "video": "videos/d2_05_spiegel.mp4",
@@ -165,6 +182,7 @@
     "thema": "Badspiegel beschlägt",
     "stil": "flat-dunkel",
     "cover": "covers/d2_05_spiegel.jpg",
-    "name": "Badspiegel beschlägt"
+    "name": "Badspiegel beschlägt",
+    "hook": "fehler"
   }
 ]

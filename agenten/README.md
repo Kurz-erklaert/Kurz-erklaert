@@ -53,3 +53,6 @@ Zusätzlich lesen: `agenten/leitlinien.md` (Caption-SEO, Hook-Regeln, Experiment
 
 ## Namen
 Jeder Eintrag in queue.json hat ein Feld `name` (kurzer, eindeutiger Themenname wie „Heizung entlüften"). Wer ein Video einreiht, setzt es. Die Excel-Auswertung zeigt diesen Namen.
+
+## Hook-Muster (30.11.2026)
+Queue-Feld `hook`: fehler (Variante A), versprechen (B), mythos (neu, Variante M: "Wer X macht, glaubt Y. Aber …"), frage (S1, Einstieg mit Frage). Excel: Blatt "Hook-Muster", Spalte Hook in Reels/Warteschlange, Verlaufsdiagramm nach Hook. Neue Skripte mit Mythos-Hook: variante "M" setzen; beim Einreihen in queue.json `hook` eintragen.
