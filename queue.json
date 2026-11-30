@@ -75,22 +75,13 @@
     "name": "Apfel wird braun"
   },
   {
-    "video": "videos/folge06.mp4",
-    "caption": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht sich ruckartig zusammen, die Stimmritze schließt sich – daher das „Hick“.\nTrinken, Luft anhalten, ruhig atmen.\nWas hilft bei dir am besten? 👇\nStimme: KI 🎙️\n#schluckauf #körper #alltagswissen #alltagstipps #kurzwissen",
+    "video": "videos/folge12.mp4",
+    "caption": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby ziehen Geräte rund um die Uhr ein wenig Strom – das summiert sich.\nSteckerleiste, Ladegerät ab, ganz ausschalten.\nWie viele Geräte hängen bei dir im Standby? 👇\nStimme: KI 🎙️\n#standby #stromsparen #alltagswissen #alltagstipps #kurzwissen",
     "staffel": 1,
     "variante": "S1",
     "stil": "flat",
-    "cover": "covers/folge06.jpg",
-    "name": "Schluckauf"
-  },
-  {
-    "video": "videos/folge07.mp4",
-    "caption": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luft trifft auf kaltes Glas.\nSpülmittel-Film, Nase abdecken, warm werden lassen.\nWer hier auch Brillenträger? 👇\nStimme: KI 🎙️\n#brille #brillenträger #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge07.jpg",
-    "name": "Brille beschlägt"
+    "cover": "covers/folge12.jpg",
+    "name": "Standby Strom"
   },
   {
     "video": "videos/d2_03_broetchen.mp4",
@@ -112,15 +103,6 @@
     "name": "Fenster beschlagen"
   },
   {
-    "video": "videos/folge09.mp4",
-    "caption": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab, das Obst schneller reifen lässt.\nStiele einpacken, Abstand zu Äpfeln, einzeln lagern.\nWie lange halten deine Bananen? 👇\nStimme: KI 🎙️\n#bananen #küchentipps #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge09.jpg",
-    "name": "Bananen werden braun"
-  },
-  {
     "video": "videos/d2_04_handy.mp4",
     "caption": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig volle oder leere Ladung lassen ihn schneller altern.\nKühl halten, Mitte laden, Strom sparen ✅\nWie viel Prozent hat dein Handy gerade? 👇\nStimme: KI 🎙️\n#handyakku #akku #alltagswissen #technikerklärt #kurzwissen",
     "staffel": 2,
@@ -129,6 +111,33 @@
     "stil": "flat-dunkel",
     "cover": "covers/d2_04_handy.jpg",
     "name": "Handy-Akku"
+  },
+  {
+    "video": "videos/folge06.mp4",
+    "caption": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht sich ruckartig zusammen, die Stimmritze schließt sich – daher das „Hick“.\nTrinken, Luft anhalten, ruhig atmen.\nWas hilft bei dir am besten? 👇\nStimme: KI 🎙️\n#schluckauf #körper #alltagswissen #alltagstipps #kurzwissen",
+    "staffel": 1,
+    "variante": "S1",
+    "stil": "flat",
+    "cover": "covers/folge06.jpg",
+    "name": "Schluckauf"
+  },
+  {
+    "video": "videos/folge07.mp4",
+    "caption": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luft trifft auf kaltes Glas.\nSpülmittel-Film, Nase abdecken, warm werden lassen.\nWer hier auch Brillenträger? 👇\nStimme: KI 🎙️\n#brille #brillenträger #alltagswissen #alltagstipps #kurzwissen",
+    "staffel": 1,
+    "variante": "S1",
+    "stil": "flat",
+    "cover": "covers/folge07.jpg",
+    "name": "Brille beschlägt"
+  },
+  {
+    "video": "videos/folge09.mp4",
+    "caption": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab, das Obst schneller reifen lässt.\nStiele einpacken, Abstand zu Äpfeln, einzeln lagern.\nWie lange halten deine Bananen? 👇\nStimme: KI 🎙️\n#bananen #küchentipps #alltagswissen #alltagstipps #kurzwissen",
+    "staffel": 1,
+    "variante": "S1",
+    "stil": "flat",
+    "cover": "covers/folge09.jpg",
+    "name": "Bananen werden braun"
   },
   {
     "video": "videos/folge10.mp4",
@@ -157,14 +166,5 @@
     "stil": "flat-dunkel",
     "cover": "covers/d2_05_spiegel.jpg",
     "name": "Badspiegel beschlägt"
-  },
-  {
-    "video": "videos/folge12.mp4",
-    "caption": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby ziehen Geräte rund um die Uhr ein wenig Strom – das summiert sich.\nSteckerleiste, Ladegerät ab, ganz ausschalten.\nWie viele Geräte hängen bei dir im Standby? 👇\nStimme: KI 🎙️\n#standby #stromsparen #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge12.jpg",
-    "name": "Standby Strom"
   }
 ]

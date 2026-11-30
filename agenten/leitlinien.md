@@ -27,3 +27,11 @@ Wöchentlicher Scan (Mo) öffentlicher Konten. Nur zum Lernen von Themen- und Ho
 - Kennzahl: engagement_je_1000_follower (Likes + 3×Kommentare je 1000 Follower). Views sind über die API nicht verfügbar.
 - Bewährtes Muster (wiesowerk): "Wer X macht, glaubt Y. Aber …" (Mythos-vs-Fakt) zu Haushaltsthemen (Spülmaschine vs. Handspülen, Strom sparen, Heizung). Als Hook-Kandidat in den 5 Varianten verwenden, wenn der Fakt stimmt.
 - Kommentar-Köder ("Kommentiere X") nicht übernehmen.
+
+## Themen-Priorität (Stand 30.11.2026, Entscheidung mit dem Kanalinhaber)
+Erste Daten: Das Thema entscheidet über die Reichweite, nicht der Stil. Heizung (flat und 3D) 1.200–1.660 Aufrufe, alle übrigen Themen 110–300, unabhängig vom Stil. Wasserkocher (3D) vs. Heizung (3D): ca. 5× Unterschied.
+- Priorität 1: Energie/Geld sparen im Haushalt und Winter-Themen (Heizung, Strom, Standby, Waschmaschine, Spülmaschine, Lüften/Schimmel, Fenster).
+- Priorität 2: Mythos-vs-Fakt-Hooks ("Wer X macht, glaubt Y. Aber …") aus den Konkurrenzdaten (plan/konkurrenz_ergebnis.json: wiesowerk, nowyouknow_1t, so.thats.how) – nur Muster und Themenfelder übernehmen, nie Texte. Themen aus den Konkurrenzkonten gezielt mit einbeziehen, eigene Formulierung und eigener Fakt.
+- Priorität 3: allgemeines Alltagswissen (Körper, Essen) nur noch als Beimischung.
+- Der Stil-Test läuft nebenher weiter; die Auswertung bewertet zuerst das Thema (gleiche Themen über Stile vergleichen), erst danach den Stil.
+- Saison-Planer und Skript-Autor: neue Themen vorrangig aus Priorität 1/2, je Lauf mind. 2 von 3 Themen.
