@@ -56,3 +56,6 @@ Jeder Eintrag in queue.json hat ein Feld `name` (kurzer, eindeutiger Themenname 
 
 ## Hook-Muster (30.11.2026)
 Queue-Feld `hook`: fehler (Variante A), versprechen (B), mythos (neu, Variante M: "Wer X macht, glaubt Y. Aber …"), frage (S1, Einstieg mit Frage). Excel: Blatt "Hook-Muster", Spalte Hook in Reels/Warteschlange, Verlaufsdiagramm nach Hook. Neue Skripte mit Mythos-Hook: variante "M" setzen; beim Einreihen in queue.json `hook` eintragen.
+
+## Karussell (seit 1.12.2026)
+Täglich 12:30 Uhr ein Instagram-Karussell (zusätzlich zu den zwei Reels). Workflow `karussell.yml` (`publish_karussell.py`, Zustand `karussell_queue.json` + `posted_karussell.json`). Inhalte: `plan/karussells/<id>.json` (Schema siehe k01_thermostat.json; status skript/geprueft/abgelehnt), gerendert mit `python3 karussell/render.py <json>` zu `karussell/<id>/NN.jpg` (1080x1350, dunkel), prüfen mit `python3 karussell/pruefe.py`, einreihen mit `python3 karussell/einreihen.py`. Karussell-Autor (Mo/Mi/Fr 8:53) schreibt je Lauf 3 Karussells mit belegten Fakten (Quellen Pflicht), setzt bei bestandener Prüfung status geprueft und reiht ein. Slot-Wächter startet verpasste Slots (Reels 8:00/18:30 und Karussell 12:30) von Hand.
