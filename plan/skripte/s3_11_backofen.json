@@ -1,0 +1,100 @@
+{
+ "id": "s3_11_backofen",
+ "thema": "Backofen vorheizen",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler lässt deinen Backofen",
+    "oft unnötig Strom ziehen."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "Strom"
+   ]
+  },
+  {
+   "zeilen": [
+    "Du heizt immer vor,",
+    "egal was hineinkommt."
+   ],
+   "schluesselwoerter": [
+    "immer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Dabei läuft der Ofen schon, obwohl er leer ist.",
+    "Viele Gerichte brauchen das gar nicht.",
+    "Drei Tricks helfen."
+   ],
+   "schluesselwoerter": [
+    "leer",
+    "Gerichte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Heiz nur vor,",
+    "wenn dein Gericht das braucht."
+   ],
+   "schluesselwoerter": [
+    "braucht."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Nutze Umluft, meist",
+    "etwa zwanzig Grad niedriger."
+   ],
+   "schluesselwoerter": [
+    "Umluft,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Schalte etwas früher aus",
+    "und nutze die Restwärme."
+   ],
+   "schluesselwoerter": [
+    "Restwärme."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Selten vorheizen, Umluft, Restwärme."
+   ],
+   "schluesselwoerter": [
+    "vorheizen,",
+    "Umluft,",
+    "Restwärme."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "vorheizen",
+  "Umluft",
+  "Restwärme"
+ ],
+ "bildideen": [
+  "Leerer Backofen mit glühenden Heizstäben",
+  "Drehknopf wird gewohnheitsmäßig aufgedreht",
+  "Stromzähler läuft neben leerem Ofen",
+  "Auflauf wandert in den kalten Ofen",
+  "Umluft-Symbol, Temperaturanzeige sinkt um zwanzig Grad",
+  "Ofen aus, Tür zu, Wärme bleibt sichtbar",
+  "Fertiger Auflauf, Merkwörter"
+ ],
+ "caption": "Dieser Fehler lässt deinen Backofen oft unnötig Strom ziehen ⚡ Den Backofen vorheizen ist bei vielen Gerichten gar nicht nötig.\nNur bei Bedarf vorheizen ⏱️ Umluft nutzen 🌀 Restwärme mitnehmen 🔥 (Empfindliches wie Biskuit oder manches Brot braucht oft den heißen Ofen. Rezept und Packung zählen.)\nHeizt du immer vor? 👇\nStimme: KI 🎙️\n#backofen #vorheizen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

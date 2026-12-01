@@ -1,0 +1,101 @@
+{
+ "id": "s3_13_schrankwand",
+ "thema": "Schimmel hinter dem Schrank",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler macht deine Wand",
+    "hinter dem Schrank oft feucht."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "feucht."
+   ]
+  },
+  {
+   "zeilen": [
+    "Der Schrank steht dicht",
+    "an einer kalten Außenwand."
+   ],
+   "schluesselwoerter": [
+    "Außenwand."
+   ]
+  },
+  {
+   "zeilen": [
+    "Dort kommt kaum warme Luft hin, die Wand kühlt aus.",
+    "Feuchtigkeit setzt sich ab, Schimmel droht.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "aus.",
+    "Schimmel"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lass etwa zehn Zentimeter",
+    "Abstand zur Außenwand."
+   ],
+   "schluesselwoerter": [
+    "Abstand"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stell große Schränke",
+    "lieber an eine Innenwand."
+   ],
+   "schluesselwoerter": [
+    "Innenwand."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lüfte kurz und kräftig",
+    "und heize den Raum regelmäßig."
+   ],
+   "schluesselwoerter": [
+    "Lüfte",
+    "heize"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abstand, Innenwand, lüften."
+   ],
+   "schluesselwoerter": [
+    "Abstand,",
+    "Innenwand,",
+    "lüften."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abstand",
+  "Innenwand",
+  "lüften"
+ ],
+ "bildideen": [
+  "Großer Schrank direkt an der Wand, dunkler Fleck dahinter",
+  "Querschnitt: Schrank an kalter Außenwand, draußen Frost",
+  "Warme Luft prallt vorn am Schrank ab, Tropfen an der Wand",
+  "Schrank rückt ab, Maßband zeigt zehn Zentimeter, Luft strömt dahinter",
+  "Schrank wandert an eine Innenwand",
+  "Weit geöffnetes Fenster, danach warmer Heizkörper",
+  "Trockene Wand, Merkwörter"
+ ],
+ "caption": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht 🏠 Schimmel droht, wenn an der kalten Außenwand kaum warme Luft ankommt.\nAbstand lassen 📏 Innenwand nutzen 🧱 Lüften und heizen 🌬️ (Bei größerem oder wiederkehrendem Schimmel einen Fachbetrieb fragen.)\nSteht bei dir ein Schrank an der Außenwand? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

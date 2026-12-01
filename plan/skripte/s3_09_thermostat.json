@@ -1,0 +1,100 @@
+{
+ "id": "s3_09_thermostat",
+ "thema": "Thermostat auf fünf heizt nicht schneller",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler macht dein Heizen",
+    "oft unnötig teuer."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "teuer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Du drehst auf fünf, damit",
+    "es schneller warm wird."
+   ],
+   "schluesselwoerter": [
+    "fünf,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Doch die Stufe bestimmt meist nur das Ziel,",
+    "nicht das Tempo beim Aufheizen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Ziel,",
+    "Tempo"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wähle gleich die Stufe,",
+    "die zu deiner Wunschwärme passt."
+   ],
+   "schluesselwoerter": [
+    "Stufe,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stufe drei steht",
+    "meist für etwa zwanzig Grad."
+   ],
+   "schluesselwoerter": [
+    "zwanzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lass den Regler frei,",
+    "ohne Vorhang oder Möbel davor."
+   ],
+   "schluesselwoerter": [
+    "frei,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Zielstufe, Stufe drei, freier Regler."
+   ],
+   "schluesselwoerter": [
+    "Zielstufe,",
+    "drei,",
+    "Regler."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Zielstufe",
+  "drei",
+  "Regler"
+ ],
+ "bildideen": [
+  "Heizkörperthermostat wird auf Stufe fünf gedreht",
+  "Kalter Raum, Thermometer steigt langsam",
+  "Zwei Thermometer für Stufe drei und fünf steigen gleich schnell, eines steigt höher",
+  "Regler stoppt auf einer mittleren Stufe",
+  "Stufe drei neben Thermometer mit etwa zwanzig Grad",
+  "Vorhang und Sofa rücken vom Thermostat weg",
+  "Warmes Zimmer, Regler frei, Merkwörter"
+ ],
+ "caption": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Thermostat auf fünf heizt meist nicht schneller, es zielt nur auf eine höhere Raumtemperatur.\nZielstufe wählen 🎯 Stufe drei sind meist etwa zwanzig Grad 🌡️ Regler frei lassen 🛋️ (Je nach Thermostat kann das abweichen.)\nAuf welcher Stufe steht deine Heizung gerade? 👇\nStimme: KI 🎙️\n#thermostat #heizkosten #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

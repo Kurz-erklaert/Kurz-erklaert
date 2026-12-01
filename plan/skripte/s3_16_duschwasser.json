@@ -1,0 +1,100 @@
+{
+ "id": "s3_16_duschwasser",
+ "thema": "Warmwasser beim Duschen sparen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So duschst du weiter warm",
+    "und sparst trotzdem Energie."
+   ],
+   "schluesselwoerter": [
+    "sparst",
+    "Energie."
+   ]
+  },
+  {
+   "zeilen": [
+    "Beim Duschen steckt viel Energie",
+    "im Erwärmen des Wassers."
+   ],
+   "schluesselwoerter": [
+    "Erwärmen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Je mehr warmes Wasser durchläuft,",
+    "desto mehr muss erhitzt werden.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "mehr",
+    "erhitzt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Miss mit Eimer und Uhr,",
+    "wie viel Wasser durchläuft."
+   ],
+   "schluesselwoerter": [
+    "Eimer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Ist es sehr viel,",
+    "hilft oft ein Sparduschkopf."
+   ],
+   "schluesselwoerter": [
+    "Sparduschkopf."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Dreh beim Einseifen",
+    "das Wasser einfach ab."
+   ],
+   "schluesselwoerter": [
+    "ab."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Messen, Sparkopf, abdrehen."
+   ],
+   "schluesselwoerter": [
+    "Messen,",
+    "Sparkopf,",
+    "abdrehen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Messen",
+  "Sparkopf",
+  "abdrehen"
+ ],
+ "bildideen": [
+  "Duschkopf mit warmem Wasserstrahl und Dampf",
+  "Warmwasserbereiter mit Heizsymbol",
+  "Wassermenge und Energieanzeige steigen gemeinsam",
+  "Eimer unter der Dusche mit Messskala und Stoppuhr",
+  "Duschkopf wird gegen ein Sparmodell getauscht",
+  "Wasserhebel dreht sich zu, Seife daneben",
+  "Dusche mit sanftem Strahl, Merkwörter"
+ ],
+ "caption": "So duschst du weiter warm und sparst trotzdem Energie beim Warmwasser 🚿 Weniger Wasser muss auch weniger erhitzt werden.\nDurchfluss messen: fünfzehn Sekunden in den Eimer, mal vier 🪣 Bei deutlich über neun Litern pro Minute lohnt sich oft ein Sparkopf 💡 Beim Einseifen abdrehen ✋ (Bei Durchlauferhitzer oder Kleinspeicher vorher prüfen, ob der Sparkopf dazu passt.)\nWie lange duschst du im Winter? 👇\nStimme: KI 🎙️\n#duschen #warmwasser #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

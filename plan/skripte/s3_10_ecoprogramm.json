@@ -1,0 +1,99 @@
+{
+ "id": "s3_10_ecoprogramm",
+ "thema": "Eco-Programm der Waschmaschine",
+ "kategorie": "Haushalt",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So wäschst du deine Wäsche",
+    "meist deutlich sparsamer."
+   ],
+   "schluesselwoerter": [
+    "sparsamer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Das Eco-Programm läuft lange und",
+    "wirkt deshalb wie ein Stromfresser."
+   ],
+   "schluesselwoerter": [
+    "lange"
+   ]
+  },
+  {
+   "zeilen": [
+    "Doch viel Strom kostet vor allem das Aufheizen.",
+    "Eco heizt oft weniger und wäscht länger.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Aufheizen.",
+    "länger."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wähle Eco,",
+    "wenn du nicht in Eile bist."
+   ],
+   "schluesselwoerter": [
+    "Eco,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Mach die Trommel voll,",
+    "aber stopfe sie nicht."
+   ],
+   "schluesselwoerter": [
+    "voll,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Wasch leicht Schmutziges",
+    "möglichst kühl."
+   ],
+   "schluesselwoerter": [
+    "kühl."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Eco, voll, kühl."
+   ],
+   "schluesselwoerter": [
+    "Eco,",
+    "voll,",
+    "kühl."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Eco",
+  "voll",
+  "kühl"
+ ],
+ "bildideen": [
+  "Waschmaschine, Drehknopf auf Eco",
+  "Display mit langer Restzeit, Uhr läuft",
+  "Heizstab glüht, Stromzähler dreht schnell, bei Eco langsamer",
+  "Drehknopf springt auf das Eco-Programm",
+  "Trommel gut gefüllt mit etwas Platz oben",
+  "Temperaturwahl wandert nach unten",
+  "Saubere Wäsche, Merkwörter"
+ ],
+ "caption": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Eco-Programm der Waschmaschine dauert lange, braucht aber oft weniger Strom, weil es weniger heizt.\nEco wählen 🌿 Trommel füllen 👕 Kühl waschen ❄️ (Pflegeetikett beachten. Ab und zu mit mindestens sechzig Grad und Vollwaschmittel waschen, das beugt Gerüchen und Keimen vor.)\nNutzt du Eco oder lieber das Kurzprogramm? 👇\nStimme: KI 🎙️\n#waschmaschine #ecoprogramm #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

@@ -156,7 +156,8 @@
   {
    "thema": "Gefrierfach vereist",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_12_gefrierfach"
   },
   {
    "thema": "Kühlschrankdichtung prüfen",
@@ -175,6 +176,88 @@
   },
   {
    "thema": "Kleberreste von Etiketten entfernen",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Thermostat auf fünf heizt nicht schneller",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_09_thermostat"
+  },
+  {
+   "thema": "Eco-Programm der Waschmaschine",
+   "kategorie": "Haushalt",
+   "status": "skript",
+   "skript_id": "s3_10_ecoprogramm"
+  },
+  {
+   "thema": "Backofen vorheizen",
+   "kategorie": "Küche",
+   "status": "skript",
+   "skript_id": "s3_11_backofen"
+  },
+  {
+   "thema": "Schimmel hinter dem Schrank",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_13_schrankwand"
+  },
+  {
+   "thema": "Fensterdichtung auf Zugluft prüfen",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_14_fensterdichtung"
+  },
+  {
+   "thema": "Trockner Flusensieb",
+   "kategorie": "Technik",
+   "status": "skript",
+   "skript_id": "s3_15_trocknersieb"
+  },
+  {
+   "thema": "Warmwasser beim Duschen sparen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_16_duschwasser"
+  },
+  {
+   "thema": "Wäsche in der Wohnung trocknen",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Kühlschrank-Temperatur richtig einstellen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Wasser kochen: Wasserkocher oder Herd",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Spülmaschine oder Handspülen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Herdplatte früher ausschalten und Restwärme nutzen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizkörper hinter Möbeln und Vorhängen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizen bei Abwesenheit: absenken statt ganz aus",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Waschmaschine richtig schleudern vor dem Trocknen",
    "kategorie": "Haushalt",
    "status": "idee"
   }

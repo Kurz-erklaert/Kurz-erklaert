@@ -1,0 +1,100 @@
+{
+ "id": "s3_15_trocknersieb",
+ "thema": "Trockner Flusensieb",
+ "kategorie": "Technik",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler lässt deinen Trockner",
+    "oft länger laufen als nötig."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "länger"
+   ]
+  },
+  {
+   "zeilen": [
+    "Im Flusensieb sammeln sich",
+    "bei jeder Ladung Fasern."
+   ],
+   "schluesselwoerter": [
+    "Flusensieb"
+   ]
+  },
+  {
+   "zeilen": [
+    "Ist das Sieb zu, kommt weniger Luft durch,",
+    "das Trocknen dauert länger und kostet Strom.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Luft",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Reinige das Sieb",
+    "nach jedem Trockengang."
+   ],
+   "schluesselwoerter": [
+    "jedem"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Schleudere die Wäsche",
+    "vorher möglichst gründlich."
+   ],
+   "schluesselwoerter": [
+    "Schleudere"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nutze die Automatik,",
+    "damit nichts unnötig weiterläuft."
+   ],
+   "schluesselwoerter": [
+    "Automatik,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Sieb, schleudern, Automatik."
+   ],
+   "schluesselwoerter": [
+    "Sieb,",
+    "schleudern,",
+    "Automatik."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Sieb",
+  "schleudern",
+  "Automatik"
+ ],
+ "bildideen": [
+  "Trockner läuft, Uhr dreht sich lange",
+  "Flusensieb wird herausgezogen, dicke Flusenschicht",
+  "Luftpfeile stauen sich vor dem vollen Sieb",
+  "Flusen werden vom Sieb abgezogen",
+  "Waschmaschinentrommel schleudert, Wasser fließt ab",
+  "Drehknopf auf Automatikprogramm mit Feuchtesymbol",
+  "Trockene Wäsche, sauberes Sieb, Merkwörter"
+ ],
+ "caption": "Dieser Fehler lässt deinen Trockner oft länger laufen als nötig 🌀 Ein volles Flusensieb bremst die Luft.\nSieb reinigen 🧹 Gut schleudern 💧 Automatik nutzen ✅ (Anleitung beachten, auch zum Wärmetauscher, und aufs Pflegeetikett schauen.)\nReinigst du dein Sieb nach jedem Mal? 👇\nStimme: KI 🎙️\n#trockner #flusensieb #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}

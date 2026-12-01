@@ -1,0 +1,101 @@
+{
+ "id": "s3_12_gefrierfach",
+ "thema": "Gefrierfach vereist",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So bildet sich in deinem",
+    "Gefrierfach weniger Eis."
+   ],
+   "schluesselwoerter": [
+    "weniger",
+    "Eis."
+   ]
+  },
+  {
+   "zeilen": [
+    "Feuchte Luft kommt hinein",
+    "und gefriert an den Wänden."
+   ],
+   "schluesselwoerter": [
+    "Feuchte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Eine dicke Eisschicht bremst die Kühlung,",
+    "dadurch steigt meist der Stromverbrauch.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Eisschicht",
+    "Stromverbrauch."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Öffne die Tür nur kurz",
+    "und schließ sie wieder fest."
+   ],
+   "schluesselwoerter": [
+    "kurz"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Friere Essen abgekühlt",
+    "und gut verpackt ein."
+   ],
+   "schluesselwoerter": [
+    "verpackt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Tau Eis rechtzeitig ab,",
+    "aber kratz nie mit dem Messer."
+   ],
+   "schluesselwoerter": [
+    "nie",
+    "Messer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Kurz öffnen, verpacken, abtauen."
+   ],
+   "schluesselwoerter": [
+    "Kurz",
+    "verpacken,",
+    "abtauen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Kurz",
+  "verpacken",
+  "abtauen"
+ ],
+ "bildideen": [
+  "Gefrierfach mit dicker Eisschicht",
+  "Feuchte Luftwolke strömt in die offene Tür und wird zu Reif",
+  "Eisschicht wächst, Stromzähler läuft schneller",
+  "Gefrierfachtür schließt dicht",
+  "Abgekühlte Dose mit Deckel kommt ins Fach",
+  "Eis taut in eine Schale, Messer durchgestrichen",
+  "Eisfreies Gefrierfach, Merkwörter"
+ ],
+ "caption": "So bildet sich in deinem Gefrierfach weniger Eis 🧊 Es vereist, weil feuchte Luft hineinkommt und an den kalten Wänden gefriert.\nKurz öffnen 🚪 Gut verpacken 📦 Rechtzeitig abtauen 💧 (Nie mit spitzen Gegenständen kratzen oder mit Föhn und Heizgeräten nachhelfen. Anleitung beachten und warme Speisen vorher rasch abkühlen.)\nWie dick ist das Eis bei dir gerade? 👇\nStimme: KI 🎙️\n#gefrierfach #abtauen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-01"
+}
