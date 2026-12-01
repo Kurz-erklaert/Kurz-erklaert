@@ -1,0 +1,50 @@
+{
+ "id": "k03_heizmythen",
+ "thema": "Heizmythen",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-01",
+ "quellen": [
+  {
+   "titel": "co2online: Heizmythen",
+   "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizmythen"
+  },
+  {
+   "titel": "Verbraucherzentrale: Thermostat richtig einstellen",
+   "url": "https://www.verbraucherzentrale.de/de-x-simple/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-thermostat-wechseln-7940"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Mythos?",
+   "titel": "Wer so heizt, glaubt drei Heizmythen",
+   "text": "Und zahlt am Ende mehr."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Mythos: Stufe 5 heizt schneller",
+   "text": "Fakt: Stufe 5 ist kein Heizungs-Turbo. Der Heizkörper heizt nur länger, bis die höhere Zieltemperatur erreicht ist."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Mythos: Ganz abdrehen spart am meisten",
+   "text": "Fakt: Stark ausgekühlte Wände und Möbel müssen wieder aufgeheizt werden. In schlecht gedämmten Wohnungen steigt das Schimmelrisiko. Besser: moderat absenken."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Fakt: 1 Grad weniger spart rund 6 Prozent",
+   "text": "Das ist eine Faustregel. Im Beispiel mit 130 Quadratmetern und Gasheizung sind das etwa 120 Euro im Jahr."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Stufe 3, moderat absenken, Räume nach Nutzung heizen.",
+   "text": "So sparst du, ohne zu frieren."
+  }
+ ],
+ "caption": "Wer die Heizung auf Stufe 5 dreht, glaubt an den Turbo. Den gibt es nicht 🔥 Stufe 5 heizt nur länger. Und ganz abdrehen spart nicht automatisch mehr.\nSpeichern und an den Mitbewohner schicken 🔖\nWelchen Mythos hast du auch geglaubt? 👇\nQuellen: co2online, Verbraucherzentrale\n#heizen #heizkosten #heizmythen #alltagswissen #kurzwissen"
+}

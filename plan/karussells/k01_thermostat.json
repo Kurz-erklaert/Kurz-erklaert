@@ -1,0 +1,56 @@
+{
+ "id": "k01_thermostat",
+ "thema": "Thermostat-Stufen",
+ "kategorie": "Energie",
+ "hook": "versprechen",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-01",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Thermostat richtig einstellen",
+   "url": "https://www.verbraucherzentrale.de/de-x-simple/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-thermostat-wechseln-7940"
+  },
+  {
+   "titel": "co2online: Heizmythen",
+   "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizmythen"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Heizung",
+   "titel": "Was die Zahlen am Thermostat wirklich bedeuten",
+   "text": "Und welche Stufe du nie brauchst."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Stufe 1: etwa 12 Grad",
+   "text": "Gut für Räume, die du kaum nutzt."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Stufe 2: etwa 16 Grad",
+   "text": "Für unbenutzte Räume: Das hilft laut Verbraucherzentrale gegen Schimmel."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Stufe 3: etwa 20 Grad",
+   "text": "Der Wert für Wohnräume. Die kleinen Striche dazwischen sind je etwa 1 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Stufe 4 und 5: etwa 24 und 28 Grad",
+   "text": "Stufe 5 ist kein Turbo. Der Heizkörper heizt nur länger, nicht schneller."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Stufe 3 reicht. Stufe 5 ist kein Turbo.",
+   "text": "Stell alle Heizkörper im Raum gleich ein und halte sie frei von Möbeln."
+  }
+ ],
+ "caption": "Wofür stehen die Zahlen am Heizkörper-Thermostat? 🌡️ Stufe 1 ist etwa 12, Stufe 3 etwa 20 und Stufe 5 etwa 28 Grad. Stufe 5 heizt nicht schneller, nur länger.\nSpeichern, bevor die Heizung wieder gluckert 🔖\nWelche Stufe hast du eingestellt? 👇\nQuellen: Verbraucherzentrale, co2online\n#heizung #thermostat #heizkostensparen #alltagswissen #kurzwissen"
+}

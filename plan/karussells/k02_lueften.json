@@ -1,0 +1,52 @@
+{
+ "id": "k02_lueften",
+ "thema": "Richtig lüften im Winter",
+ "kategorie": "Wohnen",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-01",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Fehler?",
+   "titel": "So lüftest du im Winter richtig",
+   "text": "Gegen Schimmel, ohne die Wohnung auszukühlen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Fenster ganz auf, nicht kippen",
+   "text": "Dauerkipp erhöht laut Umweltbundesamt den Energieverbrauch stark. Die Wand am Fenster kühlt aus, dort kann Schimmel entstehen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Etwa 5 Minuten, 2 bis 3 Mal am Tag",
+   "text": "Je kälter und windiger es draußen ist, desto kürzer reicht es."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Schlafzimmer, Küche, Bad: 5 bis 10 Minuten",
+   "text": "Im Schlafzimmer morgens nach dem Aufstehen, in Küche und Bad beim und nach dem Kochen oder Duschen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Luftfeuchte zwischen 40 und 60 Prozent",
+   "text": "Ein einfaches Hygrometer zeigt dir, ob es passt."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Kurz, weit offen, öfter. Nicht kippen.",
+   "text": "Mit Durchzug durch gegenüberliegende Fenster wechselt die Luft noch schneller."
+  }
+ ],
+ "caption": "Dein Fenster steht den ganzen Tag auf Kipp? 🪟 Das kühlt die Wand aus und kostet Heizenergie. Besser: 2 bis 3 Mal am Tag etwa 5 Minuten weit öffnen.\nSpeichern für den nächsten Kälteeinbruch 🔖\nWie lüftest du aktuell? 👇\nQuelle: Umweltbundesamt\n#lüften #schimmel #heizkostensparen #alltagswissen #kurzwissen"
+}

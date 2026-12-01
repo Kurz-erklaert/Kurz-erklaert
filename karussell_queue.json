@@ -1,0 +1,46 @@
+[
+ {
+  "id": "k01_thermostat",
+  "name": "Thermostat-Stufen",
+  "hook": "versprechen",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k01_thermostat/01.jpg",
+   "karussell/k01_thermostat/02.jpg",
+   "karussell/k01_thermostat/03.jpg",
+   "karussell/k01_thermostat/04.jpg",
+   "karussell/k01_thermostat/05.jpg",
+   "karussell/k01_thermostat/06.jpg"
+  ],
+  "caption": "Wofür stehen die Zahlen am Heizkörper-Thermostat? 🌡️ Stufe 1 ist etwa 12, Stufe 3 etwa 20 und Stufe 5 etwa 28 Grad. Stufe 5 heizt nicht schneller, nur länger.\nSpeichern, bevor die Heizung wieder gluckert 🔖\nWelche Stufe hast du eingestellt? 👇\nQuellen: Verbraucherzentrale, co2online\n#heizung #thermostat #heizkostensparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k02_lueften",
+  "name": "Richtig lüften im Winter",
+  "hook": "fehler",
+  "kategorie": "Wohnen",
+  "bilder": [
+   "karussell/k02_lueften/01.jpg",
+   "karussell/k02_lueften/02.jpg",
+   "karussell/k02_lueften/03.jpg",
+   "karussell/k02_lueften/04.jpg",
+   "karussell/k02_lueften/05.jpg",
+   "karussell/k02_lueften/06.jpg"
+  ],
+  "caption": "Dein Fenster steht den ganzen Tag auf Kipp? 🪟 Das kühlt die Wand aus und kostet Heizenergie. Besser: 2 bis 3 Mal am Tag etwa 5 Minuten weit öffnen.\nSpeichern für den nächsten Kälteeinbruch 🔖\nWie lüftest du aktuell? 👇\nQuelle: Umweltbundesamt\n#lüften #schimmel #heizkostensparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k03_heizmythen",
+  "name": "Heizmythen",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k03_heizmythen/01.jpg",
+   "karussell/k03_heizmythen/02.jpg",
+   "karussell/k03_heizmythen/03.jpg",
+   "karussell/k03_heizmythen/04.jpg",
+   "karussell/k03_heizmythen/05.jpg"
+  ],
+  "caption": "Wer die Heizung auf Stufe 5 dreht, glaubt an den Turbo. Den gibt es nicht 🔥 Stufe 5 heizt nur länger. Und ganz abdrehen spart nicht automatisch mehr.\nSpeichern und an den Mitbewohner schicken 🔖\nWelchen Mythos hast du auch geglaubt? 👇\nQuellen: co2online, Verbraucherzentrale\n#heizen #heizkosten #heizmythen #alltagswissen #kurzwissen"
+ }
+]

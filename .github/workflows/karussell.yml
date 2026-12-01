@@ -1,0 +1,35 @@
+name: Karussell veröffentlichen
+on:
+  schedule:
+    # Slot 12:30 deutsche Zeit = 11:30 UTC (Winter) / 10:30 UTC (Sommer); alle 10 Minuten, publish_karussell.py prüft selbst, ob ein Slot fällig ist.
+    - cron: "*/10 10-13 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur testen, nichts veröffentlichen (1 = ja)"
+        default: "1"
+permissions:
+  contents: write
+concurrency:
+  group: reel-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Veröffentlichen
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python3 publish_karussell.py
+      - name: Stand speichern
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add posted_karussell.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Karussell gepostet"
+            git pull --rebase -q && git push || (sleep 5; git pull --rebase -q && git push)
+          fi
