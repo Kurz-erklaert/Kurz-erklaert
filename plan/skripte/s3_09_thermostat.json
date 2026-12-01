@@ -89,12 +89,25 @@
   "Warmes Zimmer, Regler frei, Merkwörter"
  ],
  "caption": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Thermostat auf fünf heizt meist nicht schneller, es zielt nur auf eine höhere Raumtemperatur.\nZielstufe wählen 🎯 Stufe drei sind meist etwa zwanzig Grad 🌡️ Regler frei lassen 🛋️ (Je nach Thermostat kann das abweichen.)\nAuf welcher Stufe steht deine Heizung gerade? 👇\nStimme: KI 🎙️\n#thermostat #heizkosten #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "VZ-Energieberatung: Heizsparmythen, Teil 3 (Raumtemperatur)",
+   "url": "https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2023-04-06_Energieberatung_PM_Heizmythos-Raumtemperatur.pdf"
+  },
+  {
+   "titel": "Verbraucherzentrale: Heizkosten sparen, Thermostat richtig einstellen",
+   "url": "https://www.verbraucherzentrale.de/de-x-simple/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-thermostat-wechseln-7940"
+  },
+  {
+   "titel": "ÖKO-TEST: Heizkörper-Thermostat richtig einstellen",
+   "url": "https://www.oekotest.de/bauen-wohnen/heizkoerper-thermostat-richtig-einstellen-das-bedeuten-die-zeichen-und-ziffern_11007_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. VZ-Energieberatung und VZ: Stufe 5 heizt nicht schneller als 3, die Stufe steht für die Zieltemperatur; Stufe 3 bei vielen Thermostaten ca. 20 Grad (Einschränkung im Skript mit 'meist' vorhanden). ÖKO-TEST: Richtwerte der Stufen; verdeckende Vorhänge/Möbel stören die Wärmeverteilung. Mehrkosten durch unnötig hohe Raumtemperatur gedeckt (VZ: jedes Grad weniger spart).",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

@@ -89,12 +89,21 @@
   "Fertiger Auflauf, Merkwörter"
  ],
  "caption": "Dieser Fehler lässt deinen Backofen oft unnötig Strom ziehen ⚡ Den Backofen vorheizen ist bei vielen Gerichten gar nicht nötig.\nNur bei Bedarf vorheizen ⏱️ Umluft nutzen 🌀 Restwärme mitnehmen 🔥 (Empfindliches wie Biskuit oder manches Brot braucht oft den heißen Ofen. Rezept und Packung zählen.)\nHeizt du immer vor? 👇\nStimme: KI 🎙️\n#backofen #vorheizen #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Backofen, Kauf und Nutzung",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/backofen-darauf-sollten-sie-bei-kauf-und-nutzung-achten-46197"
+  },
+  {
+   "titel": "ÖKO-TEST: Energie sparen beim Backofen",
+   "url": "https://www.oekotest.de/freizeit-technik/Energie-sparen-beim-Backofen-10-Tipps-fuer-guenstiges-Backen-und-Garen_13729_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. VZ und ÖKO-TEST: Vorheizen meist unnötig, Ausnahmen z. B. Biskuit, Blätterteig, Soufflé (Hinweis zu Brot in der Caption ist vorsichtig formuliert); Umluft ca. 20 (VZ: 20-30) Grad niedriger; Restwärme durch früheres Ausschalten.",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

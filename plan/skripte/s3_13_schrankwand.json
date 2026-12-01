@@ -90,12 +90,25 @@
   "Trockene Wand, Merkwörter"
  ],
  "caption": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht 🏠 Schimmel droht, wenn an der kalten Außenwand kaum warme Luft ankommt.\nAbstand lassen 📏 Innenwand nutzen 🧱 Lüften und heizen 🌬️ (Bei größerem oder wiederkehrendem Schimmel einen Fachbetrieb fragen.)\nSteht bei dir ein Schrank an der Außenwand? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "VZ-Energieberatung: Schimmel und Feuchte",
+   "url": "https://verbraucherzentrale-energieberatung.de/sanieren-bauen/schimmel-feuchte/"
+  },
+  {
+   "titel": "Verbraucherzentrale Hamburg: Schimmel vorbeugen",
+   "url": "https://www.vzhh.de/themen/bauen-immobilien-energie/feuchtigkeit-schimmel/schimmel-der-wohnung-vorbeugen-handeln"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zu"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. VZ-Energieberatung: große Möbel ca. 10 cm von Außenwänden abrücken oder besser an Innenwände stellen. VZ Hamburg: 5-10 cm, Tauwasser an kalten Flächen, richtig lüften, Räume nicht auskühlen lassen, Fachbetrieb ab ca. 0,5 qm Befall. Umweltbundesamt: Stoßlüften, Schimmel hinter massiven Möbeln.",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

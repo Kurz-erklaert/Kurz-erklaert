@@ -88,13 +88,22 @@
   "Wasserhebel dreht sich zu, Seife daneben",
   "Dusche mit sanftem Strahl, Merkwörter"
  ],
- "caption": "So duschst du weiter warm und sparst trotzdem Energie beim Warmwasser 🚿 Weniger Wasser muss auch weniger erhitzt werden.\nDurchfluss messen: fünfzehn Sekunden in den Eimer, mal vier 🪣 Bei deutlich über neun Litern pro Minute lohnt sich oft ein Sparkopf 💡 Beim Einseifen abdrehen ✋ (Bei Durchlauferhitzer oder Kleinspeicher vorher prüfen, ob der Sparkopf dazu passt.)\nWie lange duschst du im Winter? 👇\nStimme: KI 🎙️\n#duschen #warmwasser #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "So duschst du weiter warm und sparst trotzdem Energie beim Warmwasser 🚿 Weniger Wasser muss auch weniger erhitzt werden.\nDurchfluss messen: fünfzehn Sekunden in den Eimer, mal vier 🪣 Bei deutlich über neun Litern pro Minute lohnt sich oft ein Sparkopf 💡 Beim Einseifen abdrehen ✋ (Bei Durchlauferhitzer oder Kleinspeicher vorher prüfen, ob der Sparkopf dazu passt. Bei Unsicherheit: Fachbetrieb fragen.)\nWie lange duschst du im Winter? 👇\nStimme: KI 🎙️\n#duschen #warmwasser #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Warmwasser im Alltag sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/warmwasser-im-alltag-sparen-so-gehts-17752"
+  },
+  {
+   "titel": "VZ NRW: Warmwasser, Verbrauch und Kosten (Broschüre)",
+   "url": "https://www.verbraucherzentrale.nrw/sites/default/files/2019-04/201904_Warmwasser_Energie_Wasser-sparen_Brosch%C3%BCre_VZ-NRW.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok nach Korrektur. VZ: Messung mit Eimer und Stoppuhr, neuer Duschkopf unter 9 l/min, Wasser beim Einseifen abstellen spart; Sparköpfe passen oft nicht zu alten hydraulischen Durchlauferhitzern. '15 Sekunden mal 4' ist rechnerisch Liter pro Minute. Kleinspeicher: nur vorsorglicher Prüfhinweis, keine Behauptung. Geändert: In der Caption 'Bei Unsicherheit: Fachbetrieb fragen.' ergänzt, weil der Hinweis Elektrogeräte zur Warmwasserbereitung betrifft.",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

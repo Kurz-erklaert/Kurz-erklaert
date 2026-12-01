@@ -89,12 +89,25 @@
   "Trockene Wäsche, sauberes Sieb, Merkwörter"
  ],
  "caption": "Dieser Fehler lässt deinen Trockner oft länger laufen als nötig 🌀 Ein volles Flusensieb bremst die Luft.\nSieb reinigen 🧹 Gut schleudern 💧 Automatik nutzen ✅ (Anleitung beachten, auch zum Wärmetauscher, und aufs Pflegeetikett schauen.)\nReinigst du dein Sieb nach jedem Mal? 👇\nStimme: KI 🎙️\n#trockner #flusensieb #alltagswissen #kurzwissen #stromsparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Stiftung Warentest: Wäschetrockner, Energiespar-Tipps",
+   "url": "https://www.test.de/Waeschetrockner-9-Energiespar-Tipps-fuer-den-Trockner-6326934-0/"
+  },
+  {
+   "titel": "Verbraucherzentrale: Wäschetrockner und Stromverbrauch",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/energielabel-fuer-trockner-infos-zu-stromverbrauch-geraeuschpegel-und-mehr-37984"
+  },
+  {
+   "titel": "Siemens: Flusensieb reinigen",
+   "url": "https://www.siemens-home.bsh-group.com/de/kundendienst/hilfe/probleme/waeschetrockner/flusensieb-reinigen"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. Stiftung Warentest: zugesetzte Siebe erhöhen auf Dauer Verbrauch und Laufzeit, nach jedem Durchlauf reinigen, gut schleudern. Siemens: verstopftes Flusensieb mindert den Luftstrom. VZ: gründlich schleudern, feuchtegesteuerte Programme schalten automatisch ab.",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

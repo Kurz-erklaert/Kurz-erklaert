@@ -88,12 +88,29 @@
   "Saubere Wäsche, Merkwörter"
  ],
  "caption": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Eco-Programm der Waschmaschine dauert lange, braucht aber oft weniger Strom, weil es weniger heizt.\nEco wählen 🌿 Trommel füllen 👕 Kühl waschen ❄️ (Pflegeetikett beachten. Ab und zu mit mindestens sechzig Grad und Vollwaschmittel waschen, das beugt Gerüchen und Keimen vor.)\nNutzt du Eco oder lieber das Kurzprogramm? 👇\nStimme: KI 🎙️\n#waschmaschine #ecoprogramm #alltagswissen #kurzwissen #stromsparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Waschmaschine, auf Energieeffizienz achten",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/waschmaschine-bei-kauf-nutzung-auf-energieeffizienz"
+  },
+  {
+   "titel": "Verbraucherzentrale: Waschmaschine, Stromverbrauch",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wissenswertes-waschprogramme-und-waschmittel-8320"
+  },
+  {
+   "titel": "ÖKO-TEST: Eco-Programm der Waschmaschine",
+   "url": "https://www.oekotest.de/freizeit-technik/Eco-Modus-der-Waschmaschine-Wirklich-gut-fuer-Geldbeutel-und-Umwelt_11505_1.html"
+  },
+  {
+   "titel": "ÖKO-TEST: Waschmaschine, Wasser und Strom sparen",
+   "url": "https://www.oekotest.de/bauen-wohnen/Waschmaschine-Diese-Tipps-sparen-Wasser-und-Strom_12928_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. VZ: meiste Energie für das Aufheizen; 1-2x im Monat 60 Grad gegen Keime/Gerüche, Vollwaschmittel bei erhöhtem Hygienebedarf. ÖKO-TEST: Eco braucht länger, weniger Strom wegen niedrigerer Temperatur; Trommel gut füllen (Handprobe ohne Zwang). Umweltbundesamt: voll beladen, 20-30 Grad bei leicht bis normal verschmutzter Wäsche.",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }

@@ -87,12 +87,29 @@
   "Warmes Zimmer bei Nacht, Merkwörter"
  ],
  "caption": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 Eine alte Fensterdichtung kann Zugluft hereinlassen.\nPapiertest an mehreren Stellen 📄 Dichtung prüfen 🔍 Nachts Rollläden zu 🌙 (Vorhänge nicht über die Heizung hängen. Bei Ofen oder Gastherme in der Wohnung vor dem Abdichten einen Fachbetrieb fragen.)\nZieht es bei dir an einem Fenster? 👇\nStimme: KI 🎙️\n#zugluft #fensterdichtung #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Stiftung Warentest: Fenster, Zugluft stoppen",
+   "url": "https://www.test.de/Fenster-Zugluft-stoppen-1824246-0/"
+  },
+  {
+   "titel": "ÖKO-TEST: Sind die Fenster dicht?",
+   "url": "https://www.oekotest.de/freizeit-technik/Fenster-Trick-So-finden-Sie-heraus-ob-Ihre-Fenster-dicht-sind_12923_1.html"
+  },
+  {
+   "titel": "ZDFheute: Zugluft stoppen",
+   "url": "https://www.zdfheute.de/ratgeber/gesundheit/zugluft-fenster-tueren-abdichten-undichte-stellen-stoppen-100.html"
+  },
+  {
+   "titel": "Schornsteinfeger Stern: Neue Fenster oder Türen?",
+   "url": "https://stern-schornsteinfeger.de/fenster"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. Stiftung Warentest: Wärmeverlust durch Zugluft, Rollläden/Vorhänge nachts helfen. ÖKO-TEST und ZDFheute: Papiertest an mehreren Stellen, Abhilfe über Dichtung oder Nachjustieren. VZ Hamburg: Heizkörper nicht durch Vorhänge verdecken. Schornsteinfeger-Seite: bei Feuerstätten vor Abdichten Verbrennungsluft prüfen lassen (Warnhinweis in der Caption vorhanden).",
+  "geprueft_am": "2026-12-01"
  },
  "erstellt_am": "2026-12-01"
 }
