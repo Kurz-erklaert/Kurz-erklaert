@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-01T08:11:12.999925Z",
+ "abgerufen": "2026-12-01T13:47:42.625944Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 25,
-  "media_count": 45,
+  "followers_count": 26,
+  "media_count": 46,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJv4KY7i6vM7BaXV2mbk"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ATpNrbf-5WclyKPPf2_c"
  },
  "reels": [
   {
    "id": "18122474008952063",
    "timestamp": "2026-12-01T08:10:44+0000",
    "permalink": "https://www.instagram.com/reel/DgZhLcUon6t/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby zieh",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 118,
+    "reach": 108,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5158,
+    "ig_reels_video_view_total_time": 572608
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die S",
    "insights": {
-    "views": 129,
-    "reach": 113,
+    "views": 131,
+    "reach": 115,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5261,
-    "ig_reels_video_view_total_time": 615617
+    "ig_reels_avg_watch_time": 5164,
+    "ig_reels_video_view_total_time": 619698
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
    "insights": {
-    "views": 187,
-    "reach": 170,
+    "views": 188,
+    "reach": 171,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5289,
-    "ig_reels_video_view_total_time": 930886
+    "ig_reels_avg_watch_time": 5210,
+    "ig_reels_video_view_total_time": 932698
    }
   },
   {
@@ -80,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 217,
-    "reach": 192,
+    "views": 218,
+    "reach": 193,
     "likes": 5,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8595,
-    "ig_reels_video_view_total_time": 1701839
+    "ig_reels_avg_watch_time": 8560,
+    "ig_reels_video_view_total_time": 1703476
    }
   },
   {
@@ -99,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1205,
-    "reach": 1067,
+    "views": 1207,
+    "reach": 1069,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7404,
-    "ig_reels_video_view_total_time": 7922340
+    "ig_reels_avg_watch_time": 7415,
+    "ig_reels_video_view_total_time": 7949423
    }
   },
   {
@@ -137,15 +137,15 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 301,
-    "reach": 275,
+    "views": 302,
+    "reach": 276,
     "likes": 3,
     "comments": 0,
     "shares": 2,
     "saved": 4,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 6317,
-    "ig_reels_video_view_total_time": 1857362
+    "ig_reels_avg_watch_time": 6300,
+    "ig_reels_video_view_total_time": 1858697
    }
   },
   {
@@ -175,15 +175,15 @@
    "comments_count": 0,
    "caption_anfang": "8 Stunden geschlafen und trotzdem platt? 😴 Das ist Schlafträ",
    "insights": {
-    "views": 131,
-    "reach": 116,
+    "views": 132,
+    "reach": 117,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5129,
-    "ig_reels_video_view_total_time": 641145
+    "ig_reels_avg_watch_time": 5102,
+    "ig_reels_video_view_total_time": 642942
    }
   },
   {
@@ -251,15 +251,15 @@
    "comments_count": 0,
    "caption_anfang": "#akku #gutzuwissen #haushalttipps #technik",
    "insights": {
-    "views": 121,
-    "reach": 114,
+    "views": 122,
+    "reach": 115,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 9579,
-    "ig_reels_video_view_total_time": 1159126
+    "ig_reels_avg_watch_time": 9516,
+    "ig_reels_video_view_total_time": 1160977
    }
   },
   {
