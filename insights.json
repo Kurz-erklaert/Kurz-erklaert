@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-02T05:56:19.815324Z",
+ "abgerufen": "2026-12-02T07:44:09.638434Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 47,
+  "media_count": 48,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"As6QEnFnDzc0nmyzekJ9"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AsNZQm9YT8q_QtKMZeBX"
  },
  "reels": [
+  {
+   "id": "17887146642629392",
+   "timestamp": "2026-12-02T07:43:32+0000",
+   "permalink": "https://www.instagram.com/reel/DgcC2wXg3Z1/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18103702169435917",
    "timestamp": "2026-12-01T17:54:45+0000",
