@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-02T13:44:16.818436Z",
+ "abgerufen": "2026-12-02T17:53:48.875718Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 49,
+  "media_count": 50,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AP8entgbb4JHGCHnAJiv"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADcI0Hp3slQBQOExO9Fw"
  },
  "reels": [
+  {
+   "id": "18125388896109890",
+   "timestamp": "2026-12-02T17:53:18+0000",
+   "permalink": "https://www.instagram.com/reel/DgdIomgBQOL/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17887146642629392",
    "timestamp": "2026-12-02T07:43:32+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
    "insights": {
-    "views": 124,
-    "reach": 106,
+    "views": 126,
+    "reach": 107,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6466,
-    "ig_reels_video_view_total_time": 698331
+    "ig_reels_avg_watch_time": 6408,
+    "ig_reels_video_view_total_time": 704969
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
    "insights": {
-    "views": 148,
+    "views": 149,
     "reach": 129,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6959,
-    "ig_reels_video_view_total_time": 904677
+    "ig_reels_avg_watch_time": 6920,
+    "ig_reels_video_view_total_time": 906607
    }
   },
   {
@@ -61,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby zieh",
    "insights": {
-    "views": 121,
+    "views": 122,
     "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5078,
-    "ig_reels_video_view_total_time": 573827
+    "ig_reels_avg_watch_time": 5053,
+    "ig_reels_video_view_total_time": 576125
    }
   },
   {
@@ -80,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die S",
    "insights": {
-    "views": 133,
+    "views": 134,
     "reach": 116,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5109,
-    "ig_reels_video_view_total_time": 623358
+    "ig_reels_avg_watch_time": 5080,
+    "ig_reels_video_view_total_time": 624943
    }
   },
   {
@@ -99,15 +118,15 @@
    "comments_count": 0,
    "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
    "insights": {
-    "views": 189,
+    "views": 190,
     "reach": 171,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5185,
-    "ig_reels_video_view_total_time": 933394
+    "ig_reels_avg_watch_time": 5163,
+    "ig_reels_video_view_total_time": 934540
    }
   },
   {
@@ -118,15 +137,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 220,
+    "views": 221,
     "reach": 193,
     "likes": 5,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8524,
-    "ig_reels_video_view_total_time": 1704909
+    "ig_reels_avg_watch_time": 8485,
+    "ig_reels_video_view_total_time": 1705504
    }
   },
   {
@@ -308,15 +327,15 @@
    "comments_count": 0,
    "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
    "insights": {
-    "views": 1664,
+    "views": 1665,
     "reach": 1501,
     "likes": 15,
     "comments": 0,
     "shares": 1,
     "saved": 6,
     "total_interactions": 22,
-    "ig_reels_avg_watch_time": 13770,
-    "ig_reels_video_view_total_time": 20655319
+    "ig_reels_avg_watch_time": 13761,
+    "ig_reels_video_view_total_time": 20656094
    }
   },
   {
