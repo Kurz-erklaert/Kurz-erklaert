@@ -1,1 +1,95 @@
-{"stand":null,"themen":[]}
+{
+ "stand": "2026-12-02",
+ "themen": [
+  {
+   "thema": "Autoscheibe enteisen: kein heißes Wasser",
+   "anlass": "Frost und vereiste Scheiben im Dezember",
+   "bis_datum": "2026-12-12",
+   "hook_idee": "Wer die Scheibe mit heißem Wasser enteist, glaubt, das sei der schnellste Weg. Aber ...",
+   "faktenkern": "Heißes Wasser auf kaltem Glas kann durch den Temperaturschock Spannungsrisse in der Scheibe verursachen; Eiskratzer oder Enteiserspray sind sicherer.",
+   "quelle_hinweis": "ADAC: Eiskratzen und Co. (adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/)",
+   "herkunft": "konkurrenzmuster"
+  },
+  {
+   "thema": "Weihnachtsbaum bleibt länger frisch",
+   "anlass": "Aufstellen des Baums ab Mitte Dezember, Heiligabend 24.12.",
+   "bis_datum": "2026-12-14",
+   "hook_idee": "So nadelt dein Weihnachtsbaum bis Neujahr nicht ab.",
+   "faktenkern": "Ein etwa zwei Meter hoher Baum braucht rund zwei Liter Wasser am Tag, dazu vor dem Aufstellen eine dünne Scheibe vom Stamm absägen und Abstand zur Heizung halten.",
+   "quelle_hinweis": "Ökotest: Tipps für den Weihnachtsbaum; Stiftung Warentest (test.de) zu Brandschutz an Weihnachten; Faktenprüfer gegen zweite Quelle prüfen",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "Umluft statt Ober-/Unterhitze beim Plätzchenbacken",
+   "anlass": "Weihnachtsbäckerei im Advent",
+   "bis_datum": "2026-12-12",
+   "hook_idee": "Wer Plätzchen mit Ober- und Unterhitze backt, zahlt unnötig drauf. Aber ...",
+   "faktenkern": "Umluft spart laut Verbraucherzentrale etwa 15 Prozent Energie gegenüber Ober- und Unterhitze.",
+   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt, einfache Tipps (verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734)",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "LED-Lichterkette statt alter Glühlampen-Kette",
+   "anlass": "Weihnachtsbeleuchtung und Dauerbetrieb im Advent",
+   "bis_datum": "2026-12-10",
+   "hook_idee": "Diese Lichterkette kostet dich jeden Abend mehr als nötig.",
+   "faktenkern": "LED-Leuchtmittel verbrauchen bis zu 90 Prozent weniger Strom als Glüh- und Halogenlampen.",
+   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (siehe oben); Faktenprüfer: Aussage auf Leuchtmittel beschränken, nicht auf konkrete Ketten",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "Spülmaschine oder Handspülen nach dem Festessen",
+   "anlass": "Festtagsgeschirr nach Weihnachten und Silvester",
+   "bis_datum": "2026-12-23",
+   "hook_idee": "Wer von Hand spült, glaubt Wasser und Strom zu sparen. Aber ...",
+   "faktenkern": "Kaum jemand spült von Hand sparsamer als eine moderne Spülmaschine, und das Eco-Programm braucht deutlich weniger Energie.",
+   "quelle_hinweis": "Ökotest: 7 Energiespar-Mythen im Check; für konkrete Zahlen zweite Quelle (Stiftung Warentest oder Umweltbundesamt) vom Faktenprüfer suchen lassen, keine Zahlen ohne Beleg",
+   "herkunft": "konkurrenzmuster"
+  },
+  {
+   "thema": "Kühlschrank-Temperatur: 7 Grad reichen",
+   "anlass": "Festtagsvorräte, Kühlschrank ist an Weihnachten voll",
+   "bis_datum": "2026-12-20",
+   "hook_idee": "Dein Kühlschrank ist wahrscheinlich zu kalt eingestellt und frisst Strom.",
+   "faktenkern": "7 Grad im oberen Fach reichen aus, jedes Grad kälter erhöht den Stromverbrauch um etwa 6 Prozent; Gefrierschrank optimal bei minus 18 Grad.",
+   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (siehe oben). Hinweis: nicht für Hackfleisch/Rohkost-Lagerung verallgemeinern",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "Kippfenster ist kein Lüften",
+   "anlass": "Kältewelle, Winterlüften, Schimmelgefahr in der Heizperiode",
+   "bis_datum": "2027-01-10",
+   "hook_idee": "Wer das Fenster den ganzen Tag kippt, glaubt zu lüften. Aber ...",
+   "faktenkern": "Im Winter reichen 3 bis 5 Minuten Stoßlüften mit ganz geöffnetem Fenster; Kippen ist nur als Ergänzung in Bad oder Küche gedacht.",
+   "quelle_hinweis": "Verbraucherzentrale: Heizen und Lüften, so geht's richtig (verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426)",
+   "herkunft": "trend"
+  },
+  {
+   "thema": "Wäsche in der Wohnung trocknen ohne Schimmel",
+   "anlass": "Winter: Wäsche kann nicht draußen trocknen, Schimmelgefahr durch Feuchte",
+   "bis_datum": "2027-01-20",
+   "hook_idee": "Wer Wäsche im Wohnzimmer trocknet, riskiert Schimmel. Außer er macht das.",
+   "faktenkern": "Lufttrocknung ist sparsamer als der Trockner; dabei sollte die Luftfeuchte unter etwa 50 Prozent bleiben, bei beschlagenen Fenstern lüften.",
+   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (Lufttrocknung) und Heizen und Lüften (Luftfeuchte 40 bis 60 Prozent, über 50 Prozent lüften)",
+   "herkunft": "trend"
+  },
+  {
+   "thema": "Heizkörper nicht zustellen",
+   "anlass": "Heizperiode, Möbel und Vorhänge vor Heizkörpern",
+   "bis_datum": "2027-01-15",
+   "hook_idee": "Dieses Möbelstück vor deiner Heizung kostet dich Wärme.",
+   "faktenkern": "Möbel vor Heizkörpern und kalten Außenwänden behindern die Luftzirkulation, was vor allem in schlecht gedämmten Gebäuden Wärme und Komfort kostet.",
+   "quelle_hinweis": "Verbraucherzentrale: Heizen und Lüften (siehe oben). Oberthema Heizung: nicht vor dem 27.12. veröffentlichen (4 Wochen Abstand zu Heizung entlüften); Faktenprüfer: keine Prozentzahlen ohne Beleg",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "Heizung beim Weggehen absenken statt ganz aus",
+   "anlass": "Neujahr und Kälte: Wohnung wird wegen Urlaub oder Arbeit leer",
+   "bis_datum": "2027-01-17",
+   "hook_idee": "Wer die Heizung den ganzen Tag laufen lässt, glaubt, das sei billiger. Aber ...",
+   "faktenkern": "Wer Räume ein bis zwei Stunden nicht nutzt, spart durch Absenken Energie, sollte aber nicht dauerhaft unter etwa 17 Grad gehen (Schimmelgefahr).",
+   "quelle_hinweis": "Ökotest: 7 Energiespar-Mythen im Check (Mythos Heizung dauerhaft an); Verbraucherzentrale: Heizen und Lüften (16 bis 18 Grad Mindesttemperatur). Oberthema Heizung: nicht vor dem 27.12. veröffentlichen",
+   "herkunft": "konkurrenzmuster"
+  }
+ ]
+}
