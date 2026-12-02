@@ -1,0 +1,20 @@
+{
+ "id": "k05_stromkosten",
+ "thema": "Stromkosten selbst ausrechnen",
+ "kategorie": "Energie",
+ "hook": "versprechen",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-02",
+ "quellen": [
+  {"titel": "Verbraucherzentrale Rheinland-Pfalz: Stromkosten senken (Broschüre 2023)", "url": "https://www.verbraucherzentrale-rlp.de/sites/default/files/2023-05/rz_vz_energie-stromkosten_2023_web.pdf"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Strom sparen", "titel": "So rechnest du in 10 Sekunden aus, was ein Gerät kostet", "text": "Eine Formel, drei Beispiele."},
+  {"typ": "punkt", "nr": "1", "titel": "Die Formel", "text": "Watt mal Stunden pro Jahr, geteilt durch 1.000, ergibt Kilowattstunden. Mal Strompreis ergibt die Jahreskosten. Setz deinen eigenen Tarif ein."},
+  {"typ": "punkt", "nr": "2", "titel": "Router: etwa 90 bis 180 kWh im Jahr", "text": "Bei 15 Watt im Dauerbetrieb sind es 131,4 kWh. Nachts 8 Stunden aus spart laut Broschüre etwa ein Drittel."},
+  {"typ": "punkt", "nr": "3", "titel": "Spielekonsole: 300 Watt, 3 Stunden täglich", "text": "Das sind 328,5 kWh im Jahr, bei 40 Cent je kWh rund 130 Euro."},
+  {"typ": "punkt", "nr": "4", "titel": "Glühlampe gegen LED", "text": "Eine 60-Watt-Lampe, täglich 4 Stunden an, gegen eine 6-bis-7-Watt-LED getauscht, spart etwa 80 kWh. Die LED kostet etwa 5 Euro."},
+  {"typ": "schluss", "titel": "Unsicher? Nachmessen.", "text": "Ein Zwischenstecker-Messgerät gibt es ab etwa 10 Euro. Er zeigt, was ein Gerät wirklich zieht."}
+ ],
+ "caption": "Stromkosten berechnen geht schnell: Watt mal Stunden pro Jahr geteilt durch 1.000, dann mal deinen Strompreis. ⚡ Ein Router im Dauerbetrieb kommt so auf etwa 131 kWh im Jahr.\nSpeichern und beim nächsten Gerät nachrechnen 🔖\nWelches Gerät würdest du zuerst nachrechnen? 👇\nQuelle: Verbraucherzentrale Rheinland-Pfalz\n#stromkosten #stromsparen #energiesparen #alltagswissen #kurzwissen"
+}

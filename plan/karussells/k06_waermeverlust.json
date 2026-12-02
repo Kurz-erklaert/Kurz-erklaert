@@ -1,0 +1,21 @@
+{
+ "id": "k06_waermeverlust",
+ "thema": "Wärmeverluste im Winter",
+ "kategorie": "Energie",
+ "hook": "frage",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-02",
+ "quellen": [
+  {"titel": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel", "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"},
+  {"titel": "Verbraucherzentrale: Heizung, 10 einfache Tipps zum Heizkosten sparen", "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Heizkosten", "titel": "Wo geht in deiner Wohnung Heizwärme verloren?", "text": "Vier Stellen, die oft vergessen werden."},
+  {"typ": "punkt", "nr": "1", "titel": "Rollläden nachts schließen", "text": "Laut Umweltbundesamt sinken die Wärmeverluste über das Fenster so um rund 20 Prozent. Zugezogene Gardinen verstärken den Effekt."},
+  {"typ": "punkt", "nr": "2", "titel": "Rollladenkasten dämmen", "text": "Pro Quadratmeter sind laut Verbraucherzentrale bis zu 10 Euro im Jahr drin. In Mietwohnungen vorher den Vermieter fragen."},
+  {"typ": "punkt", "nr": "3", "titel": "Heizkörpernischen dämmen", "text": "Pro Quadratmeter Nische gehen laut Verbraucherzentrale bis zu 30 Euro Heizwärme im Jahr verloren."},
+  {"typ": "punkt", "nr": "4", "titel": "Heizungsrohre dämmen", "text": "Bis zu 10 Euro pro Meter und Jahr, sagt die Verbraucherzentrale. Die Dämmung amortisiert sich oft in unter einem Jahr."},
+  {"typ": "schluss", "titel": "Klein anfangen: Rollläden abends runter.", "text": "Das kostet nichts. Bei Dämmarbeiten im Zweifel den Fachbetrieb fragen."}
+ ],
+ "caption": "Heizkosten sparen im Winter: Wer abends die Rollläden schließt, senkt laut Umweltbundesamt die Wärmeverluste am Fenster um rund 20 Prozent. 🏠 Auch Nischen und Rohre lohnen einen Blick.\nSpeichern für den nächsten Heizungs-Check 🔖\nAn welcher Stelle zieht es bei dir am meisten? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#heizkostensparen #winter #rollladen #alltagswissen #kurzwissen"
+}

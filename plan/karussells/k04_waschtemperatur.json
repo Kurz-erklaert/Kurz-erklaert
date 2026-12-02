@@ -1,0 +1,20 @@
+{
+ "id": "k04_waschtemperatur",
+ "thema": "Waschtemperatur-Mythen",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-02",
+ "quellen": [
+  {"titel": "Verbraucherzentrale: Waschmaschine, Wasser und Strom sparen", "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/verbrauch-so-lassen-sich-wasser-und-strom-sparen-8290"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Waschmaschine", "titel": "Wer immer 60 Grad wäscht, glaubt, nur dann wird es sauber", "text": "Vier Waschtipps im Check."},
+  {"typ": "punkt", "nr": "1", "titel": "Mythos: Sauber wird es nur heiß", "text": "Fakt: Laut Verbraucherzentrale wird Wäsche in aller Regel bei 30 bis 40 Grad mit Kompaktwaschmittel sauber."},
+  {"typ": "punkt", "nr": "2", "titel": "Das Aufheizen kostet am meisten", "text": "Das Erwärmen des Wassers verursacht laut Verbraucherzentrale den größten Energiebedarf der Maschine."},
+  {"typ": "punkt", "nr": "3", "titel": "Mythos: Vorwäsche gehört dazu", "text": "Fakt: Der Vorwaschgang ist nur bei sehr stark verschmutzter Wäsche nötig."},
+  {"typ": "punkt", "nr": "4", "titel": "Mythos: Halb voll ist egal", "text": "Auch große Maschinen mit 8 oder 9 kg sind laut Verbraucherzentrale nur sparsam, wenn sie voll beladen sind."},
+  {"typ": "schluss", "titel": "60 Grad? Ein- bis zweimal im Monat.", "text": "Das hilft gegen Keime und Gerüche in der Trommel. Im Alltag reichen meist 30 bis 40 Grad."}
+ ],
+ "caption": "Waschtemperatur: 30 oder 40 Grad reichen meist, sagt die Verbraucherzentrale. 🧺 Heiß waschen ist nur ein- bis zweimal im Monat nötig, gegen Keime und Gerüche in der Trommel.\nSpeichern, bevor du das nächste Mal 60 Grad wählst 🔖\nMit wie viel Grad wäschst du meistens? 👇\nQuelle: Verbraucherzentrale\n#waschmaschine #energiesparen #waschtemperatur #alltagswissen #kurzwissen"
+}

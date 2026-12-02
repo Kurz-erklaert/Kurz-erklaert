@@ -42,5 +42,50 @@
    "karussell/k03_heizmythen/05.jpg"
   ],
   "caption": "Wer die Heizung auf Stufe 5 dreht, glaubt an den Turbo. Den gibt es nicht 🔥 Stufe 5 heizt nur länger. Und ganz abdrehen spart nicht automatisch mehr.\nSpeichern und an den Mitbewohner schicken 🔖\nWelchen Mythos hast du auch geglaubt? 👇\nQuellen: co2online, Verbraucherzentrale\n#heizen #heizkosten #heizmythen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k04_waschtemperatur",
+  "name": "Waschtemperatur-Mythen",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k04_waschtemperatur/01.jpg",
+   "karussell/k04_waschtemperatur/02.jpg",
+   "karussell/k04_waschtemperatur/03.jpg",
+   "karussell/k04_waschtemperatur/04.jpg",
+   "karussell/k04_waschtemperatur/05.jpg",
+   "karussell/k04_waschtemperatur/06.jpg"
+  ],
+  "caption": "Waschtemperatur: 30 oder 40 Grad reichen meist, sagt die Verbraucherzentrale. 🧺 Heiß waschen ist nur ein- bis zweimal im Monat nötig, gegen Keime und Gerüche in der Trommel.\nSpeichern, bevor du das nächste Mal 60 Grad wählst 🔖\nMit wie viel Grad wäschst du meistens? 👇\nQuelle: Verbraucherzentrale\n#waschmaschine #energiesparen #waschtemperatur #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k05_stromkosten",
+  "name": "Stromkosten selbst ausrechnen",
+  "hook": "versprechen",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k05_stromkosten/01.jpg",
+   "karussell/k05_stromkosten/02.jpg",
+   "karussell/k05_stromkosten/03.jpg",
+   "karussell/k05_stromkosten/04.jpg",
+   "karussell/k05_stromkosten/05.jpg",
+   "karussell/k05_stromkosten/06.jpg"
+  ],
+  "caption": "Stromkosten berechnen geht schnell: Watt mal Stunden pro Jahr geteilt durch 1.000, dann mal deinen Strompreis. ⚡ Ein Router im Dauerbetrieb kommt so auf etwa 131 kWh im Jahr.\nSpeichern und beim nächsten Gerät nachrechnen 🔖\nWelches Gerät würdest du zuerst nachrechnen? 👇\nQuelle: Verbraucherzentrale Rheinland-Pfalz\n#stromkosten #stromsparen #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k06_waermeverlust",
+  "name": "Wärmeverluste im Winter",
+  "hook": "frage",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k06_waermeverlust/01.jpg",
+   "karussell/k06_waermeverlust/02.jpg",
+   "karussell/k06_waermeverlust/03.jpg",
+   "karussell/k06_waermeverlust/04.jpg",
+   "karussell/k06_waermeverlust/05.jpg",
+   "karussell/k06_waermeverlust/06.jpg"
+  ],
+  "caption": "Heizkosten sparen im Winter: Wer abends die Rollläden schließt, senkt laut Umweltbundesamt die Wärmeverluste am Fenster um rund 20 Prozent. 🏠 Auch Nischen und Rohre lohnen einen Blick.\nSpeichern für den nächsten Heizungs-Check 🔖\nAn welcher Stelle zieht es bei dir am meisten? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#heizkostensparen #winter #rollladen #alltagswissen #kurzwissen"
  }
 ]
