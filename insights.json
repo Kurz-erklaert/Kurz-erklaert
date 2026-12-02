@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-01T21:47:10.988965Z",
+ "abgerufen": "2026-12-02T05:56:19.815324Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYWjh557R6MjeI-LIco-"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"As6QEnFnDzc0nmyzekJ9"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
    "insights": {
-    "views": 143,
-    "reach": 125,
+    "views": 144,
+    "reach": 126,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6931,
-    "ig_reels_video_view_total_time": 866438
+    "ig_reels_avg_watch_time": 6895,
+    "ig_reels_video_view_total_time": 868885
    }
   },
   {
@@ -118,15 +118,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1207,
+    "views": 1208,
     "reach": 1069,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7415,
-    "ig_reels_video_view_total_time": 7949423
+    "ig_reels_avg_watch_time": 7410,
+    "ig_reels_video_view_total_time": 7951325
    }
   },
   {
