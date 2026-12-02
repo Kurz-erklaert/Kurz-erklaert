@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T17:53:48.875718Z",
+ "abgerufen": "2026-12-02T21:47:39.889299Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,45 +12,45 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADcI0Hp3slQBQOExO9Fw"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AczmgvkPAog5-vbE3k67"
  },
  "reels": [
   {
    "id": "18125388896109890",
    "timestamp": "2026-12-02T17:53:18+0000",
    "permalink": "https://www.instagram.com/reel/DgdIomgBQOL/",
-   "like_count": 0,
+   "like_count": 4,
    "comments_count": 0,
    "caption_anfang": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 90,
+    "reach": 57,
+    "likes": 4,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 6445,
+    "ig_reels_video_view_total_time": 393192
    }
   },
   {
    "id": "17887146642629392",
    "timestamp": "2026-12-02T07:43:32+0000",
    "permalink": "https://www.instagram.com/reel/DgcC2wXg3Z1/",
-   "like_count": 2,
+   "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
    "insights": {
-    "views": 126,
-    "reach": 107,
-    "likes": 2,
+    "views": 128,
+    "reach": 109,
+    "likes": 3,
     "comments": 0,
     "shares": 1,
     "saved": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6408,
-    "ig_reels_video_view_total_time": 704969
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6294,
+    "ig_reels_video_view_total_time": 711299
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
    "insights": {
-    "views": 149,
+    "views": 150,
     "reach": 129,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6920,
-    "ig_reels_video_view_total_time": 906607
+    "ig_reels_avg_watch_time": 6877,
+    "ig_reels_video_view_total_time": 907764
    }
   },
   {
