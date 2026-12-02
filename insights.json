@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-02T07:44:09.638434Z",
+ "abgerufen": "2026-12-02T13:44:16.818436Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 48,
+  "media_count": 49,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AsNZQm9YT8q_QtKMZeBX"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AP8entgbb4JHGCHnAJiv"
  },
  "reels": [
   {
    "id": "17887146642629392",
    "timestamp": "2026-12-02T07:43:32+0000",
    "permalink": "https://www.instagram.com/reel/DgcC2wXg3Z1/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 124,
+    "reach": 106,
+    "likes": 2,
     "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6466,
+    "ig_reels_video_view_total_time": 698331
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
    "insights": {
-    "views": 144,
-    "reach": 126,
+    "views": 148,
+    "reach": 129,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6895,
-    "ig_reels_video_view_total_time": 868885
+    "ig_reels_avg_watch_time": 6959,
+    "ig_reels_video_view_total_time": 904677
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby zieh",
    "insights": {
-    "views": 119,
-    "reach": 109,
+    "views": 121,
+    "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5112,
-    "ig_reels_video_view_total_time": 572612
+    "ig_reels_avg_watch_time": 5078,
+    "ig_reels_video_view_total_time": 573827
    }
   },
   {
@@ -80,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die S",
    "insights": {
-    "views": 132,
+    "views": 133,
     "reach": 116,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5145,
-    "ig_reels_video_view_total_time": 622599
+    "ig_reels_avg_watch_time": 5109,
+    "ig_reels_video_view_total_time": 623358
    }
   },
   {
@@ -99,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
    "insights": {
-    "views": 188,
+    "views": 189,
     "reach": 171,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5210,
-    "ig_reels_video_view_total_time": 932698
+    "ig_reels_avg_watch_time": 5185,
+    "ig_reels_video_view_total_time": 933394
    }
   },
   {
@@ -118,15 +118,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 218,
+    "views": 220,
     "reach": 193,
     "likes": 5,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8560,
-    "ig_reels_video_view_total_time": 1703476
+    "ig_reels_avg_watch_time": 8524,
+    "ig_reels_video_view_total_time": 1704909
    }
   },
   {
@@ -137,15 +137,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1208,
+    "views": 1210,
     "reach": 1069,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7410,
-    "ig_reels_video_view_total_time": 7951325
+    "ig_reels_avg_watch_time": 7398,
+    "ig_reels_video_view_total_time": 7953299
    }
   },
   {
@@ -156,15 +156,15 @@
    "comments_count": 0,
    "caption_anfang": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden set",
    "insights": {
-    "views": 119,
+    "views": 121,
     "reach": 108,
     "likes": 3,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4417,
-    "ig_reels_video_view_total_time": 507960
+    "ig_reels_avg_watch_time": 4392,
+    "ig_reels_video_view_total_time": 509566
    }
   },
   {
@@ -175,15 +175,15 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 302,
+    "views": 303,
     "reach": 276,
     "likes": 3,
     "comments": 0,
     "shares": 2,
     "saved": 4,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 6300,
-    "ig_reels_video_view_total_time": 1858697
+    "ig_reels_avg_watch_time": 6282,
+    "ig_reels_video_view_total_time": 1859489
    }
   },
   {
@@ -251,15 +251,15 @@
    "comments_count": 0,
    "caption_anfang": "#fenster #nass #gutzuwissen #haushalt #haushalttipps",
    "insights": {
-    "views": 130,
+    "views": 131,
     "reach": 117,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5684,
-    "ig_reels_video_view_total_time": 693459
+    "ig_reels_avg_watch_time": 5643,
+    "ig_reels_video_view_total_time": 694175
    }
   },
   {
@@ -270,15 +270,15 @@
    "comments_count": 0,
    "caption_anfang": "#schlaf #schlafträgheit #alltag #müde #gutzuwissen",
    "insights": {
-    "views": 148,
+    "views": 149,
     "reach": 126,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 9028,
-    "ig_reels_video_view_total_time": 1182694
+    "ig_reels_avg_watch_time": 8963,
+    "ig_reels_video_view_total_time": 1183235
    }
   },
   {
@@ -289,15 +289,15 @@
    "comments_count": 0,
    "caption_anfang": "#akku #gutzuwissen #haushalttipps #technik",
    "insights": {
-    "views": 122,
+    "views": 123,
     "reach": 115,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 9516,
-    "ig_reels_video_view_total_time": 1160977
+    "ig_reels_avg_watch_time": 9444,
+    "ig_reels_video_view_total_time": 1161706
    }
   },
   {
