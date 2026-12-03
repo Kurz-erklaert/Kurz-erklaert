@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-03T13:49:22.085809Z",
+ "abgerufen": "2026-12-03T17:59:35.355525Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 27,
-  "media_count": 52,
+  "followers_count": 28,
+  "media_count": 53,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJCY9N1wLUhcSlY68cEk"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AoqWy_5IbtS3afEysy-F"
  },
  "reels": [
+  {
+   "id": "18104874185397380",
+   "timestamp": "2026-12-03T17:59:03+0000",
+   "permalink": "https://www.instagram.com/reel/DgfuGH7ilc0/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18193823476411562",
    "timestamp": "2026-12-03T07:43:29+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
    "insights": {
-    "views": 124,
-    "reach": 111,
+    "views": 130,
+    "reach": 117,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4515,
-    "ig_reels_video_view_total_time": 501185
+    "ig_reels_avg_watch_time": 4375,
+    "ig_reels_video_view_total_time": 507578
    }
   },
   {
@@ -289,15 +308,15 @@
    "comments_count": 0,
    "caption_anfang": "#fenster #nass #gutzuwissen #haushalt #haushalttipps",
    "insights": {
-    "views": 131,
-    "reach": 117,
+    "views": 132,
+    "reach": 118,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5643,
-    "ig_reels_video_view_total_time": 694175
+    "ig_reels_avg_watch_time": 5628,
+    "ig_reels_video_view_total_time": 697973
    }
   },
   {
@@ -910,36 +929,6 @@
    "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
-   "fehler": {
-    "views": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "reach": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "likes": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "comments": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "shares": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "saved": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "total_interactions": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_video_view_total_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er"
-   },
-   "insights": {
-    "views": null,
-    "reach": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saved": null,
-    "total_interactions": null,
-    "ig_reels_avg_watch_time": null,
-    "ig_reels_video_view_total_time": null
-   }
-  },
-  {
-   "id": "17859365001351745",
-   "timestamp": "2025-05-10T12:09:18+0000",
-   "permalink": "https://www.instagram.com/reel/DJePQnkoOSB/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou #funnyvideos #funny #memes #meme #funnymemes",
    "fehler": {
     "views": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
     "reach": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
