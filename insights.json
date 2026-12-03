@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T21:47:39.889299Z",
+ "abgerufen": "2026-12-03T06:03:31.727051Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AczmgvkPAog5-vbE3k67"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzBieXX8yyYEkKJnQGZy"
  },
  "reels": [
   {
    "id": "18125388896109890",
    "timestamp": "2026-12-02T17:53:18+0000",
    "permalink": "https://www.instagram.com/reel/DgdIomgBQOL/",
-   "like_count": 4,
+   "like_count": 5,
    "comments_count": 0,
    "caption_anfang": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig ",
    "insights": {
-    "views": 90,
-    "reach": 57,
-    "likes": 4,
+    "views": 180,
+    "reach": 142,
+    "likes": 5,
     "comments": 0,
     "shares": 1,
     "saved": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 6445,
-    "ig_reels_video_view_total_time": 393192
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 7306,
+    "ig_reels_video_view_total_time": 1074104
    }
   },
   {
