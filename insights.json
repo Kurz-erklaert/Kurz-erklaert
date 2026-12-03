@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-03T06:03:31.727051Z",
+ "abgerufen": "2026-12-03T07:43:59.393297Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 50,
+  "media_count": 51,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzBieXX8yyYEkKJnQGZy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuD7MHsp3X4Ehsw8T-mv"
  },
  "reels": [
+  {
+   "id": "18193823476411562",
+   "timestamp": "2026-12-03T07:43:29+0000",
+   "permalink": "https://www.instagram.com/reel/DgenpXCRfJV/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18125388896109890",
    "timestamp": "2026-12-02T17:53:18+0000",
@@ -30,8 +49,8 @@
     "shares": 1,
     "saved": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 7306,
-    "ig_reels_video_view_total_time": 1074104
+    "ig_reels_avg_watch_time": 7373,
+    "ig_reels_video_view_total_time": 1091229
    }
   },
   {
@@ -948,36 +967,6 @@
    "id": "17847085092468698",
    "timestamp": "2025-05-09T17:44:26+0000",
    "permalink": "https://www.instagram.com/reel/DJcQ6GAoBc7/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou",
-   "fehler": {
-    "views": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "reach": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "likes": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "comments": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "shares": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "saved": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "total_interactions": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_video_view_total_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er"
-   },
-   "insights": {
-    "views": null,
-    "reach": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saved": null,
-    "total_interactions": null,
-    "ig_reels_avg_watch_time": null,
-    "ig_reels_video_view_total_time": null
-   }
-  },
-  {
-   "id": "17909091588103836",
-   "timestamp": "2025-05-08T16:34:41+0000",
-   "permalink": "https://www.instagram.com/reel/DJZkIdmoTUf/",
    "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "#thankyou",
