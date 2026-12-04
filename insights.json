@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-04T18:03:03.854216Z",
+ "abgerufen": "2026-12-04T20:40:02.638653Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ArXHMkw0McDcVi8JWmuq"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwYajnQ5vXMLK_7tMjgr"
  },
  "reels": [
   {
    "id": "18047966183835411",
    "timestamp": "2026-12-04T18:02:32+0000",
    "permalink": "https://www.instagram.com/reel/DgiTSYCui1l/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquel",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 121,
+    "reach": 109,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5855,
+    "ig_reels_video_view_total_time": 626546
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
    "insights": {
-    "views": 307,
-    "reach": 246,
+    "views": 317,
+    "reach": 256,
     "likes": 6,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 10770,
-    "ig_reels_video_view_total_time": 2681916
+    "ig_reels_avg_watch_time": 10692,
+    "ig_reels_video_view_total_time": 2769385
    }
   },
   {
