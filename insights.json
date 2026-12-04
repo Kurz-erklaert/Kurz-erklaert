@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-04T12:59:41.677603Z",
+ "abgerufen": "2026-12-04T18:03:03.854216Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 55,
+  "media_count": 56,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzfQSVWSCmCs_wVesPYX"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ArXHMkw0McDcVi8JWmuq"
  },
  "reels": [
+  {
+   "id": "18047966183835411",
+   "timestamp": "2026-12-04T18:02:32+0000",
+   "permalink": "https://www.instagram.com/reel/DgiTSYCui1l/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquel",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17919264351284585",
    "timestamp": "2026-12-04T07:15:36+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
    "insights": {
-    "views": 277,
-    "reach": 222,
+    "views": 307,
+    "reach": 246,
     "likes": 6,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 11284,
-    "ig_reels_video_view_total_time": 2527782
+    "ig_reels_avg_watch_time": 10770,
+    "ig_reels_video_view_total_time": 2681916
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
    "insights": {
-    "views": 122,
-    "reach": 111,
+    "views": 123,
+    "reach": 112,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5957,
-    "ig_reels_video_view_total_time": 667281
+    "ig_reels_avg_watch_time": 5920,
+    "ig_reels_video_view_total_time": 668969
    }
   },
   {
@@ -855,36 +874,6 @@
    "id": "18079172557692494",
    "timestamp": "2025-05-14T13:50:13+0000",
    "permalink": "https://www.instagram.com/reel/DJouEWhoYt1/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
-   "fehler": {
-    "views": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "reach": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "likes": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "comments": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "shares": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "saved": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "total_interactions": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_video_view_total_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er"
-   },
-   "insights": {
-    "views": null,
-    "reach": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saved": null,
-    "total_interactions": null,
-    "ig_reels_avg_watch_time": null,
-    "ig_reels_video_view_total_time": null
-   }
-  },
-  {
-   "id": "17883106629277959",
-   "timestamp": "2025-05-13T12:36:20+0000",
-   "permalink": "https://www.instagram.com/reel/DJmA0FbIINh/",
    "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
