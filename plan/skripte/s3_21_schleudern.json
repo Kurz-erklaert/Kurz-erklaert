@@ -1,0 +1,101 @@
+{
+ "id": "s3_21_schleudern",
+ "thema": "Schleudern vor dem Trockner",
+ "kategorie": "Haushalt",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler beim Waschen",
+    "macht das Trocknen oft teurer."
+   ],
+   "schluesselwoerter": [
+    "Trocknen",
+    "teurer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Wäsche kommt noch",
+    "sehr nass in den Trockner."
+   ],
+   "schluesselwoerter": [
+    "nass"
+   ]
+  },
+  {
+   "zeilen": [
+    "Das restliche Wasser muss dort mit Wärme raus,",
+    "und das kostet viel mehr Energie als Schleudern.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Wärme",
+    "Energie"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schleudere so hoch,",
+    "wie es die Wäsche verträgt."
+   ],
+   "schluesselwoerter": [
+    "hoch,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Füll den Trockner gut,",
+    "aber überlade ihn nicht."
+   ],
+   "schluesselwoerter": [
+    "gut,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nutz die Leine,",
+    "wenn du gut lüften kannst."
+   ],
+   "schluesselwoerter": [
+    "Leine,",
+    "lüften"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Schleudern, füllen, Leine."
+   ],
+   "schluesselwoerter": [
+    "Schleudern,",
+    "füllen,",
+    "Leine."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Schleudern",
+  "füllen",
+  "Leine"
+ ],
+ "bildideen": [
+  "Trockner mit Stromzähler und Münzen",
+  "Tropfende Wäsche wandert in den Trockner",
+  "Wassertropfen verdampfen, großer Energiebalken neben kleinem",
+  "Drehzahlwahl der Waschmaschine steigt nach oben",
+  "Trockentrommel gut gefüllt mit etwas Luft oben",
+  "Wäscheständer neben offenem Fenster",
+  "Trockene Wäsche gefaltet, Merkwörter"
+ ],
+ "caption": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche braucht dort viel Wärme, bis sie trocken ist.\nHoch schleudern 🌀 Trommel gut füllen 👕 Leine nutzen 🌬️ (Pflegeetikett beachten. Beim Trocknen in der Wohnung gut lüften, sonst droht Schimmel.)\nTrockner oder Wäscheständer, was nutzt du im Winter? 👇\nStimme: KI 🎙️\n#schleudern #trockner #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

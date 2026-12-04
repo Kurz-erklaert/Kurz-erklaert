@@ -1,0 +1,101 @@
+{
+ "id": "s3_18_autoscheibe",
+ "thema": "Autoscheibe enteisen",
+ "kategorie": "Technik",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So wird deine vereiste Autoscheibe",
+    "schonend wieder frei."
+   ],
+   "schluesselwoerter": [
+    "schonend",
+    "frei."
+   ]
+  },
+  {
+   "zeilen": [
+    "Heißes Wasser ist dafür",
+    "keine gute Idee."
+   ],
+   "schluesselwoerter": [
+    "Heißes"
+   ]
+  },
+  {
+   "zeilen": [
+    "Der plötzliche Temperaturwechsel kann das Glas",
+    "unter Spannung setzen und Risse verursachen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Temperaturwechsel",
+    "Risse"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Nimm einen Eiskratzer",
+    "aus Kunststoff."
+   ],
+   "schluesselwoerter": [
+    "Kunststoff."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Enteiserspray",
+    "kann das Eis anlösen."
+   ],
+   "schluesselwoerter": [
+    "Enteiserspray"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Leg abends eine Folie",
+    "auf die Frontscheibe."
+   ],
+   "schluesselwoerter": [
+    "abends",
+    "Folie"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Kratzer, Spray, Folie."
+   ],
+   "schluesselwoerter": [
+    "Kratzer,",
+    "Spray,",
+    "Folie."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Kratzer",
+  "Spray",
+  "Folie"
+ ],
+ "bildideen": [
+  "Auto mit vereister Frontscheibe im Morgenlicht",
+  "Wasserkocher vor der Scheibe, rotes Verbotszeichen",
+  "Glasscheibe mit Temperaturpfeilen und feinem Riss",
+  "Kunststoffkratzer schiebt Eis von der Scheibe",
+  "Sprühflasche, Eis wird weich",
+  "Abdeckfolie liegt abends auf der Frontscheibe",
+  "Freie Scheibe, Merkwörter"
+ ],
+ "caption": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temperaturwechsel kann Risse im Glas verursachen.\nKunststoffkratzer 🚗 Enteiserspray 🧴 Folie am Abend 🌙 (Vor der Fahrt alle Scheiben ganz freimachen, kein kleines Guckloch. Den Motor dabei nicht warmlaufen lassen.)\nKratzt du morgens oder deckst du abends ab? 👇\nStimme: KI 🎙️\n#autoscheibe #eiskratzen #alltagswissen #kurzwissen #wintertipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

@@ -1,0 +1,101 @@
+{
+ "id": "s3_24_dichtung",
+ "thema": "Kühlschrankdichtung prüfen",
+ "kategorie": "Haushalt",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So findest du eine undichte",
+    "Kühlschranktür in einer Minute."
+   ],
+   "schluesselwoerter": [
+    "undichte",
+    "Minute."
+   ]
+  },
+  {
+   "zeilen": [
+    "Eine kaputte Dichtung",
+    "lässt ständig Wärme hinein."
+   ],
+   "schluesselwoerter": [
+    "Dichtung"
+   ]
+  },
+  {
+   "zeilen": [
+    "Dann muss der Kühlschrank öfter nachkühlen,",
+    "und das verbraucht zusätzlich Strom.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "nachkühlen,",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Leg eine leuchtende",
+    "Taschenlampe in den Kühlschrank."
+   ],
+   "schluesselwoerter": [
+    "Taschenlampe"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Tür zu, Raum dunkel,",
+    "und such nach Lichtschein."
+   ],
+   "schluesselwoerter": [
+    "dunkel,",
+    "Lichtschein."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Ist die Dichtung defekt,",
+    "lass sie bald ersetzen."
+   ],
+   "schluesselwoerter": [
+    "ersetzen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Lampe, dunkel, ersetzen."
+   ],
+   "schluesselwoerter": [
+    "Lampe,",
+    "dunkel,",
+    "ersetzen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Lampe",
+  "dunkel",
+  "ersetzen"
+ ],
+ "bildideen": [
+  "Kühlschranktür mit Lupe an der Dichtung",
+  "Spalt in der Dichtung, warme Luftpfeile nach innen",
+  "Kompressor läuft, Stromzähler dreht",
+  "Eingeschaltete Taschenlampe im Kühlschrankfach",
+  "Dunkle Küche, schmaler Lichtstreifen an der Tür",
+  "Neue Dichtung wird in die Tür gedrückt",
+  "Dicht schließender Kühlschrank, Merkwörter"
+ ],
+ "caption": "Kühlschrankdichtung prüfen mit der Taschenlampe 🔦 Ist die Dichtung beschädigt, geht ständig Energie verloren.\nLampe hinein 💡 Raum abdunkeln 🌑 Defekte Dichtung ersetzen 🔧 (Beim Austausch auf das passende Modell achten, bei Unsicherheit Kundendienst fragen.)\nHast du deine Dichtung schon mal geprüft? 👇\nStimme: KI 🎙️\n#kühlschrank #dichtung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

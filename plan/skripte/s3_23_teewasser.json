@@ -1,0 +1,100 @@
+{
+ "id": "s3_23_teewasser",
+ "thema": "Teewasser: Wasserkocher richtig nutzen",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler kostet beim",
+    "Teekochen oft unnötig Strom."
+   ],
+   "schluesselwoerter": [
+    "Teekochen",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Oft landet viel mehr Wasser",
+    "im Kocher, als du brauchst."
+   ],
+   "schluesselwoerter": [
+    "mehr"
+   ]
+  },
+  {
+   "zeilen": [
+    "Auch das überflüssige Wasser wird mit erhitzt,",
+    "und diese Energie verpufft meist ungenutzt.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "erhitzt,",
+    "ungenutzt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Miss das Wasser",
+    "direkt mit deiner Tasse ab."
+   ],
+   "schluesselwoerter": [
+    "Tasse"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Nimm für kleine Mengen",
+    "lieber den Wasserkocher."
+   ],
+   "schluesselwoerter": [
+    "Wasserkocher."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Hat er ein Display,",
+    "zieh danach den Stecker."
+   ],
+   "schluesselwoerter": [
+    "Stecker."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abmessen, Kocher, Stecker."
+   ],
+   "schluesselwoerter": [
+    "Abmessen,",
+    "Kocher,",
+    "Stecker."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abmessen",
+  "Kocher",
+  "Stecker"
+ ],
+ "bildideen": [
+  "Teetasse neben randvollem Wasserkocher",
+  "Wasserstand im Kocher weit über der Tassenmenge",
+  "Dampfender Restwasser-Anteil, Energiesymbol verpufft",
+  "Wasser wird aus der Tasse in den Kocher gegossen",
+  "Wasserkocher und Topf auf Herdplatte nebeneinander",
+  "Wasserkocher mit leuchtendem Display, Stecker wird gezogen",
+  "Heiße Teetasse, Merkwörter"
+ ],
+ "caption": "Wasserkocher richtig nutzen: Beim Teewasser zählt die Menge ☕ Jeder Schluck zu viel wird unnötig mit erhitzt.\nMit der Tasse abmessen 📏 Kleine Mengen in den Kocher ⚡ Bei Display Stecker ziehen 🔌\nFüllst du deinen Kocher meistens ganz voll? 👇\nStimme: KI 🎙️\n#wasserkocher #teewasser #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

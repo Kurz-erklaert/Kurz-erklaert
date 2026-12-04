@@ -1,0 +1,100 @@
+{
+ "id": "s3_17_lichterkette",
+ "thema": "LED-Lichterkette statt Glühlampen",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler macht deine",
+    "Weihnachtsdeko unnötig teuer."
+   ],
+   "schluesselwoerter": [
+    "teuer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Alte Lichterketten mit Glühlampen",
+    "ziehen viel mehr Strom."
+   ],
+   "schluesselwoerter": [
+    "Glühlampen"
+   ]
+  },
+  {
+   "zeilen": [
+    "LED-Ketten brauchen nur etwa ein Zehntel davon",
+    "und werden dabei kaum warm.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Zehntel",
+    "warm."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Tausch alte Ketten",
+    "gegen Ketten mit LED."
+   ],
+   "schluesselwoerter": [
+    "LED."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Eine Zeitschaltuhr",
+    "macht nachts das Licht aus."
+   ],
+   "schluesselwoerter": [
+    "Zeitschaltuhr"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Draußen nur Ketten,",
+    "die dafür geeignet sind."
+   ],
+   "schluesselwoerter": [
+    "Draußen",
+    "geeignet"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "LED, Zeitschaltuhr, geeignet."
+   ],
+   "schluesselwoerter": [
+    "LED,",
+    "Zeitschaltuhr,",
+    "geeignet."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "LED",
+  "Zeitschaltuhr",
+  "geeignet"
+ ],
+ "bildideen": [
+  "Lichterkette am Fenster, Stromzähler dreht schnell",
+  "Alte Kette mit Glühlampen, Wärme und Blitzsymbol",
+  "Zwei Ketten im Vergleich, kleiner Verbrauchsbalken bei LED",
+  "Alte Kette wandert in eine Kiste, LED-Kette leuchtet",
+  "Zeitschaltuhr in der Steckdose, Kette geht nachts aus",
+  "Außenkette am Balkon, Verpackung mit Zeichen für draußen",
+  "Leuchtende LED-Kette, Merkwörter"
+ ],
+ "caption": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsbeleuchtung sparsamer 🎄 Alte Ketten ziehen deutlich mehr Strom.\nLED wählen 💡 Zeitschaltuhr nutzen ⏲️ Draußen nur geeignete Ketten 🌧️ (Draußen auf die Schutzart achten, zum Beispiel IP44. Beschädigte Kabel nicht weiter benutzen, bei Unsicherheit Fachbetrieb fragen.)\nLeuchtet bei dir schon etwas im Fenster? 👇\nStimme: KI 🎙️\n#lichterkette #weihnachtsbeleuchtung #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

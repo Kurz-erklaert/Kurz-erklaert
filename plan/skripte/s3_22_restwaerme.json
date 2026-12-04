@@ -1,0 +1,101 @@
+{
+ "id": "s3_22_restwaerme",
+ "thema": "Restwärme der Herdplatte nutzen",
+ "kategorie": "Küche",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So nutzt du die Restwärme",
+    "und sparst beim Kochen Strom."
+   ],
+   "schluesselwoerter": [
+    "Restwärme",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Ceranfeld und Gussplatte",
+    "bleiben nach dem Ausschalten heiß."
+   ],
+   "schluesselwoerter": [
+    "heiß."
+   ]
+  },
+  {
+   "zeilen": [
+    "Diese Wärme kann dein Essen oft fertig garen.",
+    "Bei Induktion klappt das kaum.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "garen.",
+    "Induktion"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wähl einen Topf,",
+    "der zur Platte passt."
+   ],
+   "schluesselwoerter": [
+    "passt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Schalte die Platte",
+    "kurz vor dem Ende aus."
+   ],
+   "schluesselwoerter": [
+    "vor",
+    "aus."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lass den Deckel drauf,",
+    "damit die Wärme bleibt."
+   ],
+   "schluesselwoerter": [
+    "Deckel"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Passend, ausschalten, Deckel."
+   ],
+   "schluesselwoerter": [
+    "Passend,",
+    "ausschalten,",
+    "Deckel."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Passend",
+  "ausschalten",
+  "Deckel"
+ ],
+ "bildideen": [
+  "Ceranfeld glüht nach, Drehknopf auf null",
+  "Kochfeld mit rotem Restwärmesymbol",
+  "Topf gart weiter, Induktionsfeld daneben kühl markiert",
+  "Kleiner und passender Topf auf der Kochzone im Vergleich",
+  "Drehknopf springt auf null, Küchenuhr zeigt wenig Restzeit",
+  "Deckel liegt auf dem Topf, Wärme bleibt drin",
+  "Fertiges Essen im Topf, Merkwörter"
+ ],
+ "caption": "Restwärme der Herdplatte nutzen und beim Kochen Strom sparen 🍲 Ceran und Gussplatten geben nach dem Ausschalten noch Wärme ab.\nPassender Topf 🥘 Früher ausschalten ⏱️ Deckel drauf ♨️ (Bei Fleisch, Geflügel und Fisch immer prüfen, dass alles durchgegart ist.)\nSchaltest du die Platte schon früher aus? 👇\nStimme: KI 🎙️\n#restwärme #herd #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}

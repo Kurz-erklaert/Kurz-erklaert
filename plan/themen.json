@@ -161,8 +161,9 @@
   },
   {
    "thema": "Kühlschrankdichtung prüfen",
-   "kategorie": "Energie",
-   "status": "idee"
+   "kategorie": "Haushalt",
+   "status": "skript",
+   "skript_id": "s3_24_dichtung"
   },
   {
    "thema": "Tastatur reinigen",
@@ -232,19 +233,22 @@
    "status": "idee"
   },
   {
-   "thema": "Wasser kochen: Wasserkocher oder Herd",
+   "thema": "Teewasser: Wasserkocher richtig nutzen",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_23_teewasser"
   },
   {
    "thema": "Spülmaschine oder Handspülen",
-   "kategorie": "Energie",
-   "status": "idee"
+   "kategorie": "Küche",
+   "status": "skript",
+   "skript_id": "s3_19_handspuelen"
   },
   {
-   "thema": "Herdplatte früher ausschalten und Restwärme nutzen",
-   "kategorie": "Energie",
-   "status": "idee"
+   "thema": "Restwärme der Herdplatte nutzen",
+   "kategorie": "Küche",
+   "status": "skript",
+   "skript_id": "s3_22_restwaerme"
   },
   {
    "thema": "Heizkörper hinter Möbeln und Vorhängen",
@@ -257,8 +261,67 @@
    "status": "idee"
   },
   {
-   "thema": "Waschmaschine richtig schleudern vor dem Trocknen",
+   "thema": "Schleudern vor dem Trockner",
    "kategorie": "Haushalt",
+   "status": "skript",
+   "skript_id": "s3_21_schleudern"
+  },
+  {
+   "thema": "LED-Lichterkette statt Glühlampen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_17_lichterkette"
+  },
+  {
+   "thema": "Autoscheibe enteisen",
+   "kategorie": "Technik",
+   "status": "skript",
+   "skript_id": "s3_18_autoscheibe"
+  },
+  {
+   "thema": "Kippfenster oder Stoßlüften",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_20_kippfenster"
+  },
+  {
+   "thema": "Warmwasser: Hebel beim Händewaschen auf kalt",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Kühlschrank mit Abstand zu Herd und Heizung",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Rollläden nachts schließen hält Wärme",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Gefrorenes im Kühlschrank auftauen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Waschmaschine: Vorwäsche meist unnötig",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Zugluft unter der Wohnungstür stoppen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Hygrometer: Luftfeuchte im Winter prüfen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Ladegerät in der Steckdose ohne Handy",
+   "kategorie": "Technik",
    "status": "idee"
   }
  ],

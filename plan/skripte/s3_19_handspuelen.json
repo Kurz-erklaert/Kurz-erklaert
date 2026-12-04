@@ -1,0 +1,100 @@
+{
+ "id": "s3_19_handspuelen",
+ "thema": "Spülmaschine oder Handspülen",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler macht deinen Abwasch",
+    "oft unnötig teuer."
+   ],
+   "schluesselwoerter": [
+    "Abwasch",
+    "teuer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Viele spülen von Hand,",
+    "um Wasser und Strom zu sparen."
+   ],
+   "schluesselwoerter": [
+    "Hand,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Eine voll beladene Spülmaschine im Eco-Programm",
+    "ist aber meist sparsamer.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "voll",
+    "sparsamer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Starte die Maschine",
+    "erst, wenn sie voll ist."
+   ],
+   "schluesselwoerter": [
+    "voll"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Wähle das Eco-Programm,",
+    "auch wenn es länger dauert."
+   ],
+   "schluesselwoerter": [
+    "Eco-Programm,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Schieb Reste ab,",
+    "statt alles vorzuspülen."
+   ],
+   "schluesselwoerter": [
+    "Reste"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Voll, Eco, abschieben."
+   ],
+   "schluesselwoerter": [
+    "Voll,",
+    "Eco,",
+    "abschieben."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Voll",
+  "Eco",
+  "abschieben"
+ ],
+ "bildideen": [
+  "Spülbecken mit laufendem Hahn und Geldmünzen",
+  "Berg Geschirr neben dem Spülbecken",
+  "Spülmaschine und Spülbecken im Vergleich mit Wasserbalken",
+  "Volle Spülmaschine, Klappe schließt",
+  "Programmwahl springt auf Eco, Uhr läuft länger",
+  "Teller, Essensreste werden in den Biomüll geschoben",
+  "Sauberes Geschirr, Merkwörter"
+ ],
+ "caption": "Spülmaschine oder Handspülen: Was ist sparsamer? 🍽️ Voll beladen und im Eco-Programm liegt die Maschine meist vorn.\nErst voll starten 📦 Eco wählen 🌿 Reste abschieben statt vorspülen 🥄\nSpülst du lieber von Hand oder mit der Maschine? 👇\nStimme: KI 🎙️\n#spülmaschine #abwasch #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-04"
+}
