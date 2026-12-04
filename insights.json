@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-04T04:58:45.060358Z",
+ "abgerufen": "2026-12-04T07:16:05.639536Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 53,
+  "media_count": 54,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIKsPEzfc1hTjLGv8lag"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARytZIZrhxVj7fSb5A9B"
  },
  "reels": [
+  {
+   "id": "17919264351284585",
+   "timestamp": "2026-12-04T07:15:36+0000",
+   "permalink": "https://www.instagram.com/reel/DghJPv9gige/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18104874185397380",
    "timestamp": "2026-12-03T17:59:03+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
    "insights": {
-    "views": 119,
-    "reach": 109,
+    "views": 120,
+    "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6019,
-    "ig_reels_video_view_total_time": 656091
+    "ig_reels_avg_watch_time": 5991,
+    "ig_reels_video_view_total_time": 659017
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
    "insights": {
-    "views": 138,
-    "reach": 124,
+    "views": 140,
+    "reach": 125,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4235,
-    "ig_reels_video_view_total_time": 525223
+    "ig_reels_avg_watch_time": 4420,
+    "ig_reels_video_view_total_time": 552575
    }
   },
   {
@@ -897,36 +916,6 @@
    "timestamp": "2025-05-12T13:01:51+0000",
    "permalink": "https://www.instagram.com/reel/DJje74jo3qO/",
    "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
-   "fehler": {
-    "views": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "reach": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "likes": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "comments": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "shares": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "saved": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "total_interactions": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_avg_watch_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er",
-    "ig_reels_video_view_total_time": "{\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"er"
-   },
-   "insights": {
-    "views": null,
-    "reach": null,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saved": null,
-    "total_interactions": null,
-    "ig_reels_avg_watch_time": null,
-    "ig_reels_video_view_total_time": null
-   }
-  },
-  {
-   "id": "17910218784125914",
-   "timestamp": "2025-05-11T17:16:59+0000",
-   "permalink": "https://www.instagram.com/reel/DJhXVR1IP33/",
-   "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
    "fehler": {
