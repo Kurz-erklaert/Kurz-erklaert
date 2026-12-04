@@ -1,24 +1,23 @@
 {
- "stand": "2026-12-03T21:42:26+01:00",
+ "stand": "2026-12-04T21:45:00+01:00",
  "ampel": "rot",
  "hinweise": [
-  "Warteschlange: nur noch 4 offene Videos (folge09, folge10, folge11, d2_05), Reichweite 2 Tage. Unter 6 ist rot. Bitte sofort neue Folgen produzieren und einreihen.",
-  "Veröffentlichung läuft: 14 von 14 erwarteten Videos veröffentlicht. Alle geplanten Läufe der letzten 24 Stunden erfolgreich, keine Fehler.",
-  "Kennzahlen aktuell (Abruf 3.12. 18:59 Uhr). 4 alte Reels liefern Code 100 (Invalid parameter). Das ist bekannt und kein Token-Problem, da andere Reels Daten liefern.",
-  "Meta-Token ausgestellt am 21.11.2026, voraussichtlich Ablauf um den 20.01.2027. Gelbe Vorwarnung ab dem 03.01.2027.",
-  "Halde: 16 geprüfte Skripte sind noch nicht produziert.",
+  "Warteschlange: nur noch 2 offene Videos (folge11, d2_05), Reichweite 1 Tag. Unter 6 ist rot. Bitte sofort neue Folgen produzieren und einreihen.",
+  "Veröffentlichung läuft: 16 von 16 erwarteten Videos veröffentlicht. Geplante Läufe der letzten 24 Stunden (Reel veröffentlichen, Kennzahlen abrufen) vorhanden, alle erfolgreich.",
+  "Kennzahlen aktuell (Abruf 4.12. 18:03 UTC). Ein alter Reel liefert Code 100 (Invalid parameter), andere Reels liefern Daten. Kein Token-Problem; Meta-Token voraussichtlich Ablauf um den 20.01.2027, gelbe Vorwarnung ab 03.01.2027.",
+  "Halde: 24 geprüfte Skripte sind noch nicht produziert.",
   "ElevenLabs: 11,3 Prozent des Monatskontingents verbraucht (4.505 von 40.000 Zeichen), Reset am 23.12.2026.",
-  "Videoprüfung der 3 nächsten Videos (folge09, folge10, folge11) ohne Fehler. folge11 mit 23,2 s etwas unter der Wunschlänge 24 bis 33 s (nur Hinweis).",
-  "Repository: letzter Commit am 3.12.2026, Bot aktiv."
+  "Videoprüfung folge11 und d2_05 ohne Fehler. folge11 mit 23,2 s etwas unter der Wunschlänge (nur Hinweis).",
+  "Repository: letzter Commit am 4.12.2026, Bot aktiv."
  ],
- "queue_offen": 4,
- "tage_reichweite_queue": 2.0,
- "posted_anzahl": 14,
- "posted_erwartet": 14,
- "letzter_insights_abruf": "2026-12-03T17:59:35Z",
+ "queue_offen": 2,
+ "tage_reichweite_queue": 1.0,
+ "posted_anzahl": 16,
+ "posted_erwartet": 16,
+ "letzter_insights_abruf": "2026-12-04T18:03:03Z",
  "halde": {
   "skript": 0,
-  "geprueft": 16,
+  "geprueft": 24,
   "ueberarbeiten": 0,
   "abgelehnt": 0,
   "produziert": 0
