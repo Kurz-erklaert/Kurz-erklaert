@@ -90,12 +90,17 @@
   "Freie Scheibe, Merkwörter"
  ],
  "caption": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temperaturwechsel kann Risse im Glas verursachen.\nKunststoffkratzer 🚗 Enteiserspray 🧴 Folie am Abend 🌙 (Vor der Fahrt alle Scheiben ganz freimachen, kein kleines Guckloch. Den Motor dabei nicht warmlaufen lassen.)\nKratzt du morgens oder deckst du abends ab? 👇\nStimme: KI 🎙️\n#autoscheibe #eiskratzen #alltagswissen #kurzwissen #wintertipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "ADAC: Eiskratzen am Auto",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. ADAC: heißes Wasser bzw. starke Temperaturwechsel können Spannungsrisse verursachen; Kunststoffkratzer und Enteiserspray empfohlen; Folie am Abend verhindert Vereisung; Guckloch und Warmlaufenlassen des Motors nicht erlaubt.",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

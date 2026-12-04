@@ -88,13 +88,18 @@
   "Außenkette am Balkon, Verpackung mit Zeichen für draußen",
   "Leuchtende LED-Kette, Merkwörter"
  ],
- "caption": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsbeleuchtung sparsamer 🎄 Alte Ketten ziehen deutlich mehr Strom.\nLED wählen 💡 Zeitschaltuhr nutzen ⏲️ Draußen nur geeignete Ketten 🌧️ (Draußen auf die Schutzart achten, zum Beispiel IP44. Beschädigte Kabel nicht weiter benutzen, bei Unsicherheit Fachbetrieb fragen.)\nLeuchtet bei dir schon etwas im Fenster? 👇\nStimme: KI 🎙️\n#lichterkette #weihnachtsbeleuchtung #alltagswissen #kurzwissen #stromsparen",
- "quellen": [],
- "status": "skript",
+ "caption": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsbeleuchtung sparsamer 🎄 Alte Ketten ziehen deutlich mehr Strom.\nLED wählen 💡 Zeitschaltuhr nutzen ⏲️ Draußen nur geeignete Ketten 🌧️ (Draußen auf die Schutzart achten, zum Beispiel IP44, auch bei Netzteil, Stecker und Zeitschaltuhr. Beschädigte Kabel nicht weiter benutzen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nLeuchtet bei dir schon etwas im Fenster? 👇\nStimme: KI 🎙️\n#lichterkette #weihnachtsbeleuchtung #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Energiesparende Lichterketten",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/energiesparende-lichterketten-leds-sind-die-beste-wahl-10902"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok nach Korrektur. VZ: LED-Ketten etwa ein Zehntel des Stroms, LEDs werden kaum warm, Zeitschaltuhr für Nachtpausen, draußen nur Außenprodukte (z. B. IP44), Trafo und Kabel gegen Spritzwasser schützen. Geändert: Caption-Hinweis um Netzteil, Stecker und Zeitschaltuhr ergänzt und Zusatz '(Bei Unsicherheit: Fachbetrieb fragen.)' im vorgegebenen Wortlaut gesetzt (Stromthema).",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

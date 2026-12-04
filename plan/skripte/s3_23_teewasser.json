@@ -88,13 +88,26 @@
   "Wasserkocher mit leuchtendem Display, Stecker wird gezogen",
   "Heiße Teetasse, Merkwörter"
  ],
- "caption": "Wasserkocher richtig nutzen: Beim Teewasser zählt die Menge ☕ Jeder Schluck zu viel wird unnötig mit erhitzt.\nMit der Tasse abmessen 📏 Kleine Mengen in den Kocher ⚡ Bei Display Stecker ziehen 🔌\nFüllst du deinen Kocher meistens ganz voll? 👇\nStimme: KI 🎙️\n#wasserkocher #teewasser #alltagswissen #kurzwissen #stromsparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Wasserkocher richtig nutzen: Beim Teewasser zählt die Menge ☕ Jeder Schluck zu viel wird unnötig mit erhitzt.\nMit der Tasse abmessen 📏 Kleine Mengen in den Kocher ⚡ Bei Display Stecker ziehen 🔌 (Mindestfüllmenge des Kochers beachten.)\nFüllst du deinen Kocher meistens ganz voll? 👇\nStimme: KI 🎙️\n#wasserkocher #teewasser #alltagswissen #kurzwissen #stromsparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Strom sparen im Haushalt",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734"
+  },
+  {
+   "titel": "Öko-Test: Energie sparen beim Wasserkocher",
+   "url": "https://www.oekotest.de/freizeit-technik/Energie-sparen-beim-Wasserkocher-Die-ganze-Wahrheit_13190_1.html"
+  },
+  {
+   "titel": "Utopia: Mindestfüllmenge im Wasserkocher",
+   "url": "https://utopia.de/ratgeber/mindestfuellmenge-im-wasserkocher-das-passiert-wenn-du-sie-missachtest_419905/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok nach Korrektur. VZ und UBA: nur benötigte Wassermenge erhitzen, Wasserkocher effizienter als Herd. Öko-Test: mit der Tasse abmessen, kleine Mengen im Kocher meist etwas sparsamer, bei nicht abschaltbarem Display Stecker ziehen. Geändert: Caption-Hinweis zur Mindestfüllmenge ergänzt (Geräteschutz beim Abmessen kleiner Mengen).",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

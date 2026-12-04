@@ -90,12 +90,21 @@
   "Trockene Wäsche gefaltet, Merkwörter"
  ],
  "caption": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche braucht dort viel Wärme, bis sie trocken ist.\nHoch schleudern 🌀 Trommel gut füllen 👕 Leine nutzen 🌬️ (Pflegeetikett beachten. Beim Trocknen in der Wohnung gut lüften, sonst droht Schimmel.)\nTrockner oder Wäscheständer, was nutzt du im Winter? 👇\nStimme: KI 🎙️\n#schleudern #trockner #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wäschetrockner",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/waeschetrockner"
+  },
+  {
+   "titel": "Stiftung Warentest: Energiespartipps für den Trockner",
+   "url": "https://www.test.de/Waeschetrockner-9-Energiespar-Tipps-fuer-den-Trockner-6326934-0/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. UBA: hohe Schleuderdrehzahl senkt den Trocknerverbrauch, Mehrverbrauch beim Schleudern vernachlässigbar; Trockner möglichst voll; Leine am effizientesten, in der Wohnung gut lüften. Stiftung Warentest: stärkeres Schleudern spart Wärme, Trommel gut beladen. 'Wie es die Wäsche verträgt' und 'nicht überladen' schränken richtig ein.",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

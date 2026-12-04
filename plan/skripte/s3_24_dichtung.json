@@ -89,13 +89,26 @@
   "Neue Dichtung wird in die Tür gedrückt",
   "Dicht schließender Kühlschrank, Merkwörter"
  ],
- "caption": "Kühlschrankdichtung prüfen mit der Taschenlampe 🔦 Ist die Dichtung beschädigt, geht ständig Energie verloren.\nLampe hinein 💡 Raum abdunkeln 🌑 Defekte Dichtung ersetzen 🔧 (Beim Austausch auf das passende Modell achten, bei Unsicherheit Kundendienst fragen.)\nHast du deine Dichtung schon mal geprüft? 👇\nStimme: KI 🎙️\n#kühlschrank #dichtung #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Kühlschrankdichtung prüfen mit der Taschenlampe 🔦 Ist die Dichtung beschädigt, geht ständig Energie verloren.\nLampe hinein 💡 Raum abdunkeln 🌑 Defekte Dichtung ersetzen 🔧 (Der Lampentest ist nur ein erster Hinweis. Beim Austausch auf das passende Modell achten, bei Unsicherheit Kundendienst fragen.)\nHast du deine Dichtung schon mal geprüft? 👇\nStimme: KI 🎙️\n#kühlschrank #dichtung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Öko-Test: Strom sparen beim Kühlschrank",
+   "url": "https://oekotest.de/freizeit-technik/Kuehlschrank-Mit-diesen-Tipps-sparen-Sie-Strom_12937_1.html"
+  },
+  {
+   "titel": "co2online: Stromverbrauch Kühlschrank",
+   "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/kuehlschrank/"
+  },
+  {
+   "titel": "Liebherr: Ratgeber Kühlschrankpflege",
+   "url": "https://www-assets.liebherr.com/media/bu-media/lhbu-hau/documents/ratgeber_kuehlschrankpflege_mig.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok nach Korrektur. Öko-Test: Taschenlampentest in abgedunkeltem Raum, defekte Dichtung erneuern. co2online: Dichtungen prüfen, defekte erhöhen den Stromverbrauch. Liebherr: defekte Dichtung erhöht die Stromkosten, Austausch bzw. Kundendienst. Geändert: Caption ergänzt, dass der Lampentest nur ein erster Hinweis ist.",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

@@ -90,12 +90,25 @@
   "Frisches Zimmer, Merkwörter"
  ],
  "caption": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig 🪟 Gekippt dauert der Luftaustausch lange und die Wände kühlen aus.\nThermostat runter 🌡️ Fenster ganz auf 💨 Mehrmals täglich 🔁\nKippst du noch oder lüftest du schon stoßweise? 👇\nStimme: KI 🎙️\n#lüften #kippfenster #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizen und Lüften",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "co2online: Schimmel-Mythen",
+   "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/schimmel-mythen/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. VZ: im Winter 3 bis 5 Minuten stoßlüften, Thermostat dabei herunterdrehen, mindestens 3 bis 4 mal täglich. UBA: dauerhaft gekippte Fenster erhöhen den Verbrauch, die Wand neben dem Fenster kann so auskühlen, dass Feuchte kondensiert. co2online: ausgekühlte Wände erhöhen das Schimmelrisiko.",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

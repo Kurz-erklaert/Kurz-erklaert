@@ -90,12 +90,25 @@
   "Fertiges Essen im Topf, Merkwörter"
  ],
  "caption": "Restwärme der Herdplatte nutzen und beim Kochen Strom sparen 🍲 Ceran und Gussplatten geben nach dem Ausschalten noch Wärme ab.\nPassender Topf 🥘 Früher ausschalten ⏱️ Deckel drauf ♨️ (Bei Fleisch, Geflügel und Fisch immer prüfen, dass alles durchgegart ist.)\nSchaltest du die Platte schon früher aus? 👇\nStimme: KI 🎙️\n#restwärme #herd #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "co2online: Herd und Backofen",
+   "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/herd-backofen/"
+  },
+  {
+   "titel": "HEA Fachwissen: Elektrokochstellen",
+   "url": "https://www.hea.de/fachwissen/kochfelder/elektrokochstellen-aufbau-und-funktion"
+  },
+  {
+   "titel": "Stiftung Warentest: Besser kochen mit Induktion?",
+   "url": "https://www.test.de/Leserfrage-Besser-kochen-mit-Induktion-4612787-0/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok. co2online: früher ausschalten und Restwärme nutzen, Gussplatten bleiben lange heiß, Topfgröße passend, mit Deckel kochen. HEA: Glaskeramik mit Strahlungsheizkörper hält viel Restwärme, Induktion nur geringe. Stiftung Warentest: Kochstelle vor dem Garpunkt ausschalten.",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }

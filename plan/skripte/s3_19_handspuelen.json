@@ -17,7 +17,7 @@
   },
   {
    "zeilen": [
-    "Viele spülen von Hand,",
+    "Manche spülen von Hand,",
     "um Wasser und Strom zu sparen."
    ],
    "schluesselwoerter": [
@@ -89,12 +89,21 @@
   "Sauberes Geschirr, Merkwörter"
  ],
  "caption": "Spülmaschine oder Handspülen: Was ist sparsamer? 🍽️ Voll beladen und im Eco-Programm liegt die Maschine meist vorn.\nErst voll starten 📦 Eco wählen 🌿 Reste abschieben statt vorspülen 🥄\nSpülst du lieber von Hand oder mit der Maschine? 👇\nStimme: KI 🎙️\n#spülmaschine #abwasch #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Geschirrspüler",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/geschirrspueler-spuelmaschine"
+  },
+  {
+   "titel": "Verbraucherzentrale: Von Hand oder mit der Maschine spülen",
+   "url": "https://www.verbraucherzentrale.de/node/5562"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ok nach Korrektur. UBA: volle Maschine im Eco-Programm sparsamer als Spülen von Hand, nicht vorspülen. VZ: Eco läuft länger, grobe Reste in den Müll, Vorspülen nur bei hartnäckigem Schmutz. Geändert: 'Viele spülen von Hand' zu 'Manche spülen von Hand' (Häufigkeit nicht belegt).",
+  "geprueft_am": "2026-12-04"
  },
  "erstellt_am": "2026-12-04"
 }
