@@ -1,0 +1,58 @@
+{
+ "id": "k07_eiskratzen",
+ "thema": "Autoscheibe enteisen",
+ "kategorie": "Winter",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-04",
+ "quellen": [
+  {
+   "titel": "ADAC: Eiskratzen und Co.",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Auto im Winter",
+   "titel": "Wer die Scheibe mit heißem Wasser enteist, glaubt an eine gute Abkürzung",
+   "text": "Fünf Fehler und was besser ist."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Heißes Wasser: Rissgefahr",
+   "text": "Starke Temperaturwechsel verursachen laut ADAC oft Spannungsrisse im Glas. Lauwarmes oder kaltes Wasser friert schnell wieder fest."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Das falsche Werkzeug",
+   "text": "Der ADAC empfiehlt einen Eiskratzer aus Kunststoff. Metallschaber, Scheckkarte oder Kochfeldschaber lässt du besser weg."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Nur ein Guckloch freikratzen",
+   "text": "Die ganze Frontscheibe muss frei sein. Für ein Guckloch droht laut ADAC ein Bußgeld von 10 bis 35 Euro."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Den Rest vergessen",
+   "text": "Auch die übrigen Scheiben, Scheinwerfer, Kennzeichen und das Dach müssen frei von Eis und Schnee sein."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Motor warmlaufen lassen",
+   "text": "Unnötig laufen lassen ist verboten. Laut ADAC drohen bis zu 80 Euro plus Verwaltungskosten."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Kunststoffkratzer statt heißem Wasser",
+   "text": "Tipp für morgen früh: Eine Schutzfolie, abends über die Frontscheibe gelegt, beugt dem Eis vor."
+  }
+ ],
+ "caption": "Auto enteisen: Heißes Wasser auf der Scheibe kann laut ADAC Spannungsrisse verursachen. 🚗❄️ Besser ist ein Eiskratzer aus Kunststoff. Auch Guckloch und warmlaufender Motor können Geld kosten.\nSpeichern für den ersten Frostmorgen 🔖\nKratzt du noch oder deckst du schon abends ab? 👇\nQuelle: ADAC\n#autoscheibeenteisen #eiskratzen #wintertipps #alltagswissen #kurzwissen"
+}

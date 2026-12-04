@@ -1,0 +1,58 @@
+{
+ "id": "k08_lichterkette",
+ "thema": "LED-Lichterketten und Stromkosten",
+ "kategorie": "Energie",
+ "hook": "versprechen",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-04",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Energiesparende Lichterketten, LEDs sind die beste Wahl",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom/energiesparende-lichterketten-leds-sind-die-beste-wahl-10902"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Weihnachtsbeleuchtung",
+   "titel": "LED-Lichterkette: etwa 40 Cent statt 4 Euro Strom",
+   "text": "Die Beispielrechnung für vier Wochen und was du beim Kauf beachtest."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Nur etwa ein Zehntel Strom",
+   "text": "LED-Lichterketten brauchen laut Verbraucherzentrale etwa ein Zehntel des Stroms von Glüh- oder Halogenlampen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Die Beispielrechnung",
+   "text": "24 Lämpchen, 28 Tage je 8 Stunden, 35 Cent je kWh: LED mit 5 Watt rund 40 Cent, Glühlampen mit etwa 50 Watt rund 4 Euro."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Vorsicht bei Batterie-Kerzen",
+   "text": "Batteriestrom ist laut Verbraucherzentrale 300-mal teurer als Strom aus der Steckdose. Von batteriebetriebenen Baumkerzen rät sie ab."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Lichtpausen einplanen",
+   "text": "Nachts und wenn niemand da ist: Licht aus. Eine Zeitschaltuhr übernimmt das für dich."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Draußen nur mit Schutz",
+   "text": "Nur für außen geeignete Ketten nehmen, Trafo und Kabel spritzwassergeschützt, z. B. IP44. Bei Unsicherheit: Fachbetrieb fragen."
+  },
+  {
+   "typ": "schluss",
+   "titel": "LED wählen, Zeitschaltuhr dazu",
+   "text": "Beim Kauf auf Prüfzeichen wie GS, VDE oder TÜV achten. Das CE-Zeichen allein ist nur eine Erklärung des Herstellers."
+  }
+ ],
+ "caption": "LED-Lichterkette: etwa 40 Cent Strom in vier Wochen, mit Glühlampen rund 4 Euro. 🎄 Das zeigt eine Beispielrechnung der Verbraucherzentrale. Teuer wird es mit Batterien.\nSpeichern, bevor du die Deko aufhängst 🔖\nLeuchtet bei dir schon LED oder noch die alte Kette? 👇\nQuelle: Verbraucherzentrale\n#lichterkette #stromsparen #weihnachtsbeleuchtung #alltagswissen #kurzwissen"
+}

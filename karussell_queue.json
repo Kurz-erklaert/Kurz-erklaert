@@ -87,5 +87,52 @@
    "karussell/k06_waermeverlust/06.jpg"
   ],
   "caption": "Heizkosten sparen im Winter: Wer abends die Rollläden schließt, senkt laut Umweltbundesamt die Wärmeverluste am Fenster um rund 20 Prozent. 🏠 Auch Nischen und Rohre lohnen einen Blick.\nSpeichern für den nächsten Heizungs-Check 🔖\nAn welcher Stelle zieht es bei dir am meisten? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#heizkostensparen #winter #rollladen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k07_eiskratzen",
+  "name": "Autoscheibe enteisen",
+  "hook": "mythos",
+  "kategorie": "Winter",
+  "bilder": [
+   "karussell/k07_eiskratzen/01.jpg",
+   "karussell/k07_eiskratzen/02.jpg",
+   "karussell/k07_eiskratzen/03.jpg",
+   "karussell/k07_eiskratzen/04.jpg",
+   "karussell/k07_eiskratzen/05.jpg",
+   "karussell/k07_eiskratzen/06.jpg",
+   "karussell/k07_eiskratzen/07.jpg"
+  ],
+  "caption": "Auto enteisen: Heißes Wasser auf der Scheibe kann laut ADAC Spannungsrisse verursachen. 🚗❄️ Besser ist ein Eiskratzer aus Kunststoff. Auch Guckloch und warmlaufender Motor können Geld kosten.\nSpeichern für den ersten Frostmorgen 🔖\nKratzt du noch oder deckst du schon abends ab? 👇\nQuelle: ADAC\n#autoscheibeenteisen #eiskratzen #wintertipps #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k08_lichterkette",
+  "name": "LED-Lichterketten und Stromkosten",
+  "hook": "versprechen",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k08_lichterkette/01.jpg",
+   "karussell/k08_lichterkette/02.jpg",
+   "karussell/k08_lichterkette/03.jpg",
+   "karussell/k08_lichterkette/04.jpg",
+   "karussell/k08_lichterkette/05.jpg",
+   "karussell/k08_lichterkette/06.jpg",
+   "karussell/k08_lichterkette/07.jpg"
+  ],
+  "caption": "LED-Lichterkette: etwa 40 Cent Strom in vier Wochen, mit Glühlampen rund 4 Euro. 🎄 Das zeigt eine Beispielrechnung der Verbraucherzentrale. Teuer wird es mit Batterien.\nSpeichern, bevor du die Deko aufhängst 🔖\nLeuchtet bei dir schon LED oder noch die alte Kette? 👇\nQuelle: Verbraucherzentrale\n#lichterkette #stromsparen #weihnachtsbeleuchtung #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k09_plaetzchen_umluft",
+  "name": "Umluft beim Plätzchenbacken",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k09_plaetzchen_umluft/01.jpg",
+   "karussell/k09_plaetzchen_umluft/02.jpg",
+   "karussell/k09_plaetzchen_umluft/03.jpg",
+   "karussell/k09_plaetzchen_umluft/04.jpg",
+   "karussell/k09_plaetzchen_umluft/05.jpg",
+   "karussell/k09_plaetzchen_umluft/06.jpg"
+  ],
+  "caption": "Plätzchen backen mit Umluft spart laut Verbraucherzentrale etwa 15 Prozent Energie gegenüber Ober-/Unterhitze. 🍪 Stell dabei die Temperatur 20 bis 30 Grad niedriger ein.\nSpeichern für den nächsten Backtag 🔖\nBäckst du mit Umluft oder Ober-/Unterhitze? 👇\nQuelle: Verbraucherzentrale\n#plätzchenbacken #backofen #energiesparen #alltagswissen #kurzwissen"
  }
 ]

@@ -1,0 +1,56 @@
+{
+ "id": "k09_plaetzchen_umluft",
+ "thema": "Umluft beim Plätzchenbacken",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-04",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Strom sparen im Haushalt, einfache Tipps",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734"
+  },
+  {
+   "titel": "Verbraucherzentrale: Backofen, darauf sollten Sie bei Kauf und Nutzung achten",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/backofen-darauf-sollten-sie-bei-kauf-und-nutzung-achten-46197"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Weihnachtsbäckerei",
+   "titel": "Wer Plätzchen immer mit Ober-/Unterhitze backt, glaubt, das sei egal",
+   "text": "Beim Stromverbrauch ist es das nicht. Vier Punkte zum Speichern."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Umluft spart etwa 15 Prozent",
+   "text": "So viel Energie spart Backen mit Umluft laut Verbraucherzentrale im Vergleich zu Ober- und Unterhitze."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Temperatur herunterstellen",
+   "text": "Mit Umluft oder Heißluft kannst du 20 bis 30 Grad niedriger wählen als bei Ober- und Unterhitze."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Mehrere Ebenen nutzen",
+   "text": "Mit Umluft und Heißluft kannst du gleichzeitig auf mehreren Ebenen backen. Praktisch für mehrere Bleche."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Tür möglichst zulassen",
+   "text": "Öffne die Backofentür nicht öfter als nötig. So bleibt die Temperatur konstant und der Ofen muss nicht nachheizen."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Umluft an, Temperatur runter",
+   "text": "Rezept für Ober- und Unterhitze? Dann 20 bis 30 Grad weniger einstellen und die Plätzchen beim ersten Blech im Blick behalten."
+  }
+ ],
+ "caption": "Plätzchen backen mit Umluft spart laut Verbraucherzentrale etwa 15 Prozent Energie gegenüber Ober-/Unterhitze. 🍪 Stell dabei die Temperatur 20 bis 30 Grad niedriger ein.\nSpeichern für den nächsten Backtag 🔖\nBäckst du mit Umluft oder Ober-/Unterhitze? 👇\nQuelle: Verbraucherzentrale\n#plätzchenbacken #backofen #energiesparen #alltagswissen #kurzwissen"
+}
