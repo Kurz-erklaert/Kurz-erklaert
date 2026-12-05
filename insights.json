@@ -1,8 +1,8 @@
 {
- "abgerufen": "2026-12-04T20:40:02.638653Z",
+ "abgerufen": "2026-12-05T04:49:39.496518Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 28,
+  "followers_count": 29,
   "media_count": 56,
   "username": "short.wissen.to_go"
  },
@@ -12,45 +12,45 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwYajnQ5vXMLK_7tMjgr"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbPqqW7GLCoIrT1_xczW"
  },
  "reels": [
   {
    "id": "18047966183835411",
    "timestamp": "2026-12-04T18:02:32+0000",
    "permalink": "https://www.instagram.com/reel/DgiTSYCui1l/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquel",
    "insights": {
-    "views": 121,
-    "reach": 109,
-    "likes": 1,
+    "views": 123,
+    "reach": 111,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5855,
-    "ig_reels_video_view_total_time": 626546
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5742,
+    "ig_reels_video_view_total_time": 631722
    }
   },
   {
    "id": "17919264351284585",
    "timestamp": "2026-12-04T07:15:36+0000",
    "permalink": "https://www.instagram.com/reel/DghJPv9gige/",
-   "like_count": 6,
+   "like_count": 10,
    "comments_count": 0,
    "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
    "insights": {
-    "views": 317,
-    "reach": 256,
-    "likes": 6,
+    "views": 368,
+    "reach": 290,
+    "likes": 10,
     "comments": 0,
-    "shares": 2,
+    "shares": 3,
     "saved": 1,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 10692,
-    "ig_reels_video_view_total_time": 2769385
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 10443,
+    "ig_reels_video_view_total_time": 3153917
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
    "insights": {
-    "views": 123,
-    "reach": 112,
+    "views": 124,
+    "reach": 113,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5920,
-    "ig_reels_video_view_total_time": 668969
+    "ig_reels_avg_watch_time": 5840,
+    "ig_reels_video_view_total_time": 671676
    }
   },
   {
@@ -80,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
    "insights": {
-    "views": 141,
-    "reach": 126,
+    "views": 142,
+    "reach": 127,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4397,
-    "ig_reels_video_view_total_time": 554146
+    "ig_reels_avg_watch_time": 4414,
+    "ig_reels_video_view_total_time": 560664
    }
   },
   {
@@ -118,15 +118,15 @@
    "comments_count": 0,
    "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
    "insights": {
-    "views": 128,
-    "reach": 109,
+    "views": 129,
+    "reach": 110,
     "likes": 3,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6294,
-    "ig_reels_video_view_total_time": 711299
+    "ig_reels_avg_watch_time": 6258,
+    "ig_reels_video_view_total_time": 713497
    }
   },
   {
