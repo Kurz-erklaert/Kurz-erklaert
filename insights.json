@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-05T17:36:03.123669Z",
+ "abgerufen": "2026-12-05T20:38:31.855295Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlgF8N19h4oZl5QE1ySm"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AyAYdoSj0FQZXsr2mGGw"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wa",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 113,
+    "reach": 101,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5842,
+    "ig_reels_video_view_total_time": 584295
    }
   },
   {
