@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-05T12:45:42.149154Z",
+ "abgerufen": "2026-12-05T17:36:03.123669Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 58,
+  "media_count": 59,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbutTS81ixNRthle8urn"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlgF8N19h4oZl5QE1ySm"
  },
  "reels": [
+  {
+   "id": "17984309154122768",
+   "timestamp": "2026-12-05T17:35:35+0000",
+   "permalink": "https://www.instagram.com/reel/Dgk0_n9pwWh/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wa",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18152403343537395",
    "timestamp": "2026-12-05T07:06:10+0000",
@@ -849,25 +868,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 7327,
     "ig_reels_video_view_total_time": 732784
-   }
-  },
-  {
-   "id": "18046057319421340",
-   "timestamp": "2025-05-16T10:45:56+0000",
-   "permalink": "https://www.instagram.com/reel/DJthqfQIW4b/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Day 9\n#thankyou #memes #funnyvideos #funnymemes #funny #reel",
-   "insights": {
-    "views": 69,
-    "reach": 63,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5875,
-    "ig_reels_video_view_total_time": 381923
    }
   }
  ]
