@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-05T07:06:41.638642Z",
+ "abgerufen": "2026-12-05T12:45:42.149154Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 57,
+  "media_count": 58,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlXKnP7xFDa3vz3W7WO5"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbutTS81ixNRthle8urn"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 124,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5845,
+    "ig_reels_video_view_total_time": 654749
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
    "insights": {
-    "views": 418,
-    "reach": 338,
+    "views": 425,
+    "reach": 350,
     "likes": 11,
     "comments": 0,
     "shares": 3,
     "saved": 2,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 9819,
-    "ig_reels_video_view_total_time": 3407361
+    "ig_reels_avg_watch_time": 9818,
+    "ig_reels_video_view_total_time": 3505299
    }
   },
   {
@@ -868,25 +868,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5875,
     "ig_reels_video_view_total_time": 381923
-   }
-  },
-  {
-   "id": "18144146521389585",
-   "timestamp": "2025-05-15T11:48:42+0000",
-   "permalink": "https://www.instagram.com/reel/DJrEuXJokfB/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
-   "insights": {
-    "views": 170,
-    "reach": 162,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 9206,
-    "ig_reels_video_view_total_time": 1491492
    }
   }
  ]
