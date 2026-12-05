@@ -1,0 +1,33 @@
+name: Stimme erzeugen
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Skript-IDs, mit Leerzeichen getrennt (z. B. s3_09_thermostat s3_11_backofen)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: stimme
+  cancel-in-progress: false
+jobs:
+  stimme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stimmen erzeugen
+        env:
+          XI: ${{ secrets.XI }}
+          IDS: ${{ github.event.inputs.ids }}
+        run: |
+          if [ -z "$XI" ]; then echo "Secret XI fehlt (Repo Settings > Secrets and variables > Actions)."; exit 1; fi
+          python3 pipeline/genvoice3.py $IDS
+      - name: Ablegen
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add audio
+          if ! git diff --cached --quiet; then
+            git commit -m "Stimmen erzeugt"
+            git pull --rebase -q && git push || (sleep 5; git pull --rebase -q && git push)
+          fi
