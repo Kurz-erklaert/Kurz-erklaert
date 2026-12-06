@@ -1,26 +1,27 @@
 {
- "stand": "2026-12-05T21:41:00+01:00",
- "ampel": "rot",
+ "stand": "2026-12-06T21:41:00+01:00",
+ "ampel": "gelb",
  "hinweise": [
-  "Warteschlange leer: 0 offene Videos, alle 18 in queue.json sind veröffentlicht. Unter 6 ist rot. Bitte sofort neue Folgen produzieren und einreihen.",
-  "Veröffentlichung läuft: 18 von 18 erwarteten Videos veröffentlicht. Geplante Läufe der letzten 24 Stunden (Reel veröffentlichen, Kennzahlen abrufen) vorhanden, alle erfolgreich.",
-  "Kennzahlen aktuell (Abruf 5.12. 20:38 UTC). Keine Fehler in den Reel-Einträgen. Der Hinweis zu token_info wird ignoriert.",
-  "Halde: 24 geprüfte Skripte sind noch nicht produziert.",
-  "ElevenLabs: 11.3 Prozent des Monatskontingents verbraucht (4.505 von 40.000 Zeichen). Reset am 23.12.2026. Rechnerisch noch etwa 50 bis 78 Videos möglich.",
-  "Videoprüfung: entfällt, weil keine offenen Videos in der Queue sind.",
+  "Warteschlange: 8 offene Videos, das reicht etwa 4 Tage. Unter 10 ist gelb. Bitte bald neue Folgen produzieren und einreihen.",
+  "Veröffentlichung läuft: 20 von 20 erwarteten Posts sind raus. Geplante Reel-Läufe der letzten 24 h vorhanden und erfolgreich.",
+  "Lauf-Fehler: „YouTube Short hochladen“ am 6.12. um 11:04 Uhr (Berlin) fehlgeschlagen. Instagram ist nicht betroffen. Falls es wieder passiert, im GitHub-Repo die Ursache prüfen.",
+  "Kennzahlen aktuell (Abruf 6.12. um 21:37 Uhr), keine Fehler in den Reel-Einträgen. Der Token-Hinweis in token_info wird ignoriert.",
+  "Halde: 14 geprüfte Skripte warten auf Produktion.",
+  "ElevenLabs: 17 Prozent des Kontingents verbraucht (6.831 von 40.000 Zeichen). Reset am 23.12.2026. Rechnerisch noch etwa 47 bis 73 Videos möglich.",
+  "Videoprüfung der nächsten 3 Videos (s3_09, s3_20, s3_14): bestanden.",
   "Repository: letzter Commit heute, Bot aktiv."
  ],
- "queue_offen": 0,
- "tage_reichweite_queue": 0.0,
- "posted_anzahl": 18,
- "posted_erwartet": 18,
- "letzter_insights_abruf": "2026-12-05T20:38:31Z",
+ "queue_offen": 8,
+ "tage_reichweite_queue": 4.0,
+ "posted_anzahl": 20,
+ "posted_erwartet": 20,
+ "letzter_insights_abruf": "2026-12-06T20:37:34Z",
  "halde": {
   "skript": 0,
-  "geprueft": 24,
+  "geprueft": 14,
   "ueberarbeiten": 0,
   "abgelehnt": 0,
-  "produziert": 0
+  "produziert": 10
  },
- "elevenlabs_quote": 0.113
+ "elevenlabs_quote": 0.171
 }
