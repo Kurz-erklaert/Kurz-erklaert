@@ -186,6 +186,28 @@
   "hook": "fehler"
  },
  {
+  "video": "videos/s3_17_lichterkette.mp4",
+  "caption": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsbeleuchtung sparsamer 🎄 Alte Ketten ziehen deutlich mehr Strom.\nLED wählen 💡 Zeitschaltuhr nutzen ⏲️ Draußen nur geeignete Ketten 🌧️ (Draußen auf die Schutzart achten, zum Beispiel IP44, auch bei Netzteil, Stecker und Zeitschaltuhr. Beschädigte Kabel nicht weiter benutzen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nLeuchtet bei dir schon etwas im Fenster? 👇\nStimme: KI 🎙️\n#lichterkette #weihnachtsbeleuchtung #alltagswissen #kurzwissen #stromsparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "LED-Lichterkette statt Glühlampen",
+  "stil": "text",
+  "cover": "covers/s3_17_lichterkette.jpg",
+  "name": "LED-Lichterkette statt Glühlampen",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_18_autoscheibe.mp4",
+  "caption": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temperaturwechsel kann Risse im Glas verursachen.\nKunststoffkratzer 🚗 Enteiserspray 🧴 Folie am Abend 🌙 (Vor der Fahrt alle Scheiben ganz freimachen, kein kleines Guckloch. Den Motor dabei nicht warmlaufen lassen.)\nKratzt du morgens oder deckst du abends ab? 👇\nStimme: KI 🎙️\n#autoscheibe #eiskratzen #alltagswissen #kurzwissen #wintertipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Autoscheibe enteisen",
+  "stil": "text",
+  "cover": "covers/s3_18_autoscheibe.jpg",
+  "name": "Autoscheibe enteisen",
+  "hook": "versprechen"
+ },
+ {
   "video": "videos/s3_09_thermostat.mp4",
   "caption": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Thermostat auf fünf heizt meist nicht schneller, es zielt nur auf eine höhere Raumtemperatur.\nZielstufe wählen 🎯 Stufe drei sind meist etwa zwanzig Grad 🌡️ Regler frei lassen 🛋️ (Je nach Thermostat kann das abweichen.)\nAuf welcher Stufe steht deine Heizung gerade? 👇\nStimme: KI 🎙️\n#thermostat #heizkosten #alltagswissen #kurzwissen #energiesparen",
   "staffel": 3,
