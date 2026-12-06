@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-06T07:43:17.337094Z",
+ "abgerufen": "2026-12-06T12:43:19.813169Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 60,
+  "media_count": 61,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,64 +12,64 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmINlwhkxNANYfCTRzPT"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6rmgSCeVpIPJUJPUG8x"
  },
  "reels": [
   {
    "id": "18019795415994753",
    "timestamp": "2026-12-06T07:42:49+0000",
    "permalink": "https://www.instagram.com/reel/DgmV9IjIdKZ/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 71,
+    "reach": 66,
+    "likes": 1,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5443,
+    "ig_reels_video_view_total_time": 353848
    }
   },
   {
    "id": "17984309154122768",
    "timestamp": "2026-12-05T17:35:35+0000",
    "permalink": "https://www.instagram.com/reel/Dgk0_n9pwWh/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wa",
    "insights": {
     "views": 115,
     "reach": 103,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5801,
-    "ig_reels_video_view_total_time": 591788
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5774,
+    "ig_reels_video_view_total_time": 594766
    }
   },
   {
    "id": "18152403343537395",
    "timestamp": "2026-12-05T07:06:10+0000",
    "permalink": "https://www.instagram.com/reel/Dgjs98XNjRu/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht ",
    "insights": {
     "views": 125,
     "reach": 113,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5811,
-    "ig_reels_video_view_total_time": 656734
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5793,
+    "ig_reels_video_view_total_time": 660451
    }
   },
   {
@@ -87,8 +87,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5742,
-    "ig_reels_video_view_total_time": 631722
+    "ig_reels_avg_watch_time": 5715,
+    "ig_reels_video_view_total_time": 634401
    }
   },
   {
@@ -849,25 +849,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 8367,
     "ig_reels_video_view_total_time": 309595
-   }
-  },
-  {
-   "id": "17930851010932678",
-   "timestamp": "2025-05-18T16:39:15+0000",
-   "permalink": "https://www.instagram.com/reel/DJzUjBzIGNW/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "#thankyou #memes #funnyvideos #funnymemes #funny #reels #ree",
-   "insights": {
-    "views": 198,
-    "reach": 186,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7168,
-    "ig_reels_video_view_total_time": 1326256
    }
   }
  ]
