@@ -1,188 +1,276 @@
 [
-  {
-    "video": "videos/folge01.mp4",
-    "caption": "8 Stunden geschlafen und trotzdem platt? 😴 Das ist Schlafträgheit: Dein Gehirn braucht nach dem Aufwachen ein paar Minuten zum Hochfahren.\nLicht ☀️ Wasser 💧 kein Snooze ⏰\nWie lange brauchst du morgens, bis du wach bist? 👇\n#schlafträgheit #müdigkeit #morgenroutine #alltagstipps #wissen #kurzwissen #lifehacks #gesundheit #reelsdeutschland #gewusstwie",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge01.jpg",
-    "name": "Schlafträgheit",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge02.mp4",
-    "caption": "Dein Brot ist nach 2 Tagen hart? 🍞 Schuld ist die Retrogradation der Stärke – im Kühlschrank passiert sie am schnellsten.\nNicht kalt, nicht offen, einfrieren ❄️\nWo lagerst du dein Brot? 👇\n#brot #brotlagern #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge02.jpg",
-    "name": "Brot wird hart",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge03.mp4",
-    "caption": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blut in die Beine, der Blutdruck fällt kurz ab. Meist harmlos.\nLangsam aufstehen, genug trinken, Waden anspannen. Passiert es oft oder stark: bitte zum Arzt. (Kein Ersatz für ärztlichen Rat.)\nKennst du das auch? 👇\nStimme: KI 🎙️\n#kreislauf #blutdruck #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge03.jpg",
-    "name": "Schwarz vor Augen beim Aufstehen",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge04.mp4",
-    "caption": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden setzt die Zwiebel einen Reizstoff frei.\nKalt stellen, scharfes Messer, Wurzel zuletzt.\nWelchen Trick nutzt du gegen die Tränen? 👇\nStimme: KI 🎙️\n#zwiebel #küchentipps #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge04.jpg",
-    "name": "Zwiebel Tränen",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/s3d_heizung.mp4",
-    "caption": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens steckt Luft im Heizkörper, die das heiße Wasser verdrängt.\nTuch drunter, Ventil öffnen, Druck prüfen 🔧 (Bei Unsicherheit: Hausverwaltung oder Fachbetrieb fragen.)\nGluckert deine Heizung auch manchmal? 👇\nStimme: KI 🎙️\n#heizung #heizkörper #alltagswissen #technikerklärt #kurzwissen",
-    "staffel": 2,
-    "variante": "B",
-    "thema": "Heizung entlüften",
-    "stil": "3d",
-    "cover": "covers/s3d_heizung.jpg",
-    "name": "Heizung entlüften",
-    "hook": "versprechen"
-  },
-  {
-    "video": "videos/s3d_kocher.mp4",
-    "caption": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der weiße Belag ist Kalk aus dem Wasser.\nSäure rein, aufkochen, gut ausspülen 🫗\nWann hast du deinen Wasserkocher zuletzt entkalkt? 👇\nStimme: KI 🎙️\n#wasserkocher #entkalken #alltagswissen #technikerklärt #kurzwissen",
-    "staffel": 2,
-    "variante": "B",
-    "thema": "Wasserkocher entkalken",
-    "stil": "3d",
-    "cover": "covers/s3d_kocher.jpg",
-    "name": "Wasserkocher entkalken",
-    "hook": "versprechen"
-  },
-  {
-    "video": "videos/folge05.mp4",
-    "caption": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmittelreste = Paradies für Bakterien und Schimmel.\nOffen lassen, heiß waschen, sauber machen.\nWann hast du zuletzt die Dichtung gereinigt? 👇\nStimme: KI 🎙️\n#waschmaschine #putztipps #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge05.jpg",
-    "name": "Waschmaschine muffig",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/d2_01_apfel.mp4",
-    "caption": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die Schnittfläche, der Stoff im Apfel reagiert mit Sauerstoff.\nZitronensaft 🍋 Dose 🥡 spät schneiden ⏱️\nWelchen Trick nutzt du, damit dein Apfel hell bleibt? 👇\nStimme: KI 🎙️\n#apfel #küchentipps #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 2,
-    "variante": "A",
-    "thema": "Apfel braun",
-    "stil": "flat-dunkel",
-    "cover": "covers/d2_01_apfel.jpg",
-    "name": "Apfel wird braun",
-    "hook": "fehler"
-  },
-  {
-    "video": "videos/folge12.mp4",
-    "caption": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby ziehen Geräte rund um die Uhr ein wenig Strom – das summiert sich.\nSteckerleiste, Ladegerät ab, ganz ausschalten.\nWie viele Geräte hängen bei dir im Standby? 👇\nStimme: KI 🎙️\n#standby #stromsparen #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge12.jpg",
-    "name": "Standby Strom",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/d2_03_broetchen.mp4",
-    "caption": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich, deshalb werden sie hart.\nKurz unter den Hahn 💧, bei 180 Grad etwa zehn Minuten backen 🔥, sofort essen 😋\nWas machst du mit Brötchen von gestern? 👇\nStimme: KI 🎙️\n#brötchen #aufbacken #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 2,
-    "variante": "A",
-    "thema": "Brötchen aufbacken",
-    "stil": "flat-dunkel",
-    "cover": "covers/d2_03_broetchen.jpg",
-    "name": "Brötchen aufbacken",
-    "hook": "fehler"
-  },
-  {
-    "video": "videos/folge08.mp4",
-    "caption": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an der kalten Scheibe nieder – Schimmelgefahr.\nStoßlüften, Durchzug, nicht auskühlen.\nWie oft lüftest du am Tag? 👇\nStimme: KI 🎙️\n#lüften #schimmel #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge08.jpg",
-    "name": "Fenster beschlagen",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/d2_04_handy.mp4",
-    "caption": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig volle oder leere Ladung lassen ihn schneller altern.\nKühl halten, Mitte laden, Strom sparen ✅\nWie viel Prozent hat dein Handy gerade? 👇\nStimme: KI 🎙️\n#handyakku #akku #alltagswissen #technikerklärt #kurzwissen",
-    "staffel": 2,
-    "variante": "B",
-    "thema": "Handy-Akku",
-    "stil": "flat-dunkel",
-    "cover": "covers/d2_04_handy.jpg",
-    "name": "Handy-Akku",
-    "hook": "versprechen"
-  },
-  {
-    "video": "videos/folge06.mp4",
-    "caption": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht sich ruckartig zusammen, die Stimmritze schließt sich – daher das „Hick“.\nTrinken, Luft anhalten, ruhig atmen.\nWas hilft bei dir am besten? 👇\nStimme: KI 🎙️\n#schluckauf #körper #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge06.jpg",
-    "name": "Schluckauf",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge07.mp4",
-    "caption": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luft trifft auf kaltes Glas.\nSpülmittel-Film, Nase abdecken, warm werden lassen.\nWer hier auch Brillenträger? 👇\nStimme: KI 🎙️\n#brille #brillenträger #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge07.jpg",
-    "name": "Brille beschlägt",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge09.mp4",
-    "caption": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab, das Obst schneller reifen lässt.\nStiele einpacken, Abstand zu Äpfeln, einzeln lagern.\nWie lange halten deine Bananen? 👇\nStimme: KI 🎙️\n#bananen #küchentipps #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge09.jpg",
-    "name": "Bananen werden braun",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge10.mp4",
-    "caption": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquellen – dein Nervensystem zieht die Blutgefäße zusammen.\nErst nach Minuten, nur Hände und Füße, vielleicht mehr Halt (nicht sicher bewiesen).\nHast du das gewusst? 👇\nStimme: KI 🎙️\n#körper #wusstestdu #alltagswissen #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge10.jpg",
-    "name": "Schrumpelfinger",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/folge11.mp4",
-    "caption": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht oft 30 Minuten oder länger bis zur vollen Wirkung.\nTageslicht, Wasser, Kaffee zum Frühstück.\nWann trinkst du deinen ersten Kaffee? 👇\nStimme: KI 🎙️\n#kaffee #koffein #alltagswissen #alltagstipps #kurzwissen",
-    "staffel": 1,
-    "variante": "S1",
-    "stil": "flat",
-    "cover": "covers/folge11.jpg",
-    "name": "Kaffee wirkt nicht",
-    "hook": "frage"
-  },
-  {
-    "video": "videos/d2_05_spiegel.mp4",
-    "caption": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wasserdampf trifft auf die kältere Spiegelfläche.\nLüften, Spülmittel, kühler duschen 🪞\nWie lange dauert es bei dir, bis der Spiegel wieder klar ist? 👇\nStimme: KI 🎙️\n#badezimmer #spiegel #alltagswissen #technikerklärt #kurzwissen",
-    "staffel": 2,
-    "variante": "A",
-    "thema": "Badspiegel beschlägt",
-    "stil": "flat-dunkel",
-    "cover": "covers/d2_05_spiegel.jpg",
-    "name": "Badspiegel beschlägt",
-    "hook": "fehler"
-  }
+ {
+  "video": "videos/folge01.mp4",
+  "caption": "8 Stunden geschlafen und trotzdem platt? 😴 Das ist Schlafträgheit: Dein Gehirn braucht nach dem Aufwachen ein paar Minuten zum Hochfahren.\nLicht ☀️ Wasser 💧 kein Snooze ⏰\nWie lange brauchst du morgens, bis du wach bist? 👇\n#schlafträgheit #müdigkeit #morgenroutine #alltagstipps #wissen #kurzwissen #lifehacks #gesundheit #reelsdeutschland #gewusstwie",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge01.jpg",
+  "name": "Schlafträgheit",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge02.mp4",
+  "caption": "Dein Brot ist nach 2 Tagen hart? 🍞 Schuld ist die Retrogradation der Stärke – im Kühlschrank passiert sie am schnellsten.\nNicht kalt, nicht offen, einfrieren ❄️\nWo lagerst du dein Brot? 👇\n#brot #brotlagern #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge02.jpg",
+  "name": "Brot wird hart",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge03.mp4",
+  "caption": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blut in die Beine, der Blutdruck fällt kurz ab. Meist harmlos.\nLangsam aufstehen, genug trinken, Waden anspannen. Passiert es oft oder stark: bitte zum Arzt. (Kein Ersatz für ärztlichen Rat.)\nKennst du das auch? 👇\nStimme: KI 🎙️\n#kreislauf #blutdruck #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge03.jpg",
+  "name": "Schwarz vor Augen beim Aufstehen",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge04.mp4",
+  "caption": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden setzt die Zwiebel einen Reizstoff frei.\nKalt stellen, scharfes Messer, Wurzel zuletzt.\nWelchen Trick nutzt du gegen die Tränen? 👇\nStimme: KI 🎙️\n#zwiebel #küchentipps #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge04.jpg",
+  "name": "Zwiebel Tränen",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/s3d_heizung.mp4",
+  "caption": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens steckt Luft im Heizkörper, die das heiße Wasser verdrängt.\nTuch drunter, Ventil öffnen, Druck prüfen 🔧 (Bei Unsicherheit: Hausverwaltung oder Fachbetrieb fragen.)\nGluckert deine Heizung auch manchmal? 👇\nStimme: KI 🎙️\n#heizung #heizkörper #alltagswissen #technikerklärt #kurzwissen",
+  "staffel": 2,
+  "variante": "B",
+  "thema": "Heizung entlüften",
+  "stil": "3d",
+  "cover": "covers/s3d_heizung.jpg",
+  "name": "Heizung entlüften",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3d_kocher.mp4",
+  "caption": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der weiße Belag ist Kalk aus dem Wasser.\nSäure rein, aufkochen, gut ausspülen 🫗\nWann hast du deinen Wasserkocher zuletzt entkalkt? 👇\nStimme: KI 🎙️\n#wasserkocher #entkalken #alltagswissen #technikerklärt #kurzwissen",
+  "staffel": 2,
+  "variante": "B",
+  "thema": "Wasserkocher entkalken",
+  "stil": "3d",
+  "cover": "covers/s3d_kocher.jpg",
+  "name": "Wasserkocher entkalken",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/folge05.mp4",
+  "caption": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmittelreste = Paradies für Bakterien und Schimmel.\nOffen lassen, heiß waschen, sauber machen.\nWann hast du zuletzt die Dichtung gereinigt? 👇\nStimme: KI 🎙️\n#waschmaschine #putztipps #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge05.jpg",
+  "name": "Waschmaschine muffig",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/d2_01_apfel.mp4",
+  "caption": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die Schnittfläche, der Stoff im Apfel reagiert mit Sauerstoff.\nZitronensaft 🍋 Dose 🥡 spät schneiden ⏱️\nWelchen Trick nutzt du, damit dein Apfel hell bleibt? 👇\nStimme: KI 🎙️\n#apfel #küchentipps #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 2,
+  "variante": "A",
+  "thema": "Apfel braun",
+  "stil": "flat-dunkel",
+  "cover": "covers/d2_01_apfel.jpg",
+  "name": "Apfel wird braun",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/folge12.mp4",
+  "caption": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby ziehen Geräte rund um die Uhr ein wenig Strom – das summiert sich.\nSteckerleiste, Ladegerät ab, ganz ausschalten.\nWie viele Geräte hängen bei dir im Standby? 👇\nStimme: KI 🎙️\n#standby #stromsparen #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge12.jpg",
+  "name": "Standby Strom",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/d2_03_broetchen.mp4",
+  "caption": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich, deshalb werden sie hart.\nKurz unter den Hahn 💧, bei 180 Grad etwa zehn Minuten backen 🔥, sofort essen 😋\nWas machst du mit Brötchen von gestern? 👇\nStimme: KI 🎙️\n#brötchen #aufbacken #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 2,
+  "variante": "A",
+  "thema": "Brötchen aufbacken",
+  "stil": "flat-dunkel",
+  "cover": "covers/d2_03_broetchen.jpg",
+  "name": "Brötchen aufbacken",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/folge08.mp4",
+  "caption": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an der kalten Scheibe nieder – Schimmelgefahr.\nStoßlüften, Durchzug, nicht auskühlen.\nWie oft lüftest du am Tag? 👇\nStimme: KI 🎙️\n#lüften #schimmel #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge08.jpg",
+  "name": "Fenster beschlagen",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/d2_04_handy.mp4",
+  "caption": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig volle oder leere Ladung lassen ihn schneller altern.\nKühl halten, Mitte laden, Strom sparen ✅\nWie viel Prozent hat dein Handy gerade? 👇\nStimme: KI 🎙️\n#handyakku #akku #alltagswissen #technikerklärt #kurzwissen",
+  "staffel": 2,
+  "variante": "B",
+  "thema": "Handy-Akku",
+  "stil": "flat-dunkel",
+  "cover": "covers/d2_04_handy.jpg",
+  "name": "Handy-Akku",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/folge06.mp4",
+  "caption": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht sich ruckartig zusammen, die Stimmritze schließt sich – daher das „Hick“.\nTrinken, Luft anhalten, ruhig atmen.\nWas hilft bei dir am besten? 👇\nStimme: KI 🎙️\n#schluckauf #körper #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge06.jpg",
+  "name": "Schluckauf",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge07.mp4",
+  "caption": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luft trifft auf kaltes Glas.\nSpülmittel-Film, Nase abdecken, warm werden lassen.\nWer hier auch Brillenträger? 👇\nStimme: KI 🎙️\n#brille #brillenträger #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge07.jpg",
+  "name": "Brille beschlägt",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge09.mp4",
+  "caption": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab, das Obst schneller reifen lässt.\nStiele einpacken, Abstand zu Äpfeln, einzeln lagern.\nWie lange halten deine Bananen? 👇\nStimme: KI 🎙️\n#bananen #küchentipps #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge09.jpg",
+  "name": "Bananen werden braun",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge10.mp4",
+  "caption": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquellen – dein Nervensystem zieht die Blutgefäße zusammen.\nErst nach Minuten, nur Hände und Füße, vielleicht mehr Halt (nicht sicher bewiesen).\nHast du das gewusst? 👇\nStimme: KI 🎙️\n#körper #wusstestdu #alltagswissen #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge10.jpg",
+  "name": "Schrumpelfinger",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/folge11.mp4",
+  "caption": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht oft 30 Minuten oder länger bis zur vollen Wirkung.\nTageslicht, Wasser, Kaffee zum Frühstück.\nWann trinkst du deinen ersten Kaffee? 👇\nStimme: KI 🎙️\n#kaffee #koffein #alltagswissen #alltagstipps #kurzwissen",
+  "staffel": 1,
+  "variante": "S1",
+  "stil": "flat",
+  "cover": "covers/folge11.jpg",
+  "name": "Kaffee wirkt nicht",
+  "hook": "frage"
+ },
+ {
+  "video": "videos/d2_05_spiegel.mp4",
+  "caption": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wasserdampf trifft auf die kältere Spiegelfläche.\nLüften, Spülmittel, kühler duschen 🪞\nWie lange dauert es bei dir, bis der Spiegel wieder klar ist? 👇\nStimme: KI 🎙️\n#badezimmer #spiegel #alltagswissen #technikerklärt #kurzwissen",
+  "staffel": 2,
+  "variante": "A",
+  "thema": "Badspiegel beschlägt",
+  "stil": "flat-dunkel",
+  "cover": "covers/d2_05_spiegel.jpg",
+  "name": "Badspiegel beschlägt",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_09_thermostat.mp4",
+  "caption": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Thermostat auf fünf heizt meist nicht schneller, es zielt nur auf eine höhere Raumtemperatur.\nZielstufe wählen 🎯 Stufe drei sind meist etwa zwanzig Grad 🌡️ Regler frei lassen 🛋️ (Je nach Thermostat kann das abweichen.)\nAuf welcher Stufe steht deine Heizung gerade? 👇\nStimme: KI 🎙️\n#thermostat #heizkosten #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Thermostat auf fünf heizt nicht schneller",
+  "stil": "text",
+  "cover": "covers/s3_09_thermostat.jpg",
+  "name": "Thermostat auf fünf heizt nicht schneller",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_20_kippfenster.mp4",
+  "caption": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig 🪟 Gekippt dauert der Luftaustausch lange und die Wände kühlen aus.\nThermostat runter 🌡️ Fenster ganz auf 💨 Mehrmals täglich 🔁\nKippst du noch oder lüftest du schon stoßweise? 👇\nStimme: KI 🎙️\n#lüften #kippfenster #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Kippfenster oder Stoßlüften",
+  "stil": "text",
+  "cover": "covers/s3_20_kippfenster.jpg",
+  "name": "Kippfenster oder Stoßlüften",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_14_fensterdichtung.mp4",
+  "caption": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 Eine alte Fensterdichtung kann Zugluft hereinlassen.\nPapiertest an mehreren Stellen 📄 Dichtung prüfen 🔍 Nachts Rollläden zu 🌙 (Vorhänge nicht über die Heizung hängen. Bei Ofen oder Gastherme in der Wohnung vor dem Abdichten einen Fachbetrieb fragen.)\nZieht es bei dir an einem Fenster? 👇\nStimme: KI 🎙️\n#zugluft #fensterdichtung #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Fensterdichtung auf Zugluft prüfen",
+  "stil": "text",
+  "cover": "covers/s3_14_fensterdichtung.jpg",
+  "name": "Fensterdichtung auf Zugluft prüfen",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_13_schrankwand.mp4",
+  "caption": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht 🏠 Schimmel droht, wenn an der kalten Außenwand kaum warme Luft ankommt.\nAbstand lassen 📏 Innenwand nutzen 🧱 Lüften und heizen 🌬️ (Bei größerem oder wiederkehrendem Schimmel einen Fachbetrieb fragen.)\nSteht bei dir ein Schrank an der Außenwand? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Schimmel hinter dem Schrank",
+  "stil": "text",
+  "cover": "covers/s3_13_schrankwand.jpg",
+  "name": "Schimmel hinter dem Schrank",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_21_schleudern.mp4",
+  "caption": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche braucht dort viel Wärme, bis sie trocken ist.\nHoch schleudern 🌀 Trommel gut füllen 👕 Leine nutzen 🌬️ (Pflegeetikett beachten. Beim Trocknen in der Wohnung gut lüften, sonst droht Schimmel.)\nTrockner oder Wäscheständer, was nutzt du im Winter? 👇\nStimme: KI 🎙️\n#schleudern #trockner #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Schleudern vor dem Trockner",
+  "stil": "text",
+  "cover": "covers/s3_21_schleudern.jpg",
+  "name": "Schleudern vor dem Trockner",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_10_ecoprogramm.mp4",
+  "caption": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Eco-Programm der Waschmaschine dauert lange, braucht aber oft weniger Strom, weil es weniger heizt.\nEco wählen 🌿 Trommel füllen 👕 Kühl waschen ❄️ (Pflegeetikett beachten. Ab und zu mit mindestens sechzig Grad und Vollwaschmittel waschen, das beugt Gerüchen und Keimen vor.)\nNutzt du Eco oder lieber das Kurzprogramm? 👇\nStimme: KI 🎙️\n#waschmaschine #ecoprogramm #alltagswissen #kurzwissen #stromsparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Eco-Programm der Waschmaschine",
+  "stil": "text",
+  "cover": "covers/s3_10_ecoprogramm.jpg",
+  "name": "Eco-Programm der Waschmaschine",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_03_topfdeckel.mp4",
+  "caption": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel geht mit dem Dampf viel Wärme verloren.\nDeckel drauf 🍲 Platte passend wählen 🔥 nur nötiges Wasser 💧\nKochst du immer mit Deckel? 👇\nStimme: KI 🎙️\n#kochen #stromsparen #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Kochen ohne Deckel kostet Energie",
+  "stil": "text",
+  "cover": "covers/s3_03_topfdeckel.jpg",
+  "name": "Kochen ohne Deckel kostet Energie",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_16_duschwasser.mp4",
+  "caption": "So duschst du weiter warm und sparst trotzdem Energie beim Warmwasser 🚿 Weniger Wasser muss auch weniger erhitzt werden.\nDurchfluss messen: fünfzehn Sekunden in den Eimer, mal vier 🪣 Bei deutlich über neun Litern pro Minute lohnt sich oft ein Sparkopf 💡 Beim Einseifen abdrehen ✋ (Bei Durchlauferhitzer oder Kleinspeicher vorher prüfen, ob der Sparkopf dazu passt. Bei Unsicherheit: Fachbetrieb fragen.)\nWie lange duschst du im Winter? 👇\nStimme: KI 🎙️\n#duschen #warmwasser #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Warmwasser beim Duschen sparen",
+  "stil": "text",
+  "cover": "covers/s3_16_duschwasser.jpg",
+  "name": "Warmwasser beim Duschen sparen",
+  "hook": "versprechen"
+ }
 ]
