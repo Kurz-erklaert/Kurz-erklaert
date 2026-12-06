@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-06T04:52:42.383114Z",
+ "abgerufen": "2026-12-06T07:43:17.337094Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 59,
+  "media_count": 60,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_jo6H-6trNoyYufMJEf"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmINlwhkxNANYfCTRzPT"
  },
  "reels": [
+  {
+   "id": "18019795415994753",
+   "timestamp": "2026-12-06T07:42:49+0000",
+   "permalink": "https://www.instagram.com/reel/DgmV9IjIdKZ/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17984309154122768",
    "timestamp": "2026-12-05T17:35:35+0000",
@@ -849,25 +868,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 7168,
     "ig_reels_video_view_total_time": 1326256
-   }
-  },
-  {
-   "id": "18093271414580978",
-   "timestamp": "2025-05-17T09:42:29+0000",
-   "permalink": "https://www.instagram.com/reel/DJwAH1IIevm/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Day 10\n#thankyou #memes #funnyvideos #funnymemes #funny #ree",
-   "insights": {
-    "views": 107,
-    "reach": 94,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7327,
-    "ig_reels_video_view_total_time": 732784
    }
   }
  ]
