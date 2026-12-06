@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-06T17:33:05.573216Z",
+ "abgerufen": "2026-12-06T20:37:34.539913Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYd7pLw-ZCTYn-XIP0Iw"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF8U-y09uTASvzfK5t3v"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 77,
+    "reach": 70,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 3522,
+    "ig_reels_video_view_total_time": 246558
    }
   },
   {
@@ -125,8 +125,8 @@
     "shares": 3,
     "saved": 2,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 9818,
-    "ig_reels_video_view_total_time": 3505299
+    "ig_reels_avg_watch_time": 9792,
+    "ig_reels_video_view_total_time": 3505753
    }
   },
   {
