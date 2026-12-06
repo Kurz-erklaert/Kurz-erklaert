@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-06T12:43:19.813169Z",
+ "abgerufen": "2026-12-06T17:33:05.573216Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 61,
+  "media_count": 62,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6rmgSCeVpIPJUJPUG8x"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYd7pLw-ZCTYn-XIP0Iw"
  },
  "reels": [
+  {
+   "id": "18425101222158485",
+   "timestamp": "2026-12-06T17:32:32+0000",
+   "permalink": "https://www.instagram.com/reel/DgnZcZnglbr/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18019795415994753",
    "timestamp": "2026-12-06T07:42:49+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
    "insights": {
-    "views": 71,
-    "reach": 66,
+    "views": 112,
+    "reach": 106,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5443,
-    "ig_reels_video_view_total_time": 353848
+    "ig_reels_avg_watch_time": 4263,
+    "ig_reels_video_view_total_time": 451922
    }
   },
   {
@@ -80,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquel",
    "insights": {
-    "views": 123,
-    "reach": 111,
+    "views": 124,
+    "reach": 112,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5715,
-    "ig_reels_video_view_total_time": 634401
+    "ig_reels_avg_watch_time": 5673,
+    "ig_reels_video_view_total_time": 635457
    }
   },
   {
@@ -830,25 +849,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 7646,
     "ig_reels_video_view_total_time": 1460500
-   }
-  },
-  {
-   "id": "18055332206212124",
-   "timestamp": "2025-05-19T10:44:40+0000",
-   "permalink": "https://www.instagram.com/reel/DJ1Qz8JI0Wj/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Day 11 #thankyou #memes #funnyvideos #funnymemes #funny #ree",
-   "insights": {
-    "views": 39,
-    "reach": 39,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8367,
-    "ig_reels_video_view_total_time": 309595
    }
   }
  ]
