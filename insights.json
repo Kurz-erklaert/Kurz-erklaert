@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-06T20:37:34.539913Z",
+ "abgerufen": "2026-12-07T05:02:31.888838Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF8U-y09uTASvzfK5t3v"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwXqdOkrqPSHpr4Qp3Vl"
  },
  "reels": [
   {
    "id": "18425101222158485",
    "timestamp": "2026-12-06T17:32:32+0000",
    "permalink": "https://www.instagram.com/reel/DgnZcZnglbr/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
    "insights": {
-    "views": 77,
-    "reach": 70,
-    "likes": 0,
+    "views": 114,
+    "reach": 100,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3522,
-    "ig_reels_video_view_total_time": 246558
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4312,
+    "ig_reels_video_view_total_time": 444191
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
    "insights": {
-    "views": 112,
-    "reach": 106,
+    "views": 113,
+    "reach": 107,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4263,
-    "ig_reels_video_view_total_time": 451922
+    "ig_reels_avg_watch_time": 4242,
+    "ig_reels_video_view_total_time": 458208
    }
   },
   {
@@ -68,8 +68,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5774,
-    "ig_reels_video_view_total_time": 594766
+    "ig_reels_avg_watch_time": 5721,
+    "ig_reels_video_view_total_time": 595078
    }
   },
   {
