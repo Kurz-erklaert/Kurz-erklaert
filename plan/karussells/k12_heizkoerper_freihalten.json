@@ -1,0 +1,56 @@
+{
+ "id": "k12_heizkoerper_freihalten",
+ "thema": "Heizkörper freihalten",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-07",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizung, 10 einfache Tipps zum Heizkosten sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+  },
+  {
+   "titel": "co2online: Heizkosten sparen, die 10 besten Tipps",
+   "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/richtig-heizen-die-10-besten-tipps/"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Heizung",
+   "titel": "Dieser Heizkörper-Fehler kostet dich Wärme",
+   "text": "Vier Dinge, die dort nichts verloren haben."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Möbel: mindestens 30 Zentimeter Abstand",
+   "text": "Laut Verbraucherzentrale sollten Sofas und Schränke mindestens 30 Zentimeter Abstand zur Heizung haben."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Vorhänge: oberhalb der Heizung enden",
+   "text": "Nicht bodenlang. Laut co2online halten Vorhänge vor dem Heizkörper die Wärme zwischen Fenster und Stoff fest."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Verkleidung und Wäscheständer weg",
+   "text": "Die Verbraucherzentrale rät, auf Heizkörperverkleidungen zu verzichten. Laut co2online sollte die Oberseite frei bleiben."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Staub und Flusen entfernen",
+   "text": "Laut Verbraucherzentrale mindern Flusen und Staub die Wärmeabgabe. Also regelmäßig abstauben."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Heizkörper frei, Wärme im Raum.",
+   "text": "Abends Vorhänge und Rollos schließen, aber nicht vor der Heizung. Das hält die Wärme im Zimmer."
+  }
+ ],
+ "caption": "Heizkörper zustellen kostet Wärme: Sofa, Vorhang und Verkleidung bremsen die Heizung. 🔥\nLaut Verbraucherzentrale: mindestens 30 Zentimeter Abstand. Speichern und heute einmal umräumen 🔖\nWas steht bei dir vor der Heizung? 👇\nQuellen: Verbraucherzentrale, co2online\n#heizkörper #heizkostensparen #heizung #alltagswissen #kurzwissen"
+}

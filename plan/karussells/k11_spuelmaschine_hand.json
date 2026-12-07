@@ -1,0 +1,52 @@
+{
+ "id": "k11_spuelmaschine_hand",
+ "thema": "Spülmaschine statt Handspülen",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-07",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Geschirrspüler",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/geschirrspueler"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Geschirr",
+   "titel": "Wer von Hand spült, glaubt: Das spart Wasser und Strom",
+   "text": "Laut Umweltbundesamt meist nicht."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Voll beladen ist sie im Vorteil",
+   "text": "Laut Umweltbundesamt ist eine voll beladene Spülmaschine im Eco-Programm sparsamer als das Spülen per Hand."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Moderne Geräte: etwa 10 Liter",
+   "text": "Moderne Spülmaschinen brauchen laut Umweltbundesamt etwa 10 Liter Wasser und weniger als 1 kWh Strom pro Spülgang."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Nicht vorspülen",
+   "text": "Das Geschirr nicht vorspülen, schon gar nicht mit warmem Wasser."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Einmal im Monat 65 Grad",
+   "text": "Ein Spülgang mit 65 Grad beugt laut Umweltbundesamt Fettablagerungen in der Maschine vor."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Eco-Programm, voll beladen, nicht vorspülen.",
+   "text": "Muss es von Hand sein: nicht unter fließendem Wasser spülen und Spülmittel sparsam nehmen."
+  }
+ ],
+ "caption": "Spülmaschine oder Handspülen? Laut Umweltbundesamt ist eine voll beladene Maschine im Eco-Programm meist sparsamer. 🍽️\nDazu: nicht vorspülen. Speichern für den nächsten Abwasch-Streit 🔖\nSpülst du noch von Hand oder nutzt du die Maschine? 👇\nQuelle: Umweltbundesamt\n#spülmaschine #geschirrspüler #energiesparen #alltagswissen #kurzwissen"
+}

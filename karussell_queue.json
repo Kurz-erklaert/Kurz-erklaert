@@ -134,5 +134,50 @@
    "karussell/k09_plaetzchen_umluft/06.jpg"
   ],
   "caption": "Plätzchen backen mit Umluft spart laut Verbraucherzentrale etwa 15 Prozent Energie gegenüber Ober-/Unterhitze. 🍪 Stell dabei die Temperatur 20 bis 30 Grad niedriger ein.\nSpeichern für den nächsten Backtag 🔖\nBäckst du mit Umluft oder Ober-/Unterhitze? 👇\nQuelle: Verbraucherzentrale\n#plätzchenbacken #backofen #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k10_kuehlschrank_temperatur",
+  "name": "Kühlschrank-Temperatur",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k10_kuehlschrank_temperatur/01.jpg",
+   "karussell/k10_kuehlschrank_temperatur/02.jpg",
+   "karussell/k10_kuehlschrank_temperatur/03.jpg",
+   "karussell/k10_kuehlschrank_temperatur/04.jpg",
+   "karussell/k10_kuehlschrank_temperatur/05.jpg",
+   "karussell/k10_kuehlschrank_temperatur/06.jpg"
+  ],
+  "caption": "Kühlschrank Temperatur: 7 Grad reichen, jedes Grad kälter kostet etwa 6 Prozent mehr Strom. 🧊\nDazu: nicht neben Herd oder Heizung stellen. Speichern, bevor du das Rädchen wieder aufdrehst 🔖\nAuf welcher Stufe steht dein Kühlschrank? 👇\nQuelle: Verbraucherzentrale\n#kühlschrank #stromsparen #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k11_spuelmaschine_hand",
+  "name": "Spülmaschine statt Handspülen",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k11_spuelmaschine_hand/01.jpg",
+   "karussell/k11_spuelmaschine_hand/02.jpg",
+   "karussell/k11_spuelmaschine_hand/03.jpg",
+   "karussell/k11_spuelmaschine_hand/04.jpg",
+   "karussell/k11_spuelmaschine_hand/05.jpg",
+   "karussell/k11_spuelmaschine_hand/06.jpg"
+  ],
+  "caption": "Spülmaschine oder Handspülen? Laut Umweltbundesamt ist eine voll beladene Maschine im Eco-Programm meist sparsamer. 🍽️\nDazu: nicht vorspülen. Speichern für den nächsten Abwasch-Streit 🔖\nSpülst du noch von Hand oder nutzt du die Maschine? 👇\nQuelle: Umweltbundesamt\n#spülmaschine #geschirrspüler #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k12_heizkoerper_freihalten",
+  "name": "Heizkörper freihalten",
+  "hook": "fehler",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k12_heizkoerper_freihalten/01.jpg",
+   "karussell/k12_heizkoerper_freihalten/02.jpg",
+   "karussell/k12_heizkoerper_freihalten/03.jpg",
+   "karussell/k12_heizkoerper_freihalten/04.jpg",
+   "karussell/k12_heizkoerper_freihalten/05.jpg",
+   "karussell/k12_heizkoerper_freihalten/06.jpg"
+  ],
+  "caption": "Heizkörper zustellen kostet Wärme: Sofa, Vorhang und Verkleidung bremsen die Heizung. 🔥\nLaut Verbraucherzentrale: mindestens 30 Zentimeter Abstand. Speichern und heute einmal umräumen 🔖\nWas steht bei dir vor der Heizung? 👇\nQuellen: Verbraucherzentrale, co2online\n#heizkörper #heizkostensparen #heizung #alltagswissen #kurzwissen"
  }
 ]

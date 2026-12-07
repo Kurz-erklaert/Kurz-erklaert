@@ -1,0 +1,52 @@
+{
+ "id": "k10_kuehlschrank_temperatur",
+ "thema": "Kühlschrank-Temperatur",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-07",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: So finden Sie den passenden Kühlschrank",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/so-finden-sie-den-passenden-kuehlschrank-10573"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Kühlschrank",
+   "titel": "Wer den Kühlschrank auf kälteste Stufe stellt, glaubt: Kälter ist besser",
+   "text": "Aber jedes Grad kostet dich Strom."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Optimal sind 7 Grad",
+   "text": "Laut Verbraucherzentrale liegt die optimale Temperatur im Kühlschrank auf der obersten Ebene bei 7 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Jedes Grad kälter: etwa 6 Prozent mehr Strom",
+   "text": "Laut Verbraucherzentrale erhöht jedes Grad weniger den Stromverbrauch um circa 6 Prozent."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Zum Einfrieren: 4-Sterne-Fach",
+   "text": "Für frisch Eingefrorenes braucht es ein 4-Sterne-Fach mit minus 18 Grad oder kälter. Dort gelten auch die Haltbarkeitsangaben."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Der Standort zählt mit",
+   "text": "In der Sonne, dicht am Herd oder nah an der Heizung ist kein guter Platz für das Gerät."
+  },
+  {
+   "typ": "schluss",
+   "titel": "7 Grad reichen. Kälter kostet nur Strom.",
+   "text": "Prüf mit einem Thermometer im Kühlschrank, ob die Stufe am Rädchen wirklich passt."
+  }
+ ],
+ "caption": "Kühlschrank Temperatur: 7 Grad reichen, jedes Grad kälter kostet etwa 6 Prozent mehr Strom. 🧊\nDazu: nicht neben Herd oder Heizung stellen. Speichern, bevor du das Rädchen wieder aufdrehst 🔖\nAuf welcher Stufe steht dein Kühlschrank? 👇\nQuelle: Verbraucherzentrale\n#kühlschrank #stromsparen #energiesparen #alltagswissen #kurzwissen"
+}
