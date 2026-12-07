@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-07T12:53:28.219035Z",
+ "abgerufen": "2026-12-07T18:11:37.758698Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 64,
+  "media_count": 65,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApVv7ut2-THP0zj1bwx3"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AajCBfu0qOhobSRnYKss"
  },
  "reels": [
+  {
+   "id": "18029866619958619",
+   "timestamp": "2026-12-07T18:11:08+0000",
+   "permalink": "https://www.instagram.com/reel/DgqCp-oyiIA/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18057194927820261",
    "timestamp": "2026-12-07T07:34:25+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
    "insights": {
-    "views": 128,
-    "reach": 117,
+    "views": 133,
+    "reach": 124,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5527,
-    "ig_reels_video_view_total_time": 646760
+    "ig_reels_avg_watch_time": 5436,
+    "ig_reels_video_view_total_time": 663270
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
    "insights": {
-    "views": 114,
-    "reach": 100,
+    "views": 115,
+    "reach": 101,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4312,
-    "ig_reels_video_view_total_time": 444191
+    "ig_reels_avg_watch_time": 4280,
+    "ig_reels_video_view_total_time": 445149
    }
   },
   {
@@ -811,25 +830,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 5859,
     "ig_reels_video_view_total_time": 263662
-   }
-  },
-  {
-   "id": "18062849455895318",
-   "timestamp": "2025-05-22T09:03:52+0000",
-   "permalink": "https://www.instagram.com/reel/DJ8zqNpIF9E/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#day 15\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 69,
-    "reach": 60,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7986,
-    "ig_reels_video_view_total_time": 543079
    }
   }
  ]
