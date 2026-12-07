@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T18:11:37.758698Z",
+ "abgerufen": "2026-12-07T20:47:41.328219Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AajCBfu0qOhobSRnYKss"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVcop86AWAKki9VHPaGy"
  },
  "reels": [
   {
    "id": "18029866619958619",
    "timestamp": "2026-12-07T18:11:08+0000",
    "permalink": "https://www.instagram.com/reel/DgqCp-oyiIA/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 127,
+    "reach": 96,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6391,
+    "ig_reels_video_view_total_time": 626331
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
    "insights": {
-    "views": 133,
-    "reach": 124,
+    "views": 136,
+    "reach": 127,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5436,
-    "ig_reels_video_view_total_time": 663270
+    "ig_reels_avg_watch_time": 5559,
+    "ig_reels_video_view_total_time": 700442
    }
   },
   {
@@ -68,8 +68,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4280,
-    "ig_reels_video_view_total_time": 445149
+    "ig_reels_avg_watch_time": 4275,
+    "ig_reels_video_view_total_time": 448902
    }
   },
   {
@@ -87,8 +87,8 @@
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4242,
-    "ig_reels_video_view_total_time": 458208
+    "ig_reels_avg_watch_time": 4226,
+    "ig_reels_video_view_total_time": 460718
    }
   },
   {
@@ -106,8 +106,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5721,
-    "ig_reels_video_view_total_time": 595078
+    "ig_reels_avg_watch_time": 5688,
+    "ig_reels_video_view_total_time": 597248
    }
   },
   {
@@ -125,8 +125,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5793,
-    "ig_reels_video_view_total_time": 660451
+    "ig_reels_avg_watch_time": 5756,
+    "ig_reels_video_view_total_time": 661961
    }
   },
   {
@@ -144,8 +144,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5673,
-    "ig_reels_video_view_total_time": 635457
+    "ig_reels_avg_watch_time": 5643,
+    "ig_reels_video_view_total_time": 637710
    }
   },
   {
@@ -346,15 +346,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1213,
+    "views": 1214,
     "reach": 1073,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7387,
-    "ig_reels_video_view_total_time": 7955905
+    "ig_reels_avg_watch_time": 7393,
+    "ig_reels_video_view_total_time": 7970569
    }
   },
   {
