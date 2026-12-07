@@ -62,3 +62,7 @@ Täglich 12:30 Uhr ein Instagram-Karussell (zusätzlich zu den zwei Reels). Work
 
 ## Produktion Staffel 3 (6.12.2026)
 Stimme: Workflow „Stimme erzeugen" (stimme.yml, Secret XI) legt `audio/<id>.mp3` + Wortzeiten ab (`pipeline/genvoice3.py`). Video: `python3 pipeline/genvid_text.py <id>` (neuer Stil `text`: dunkel, Wörter im Takt der Stimme, Schlüsselwörter orange, Schritt-Plakette 1 bis 3, Merksatz-Karte). Danach `agenten/normalisiere_ton.py`, `agenten/pruefe_video.py`, Cover `pipeline/cover.py videos/<id>.mp4 covers/<id>.jpg "<Titel>" dark 2.9`, Eintrag in queue.json (stil `text`, hook fehler|versprechen), Skript-status `produziert`. Der Stil `text` ist eine vierte Gruppe im Stil-Test (neben flat, flat-dunkel, 3d).
+
+
+### Stil `text` mit Bildern (7.12.2026)
+Nutzer: reine Textvideos reichen nicht, Grafik muss rein. `pipeline/genvid_text.py` zeichnet jetzt pro Szene eine Illustration (oben) und den Text darunter, wenn `pipeline/illu_specs.py` einen Eintrag `ILL[<skript-id>]` hat (sechs Zeichenfunktionen, Icons aus `pipeline/icons.py`). Cover für solche Videos: `pipeline/cover.py … darkill 2.9`. Neue Videos im Stil `text` brauchen deshalb zuerst einen ILL-Eintrag; ohne Eintrag NICHT produzieren. Die sieben wartenden Videos (Kippfenster bis Duschwasser) sind neu gerendert.

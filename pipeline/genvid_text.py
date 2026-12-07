@@ -9,6 +9,12 @@ W, H, FPS = 1080, 1920, 30
 BG, FG, DIM, ACC, CHIP, RED = (8, 10, 16), (232, 238, 248), (70, 78, 98), (255, 170, 50), (34, 40, 62), (214, 69, 60)
 TOP, BOT = 470, 1230          # Textbereich (Cover legt ab y=1236 den Titel darüber)
 _f = {}
+try:
+    sys_path = __import__('sys').path; sys_path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from illu_specs import ILL
+except Exception:
+    ILL = {}
+IL_TOP, IL_SIZE, TXT_TOP, TXT_BOT = 215, 860, 1000, 1500
 
 
 def font(w, s):
@@ -50,25 +56,32 @@ def layout(d, words, maxh):
     return f, lines, int(size * 1.2)
 
 
-def frame(d, t, scenes, total, kicker, last):
+def frame(d, t, scenes, total, kicker, last, im=None, ill=None):
     n = max(i for i, sc in enumerate(scenes) if t >= sc['t0'])
     sc = scenes[n]
     # Kopf
     tw = d.textlength('Kurz erklärt: Alltag', font=font('SemiBold', 34))
     d.rounded_rectangle([60, 150, 60 + tw + 60, 222], radius=36, fill=CHIP)
     d.text((90, 186), 'Kurz erklärt: Alltag', font=font('SemiBold', 34), fill=FG, anchor='lm')
-    if n == 0 and kicker:
+    top, bot = (TXT_TOP, TXT_BOT) if (ill and n < last) else (TOP, BOT)
+    if ill and n < last:
+        a = min(1, (t - sc['t0']) / 0.3); k = 0.8 + 0.2 * min(1, (t - sc['t0']) / 0.4)
+        pic = ill[n](max(0, t - sc['t0'])); sz = int(IL_SIZE * k)
+        pic = pic.resize((sz, sz), Image.BILINEAR)
+        if a < 1: pic.putalpha(pic.getchannel('A').point(lambda v: int(v * a)))
+        im.paste(pic, ((W - sz) // 2, IL_TOP + (IL_SIZE - sz) // 2), pic)
+    if n == 0 and kicker and not ill:
         kw = d.textlength(kicker, font=font('ExtraBold', 44))
         d.rounded_rectangle([60, 250, 60 + kw + 64, 330], radius=40, fill=RED)
         d.text((92, 290), kicker, font=font('ExtraBold', 44), fill=(255, 255, 255), anchor='lm')
-    f, lines, lh = layout(d, sc['words'], TOP and (BOT - TOP))
+    f, lines, lh = layout(d, sc['words'], (bot - top))
     block = len(lines) * lh
-    y0 = TOP + (BOT - TOP - block) // 2
+    y0 = top + (bot - top - block) // 2
     age = t - sc['t0']
     slide = int(40 * (1 - min(1, age / 0.25)) ** 2)      # kurzes Hochgleiten
     if n == last:
         d.rounded_rectangle([40, y0 - 40 + slide, W - 40, y0 + block + 30 + slide], radius=40, fill=(18, 22, 34), outline=ACC, width=5)
-    if 3 <= n <= 5:      # Schritt-Plakette über dem Text
+    if 3 <= n <= 5 and not ill:      # Schritt-Plakette über dem Text
         cx, cy = 130, y0 - 110 + slide
         d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=ACC)
         d.text((cx, cy + 4), str(n - 2), font=font('ExtraBold', 84), fill=BG, anchor='mm')
@@ -99,7 +112,7 @@ def render(sid):
     last = len(scenes) - 1
     for fr in range(int(total * FPS)):
         im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-        frame(d, fr / FPS, scenes, total, kicker, last)
+        frame(d, fr / FPS, scenes, total, kicker, last, im, ILL.get(sid))
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
     if p.returncode == 0: os.replace(tmp, out); print(sid, 'ok', round(total, 1), 's')

@@ -15,6 +15,8 @@ def make(video, out, title, stil, sec=1.6):
     d = ImageDraw.Draw(im)
     if stil == '3d':
         bg, fg, acc, y0 = (3, 4, 7), (245, 247, 250), (255, 196, 64), 1395
+    elif stil == 'darkill':
+        bg, fg, acc, y0 = (8, 10, 16), (232, 238, 248), (255, 170, 50), 1000
     elif stil == 'dark':
         bg, fg, acc, y0 = (8, 10, 16), (232, 238, 248), (255, 170, 50), 1236
     else:
