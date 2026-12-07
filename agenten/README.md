@@ -66,3 +66,13 @@ Stimme: Workflow „Stimme erzeugen" (stimme.yml, Secret XI) legt `audio/<id>.mp
 
 ### Stil `text` mit Bildern (7.12.2026)
 Nutzer: reine Textvideos reichen nicht, Grafik muss rein. `pipeline/genvid_text.py` zeichnet jetzt pro Szene eine Illustration (oben) und den Text darunter, wenn `pipeline/illu_specs.py` einen Eintrag `ILL[<skript-id>]` hat (sechs Zeichenfunktionen, Icons aus `pipeline/icons.py`). Cover für solche Videos: `pipeline/cover.py … darkill 2.9`. Neue Videos im Stil `text` brauchen deshalb zuerst einen ILL-Eintrag; ohne Eintrag NICHT produzieren. Die sieben wartenden Videos (Kippfenster bis Duschwasser) sind neu gerendert.
+
+### Regel: Zuschauer sind faul und haben kaum Aufmerksamkeit (Nutzer, 7.12.2026)
+Gilt für alle Skripte, Videos und Karussells:
+1. Bild vor Text. Jede Szene hat eine Grafik; auf dem Bildschirm stehen höchstens drei Wörter gleichzeitig (Stil `text` mit Bildern zeigt nur noch kleine Wortgruppen im Takt der Stimme, keine Textblöcke).
+2. Hook in den ersten 1,5 Sekunden: eine Frage oder ein Fehler, kein Anlauf, keine Begrüßung.
+3. Kurz: Ziel 15 bis 20 Sekunden, höchstens 45 gesprochene Wörter, Sätze unter 10 Wörtern. Alle 2 bis 3 Sekunden Bildwechsel.
+4. Eine Aussage pro Video, drei Schritte nur, wenn sie je ein Bild tragen.
+5. Karussell: Titelfolie in höchstens 6 Wörtern, je Folie ein Satz unter 12 Wörtern und ein Bild.
+6. Alles muss ohne Ton verständlich sein.
+Skript-Autor und Faktenprüfer halten diese Grenzen ein, der Manager bewertet den Analysten-Bericht auch nach Haltedauer.

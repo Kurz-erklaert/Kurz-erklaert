@@ -74,6 +74,31 @@ def frame(d, t, scenes, total, kicker, last, im=None, ill=None):
         kw = d.textlength(kicker, font=font('ExtraBold', 44))
         d.rounded_rectangle([60, 250, 60 + kw + 64, 330], radius=40, fill=RED)
         d.text((92, 290), kicker, font=font('ExtraBold', 44), fill=(255, 255, 255), anchor='lm')
+    if ill and n < last:      # Kurzmodus: höchstens drei Wörter gleichzeitig, groß, im Takt der Stimme
+        ws = sc['words']; groups = []; cur = []
+        for i, w in enumerate(ws):
+            if cur and (len(cur) >= 3 or sum(len(ws[j][0]) for j in cur) + len(w[0]) > 20): groups.append(cur); cur = []
+            cur.append(i)
+            if w[0][-1] in '.:,?!': groups.append(cur); cur = []
+        if cur: groups.append(cur)
+        act = [g for g in groups if ws[g[0]][1] <= t + 0.02] or [groups[0]]
+        g = act[-1]; txt = ' '.join(ws[i][0] for i in g)
+        size = 120
+        while d.textlength(txt, font=font('ExtraBold', size)) > 960 and size > 60: size -= 4
+        f = font('ExtraBold', size); age2 = t - ws[g[0]][1]
+        pop = int(18 * (1 - min(1, max(0, age2) / 0.15)) ** 2)
+        tw = sum(d.textlength(ws[i][0] + ' ', font=f) for i in g) - d.textlength(' ', font=f)
+        x = (W - tw) / 2; yb = 1240 + pop
+        for i in g:
+            w = ws[i][0]
+            col = ACC if norm(w) in sc['key'] else FG
+            d.text((x, yb), w, font=f, fill=col, anchor='ls'); x += d.textlength(w + ' ', font=f)
+        d.rounded_rectangle([60, 1750, W - 60, 1762], radius=6, fill=CHIP)
+        d.rounded_rectangle([60, 1750, 60 + max(12, int((W - 120) * min(1, t / total))), 1762], radius=6, fill=ACC)
+        tw0 = d.textlength('Kurz erklärt: Alltag', font=font('SemiBold', 34))
+        d.rounded_rectangle([60, 150, 60 + tw0 + 60, 222], radius=36, fill=CHIP)
+        d.text((90, 186), 'Kurz erklärt: Alltag', font=font('SemiBold', 34), fill=FG, anchor='lm')
+        return
     f, lines, lh = layout(d, sc['words'], (bot - top))
     block = len(lines) * lh
     y0 = top + (bot - top - block) // 2
