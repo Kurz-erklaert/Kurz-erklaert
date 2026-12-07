@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-07T07:34:52.853933Z",
+ "abgerufen": "2026-12-07T12:53:28.219035Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 63,
+  "media_count": 64,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ag2ig_yCHPO7zh1nbgSM"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApVv7ut2-THP0zj1bwx3"
  },
  "reels": [
   {
    "id": "18057194927820261",
    "timestamp": "2026-12-07T07:34:25+0000",
    "permalink": "https://www.instagram.com/reel/Dgo5yirhsNH/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 128,
+    "reach": 117,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5527,
+    "ig_reels_video_view_total_time": 646760
    }
   },
   {
@@ -830,25 +830,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 7986,
     "ig_reels_video_view_total_time": 543079
-   }
-  },
-  {
-   "id": "18030141632424425",
-   "timestamp": "2025-05-21T05:34:26+0000",
-   "permalink": "https://www.instagram.com/reel/DJ52twioLOJ/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#Day 14\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 136,
-    "reach": 116,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 11164,
-    "ig_reels_video_view_total_time": 1339771
    }
   }
  ]
