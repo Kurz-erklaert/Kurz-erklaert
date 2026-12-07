@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-07",
  "stil": "flat",
  "skripte_pro_lauf": 8,
  "ziel_geprueft_auf_halde": 10,
@@ -11,8 +11,8 @@
   "Energie",
   "Wohnen"
  ],
- "hinweise": "Skript-Autor liest dies vor jedem Lauf. Stand 30.11. (Analystenbericht vom 30.11.): Stil-Test noch nicht wertbar (0 Reels je Gruppe mit 72 h; Analyst: unentschieden, mehr testen). Mangels Datenlage bleiben stil und stil_test unverändert, also noch keine zusätzlichen 3D-Skripte. Der Stil-Test ist jetzt als aktives Experiment eingetragen; bis 6 je Gruppe fehlen noch 4x 3d und 2x flat-dunkel (veröffentlicht oder eingeplant: 2x 3d, 4x flat-dunkel). Künftige Test-Reels ausgewogen auf 8:00/18:30, Wochentage und Themenschwierigkeit verteilen. Hook-Test nicht belastbar, weiter abwechselnd. Themen gleich gewichtet (zu wenig Reels je Kategorie). Idee laut Analyst: neue Heizen-Folge mit anderem Blickwinkel, wegen 4 Wochen Abstand zum Oberthema frühestens ab 27.12. veröffentlichen (Effekt nicht gesichert). Bedarf: Vorrat 19 (11 offene Videos, 8 geprüfte unproduzierte Skripte), Ziel mindestens 20; skripte_pro_lauf bleibt 8.",
- "stil_test": "laeuft",
+ "hinweise": "Stand 07.12. (Analystenbericht vom 07.12., aktuell). Stil-Test: Analyst sagt unentschieden (ab 72 h: flat 10, flat-dunkel 3, 3d 2; 3d bei Wiedergabe 1,49-fach, knapp unter der Schwelle 1,5; 3d-Vorsprung fast nur durch Heizung entlüften). Standard bleibt flat, stil_test = weitere_3d_testen: von den 8 Skripten je Lauf bis zu 4 mit stil 3d schreiben (bis 6 je Gruppe fehlen 4x 3d, 2x flat-dunkel); die übrigen flat. Neue Skripte (auch 3d) müssen die Regel für faule Zuschauer aus agenten/README.md einhalten: Hook in 1,5 s, Ziel 15 bis 20 s, höchstens 45 gesprochene Wörter, Sätze unter 10 Wörtern, Bild vor Text, nur eine Aussage. Seit 6.12. läuft zusätzlich der Stil text (alle 7 offenen Videos); er ist getrennt beobachtet und kein Teil des Stil-Tests. Hook-Test nicht belastbar (A 2, B 3 ab 48 h, mit Stil vermischt), weiter abwechselnd; neue Hook-Muster nicht an einen Stil koppeln. Themen weiter gleich gewichtet; Analyst-Tendenz: Alltagsprobleme mit sofort sichtbarem Nutzen (Bananen 425 Aufrufe, Wasserkocher 31,1 % Anteil), Heizen mit neuem Blickwinkel frühestens ab 27.12. Bedarf: Vorrat 21 (7 offene Videos, 14 geprüfte unproduzierte Skripte), nach den Posts bis Dienstag etwa 17; skripte_pro_lauf bleibt 8 (Vorrat 20 sichern, die alten Skripte folgen der neuen Kurzregel nicht).",
+ "stil_test": "weitere_3d_testen",
  "experiment": {
   "name": "Stil-Test Staffel 2",
   "variable": "Stil",
@@ -27,6 +27,7 @@
    "entscheidung": 10,
    "mindestlaufzeit_stunden": 72
   },
-  "entscheidung_ab": "offen: frühestens bei 10 Reels je verglichener Gruppe mit mindestens 72 Stunden Laufzeit"
+  "entscheidung_ab": "offen: frühestens bei 10 Reels je verglichener Gruppe mit mindestens 72 Stunden Laufzeit",
+  "hinweis": "Stil-Test stockt: seit 6.12. entstehen nur Videos im Stil text, in der Queue ist kein 3d und kein flat-dunkel. Ohne Produktion dieser Stile bleibt die Frage offen."
  }
 }
