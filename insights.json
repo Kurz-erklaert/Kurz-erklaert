@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-08T12:57:31.173432Z",
+ "abgerufen": "2026-12-08T18:03:49.481817Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 67,
+  "media_count": 68,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AP_X085sES8iFynQG1Ui"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ah7NgYyrQXPuGrDuuY2e"
  },
  "reels": [
+  {
+   "id": "18117893096130129",
+   "timestamp": "2026-12-08T18:03:19+0000",
+   "permalink": "https://www.instagram.com/reel/DgsmjJeslAP/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18169641868493061",
    "timestamp": "2026-12-08T07:15:36+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 131,
-    "reach": 113,
+    "views": 136,
+    "reach": 118,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7532,
-    "ig_reels_video_view_total_time": 851160
+    "ig_reels_avg_watch_time": 7364,
+    "ig_reels_video_view_total_time": 869045
    }
   },
   {
@@ -792,25 +811,6 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 12271,
     "ig_reels_video_view_total_time": 3681370
-   }
-  },
-  {
-   "id": "18503927530041394",
-   "timestamp": "2025-05-25T09:51:03+0000",
-   "permalink": "https://www.instagram.com/reel/DKEndInoeFS/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#Day 18\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 232,
-    "reach": 218,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 10663,
-    "ig_reels_video_view_total_time": 2335350
    }
   }
  ]
