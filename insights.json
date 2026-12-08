@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-08T04:55:15.677025Z",
+ "abgerufen": "2026-12-08T07:16:02.979324Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 65,
+  "media_count": 66,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJZ9H7KYnA3qH_9qkUpa"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqO_X3riGZgTGPEVuGBC"
  },
  "reels": [
+  {
+   "id": "18169641868493061",
+   "timestamp": "2026-12-08T07:15:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgrcbxLoBYz/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18029866619958619",
    "timestamp": "2026-12-07T18:11:08+0000",
@@ -811,25 +830,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 9433,
     "ig_reels_video_view_total_time": 1924460
-   }
-  },
-  {
-   "id": "17925479634005772",
-   "timestamp": "2025-05-23T07:29:14+0000",
-   "permalink": "https://www.instagram.com/reel/DJ_NpQSIAcJ/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "#day 16\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 50,
-    "reach": 42,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5859,
-    "ig_reels_video_view_total_time": 263662
    }
   }
  ]
