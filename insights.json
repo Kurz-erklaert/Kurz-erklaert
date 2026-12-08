@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-08T07:16:02.979324Z",
+ "abgerufen": "2026-12-08T12:57:31.173432Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 66,
+  "media_count": 67,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqO_X3riGZgTGPEVuGBC"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AP_X085sES8iFynQG1Ui"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 131,
+    "reach": 113,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 7532,
+    "ig_reels_video_view_total_time": 851160
    }
   },
   {
@@ -811,25 +811,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 10663,
     "ig_reels_video_view_total_time": 2335350
-   }
-  },
-  {
-   "id": "17861856201408565",
-   "timestamp": "2025-05-24T14:43:02+0000",
-   "permalink": "https://www.instagram.com/reel/DKCj_dMoccc/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#Day  17\n#thankyou #memes #funnyvideos #funnymemes #funny #r",
-   "insights": {
-    "views": 228,
-    "reach": 204,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 9433,
-    "ig_reels_video_view_total_time": 1924460
    }
   }
  ]
