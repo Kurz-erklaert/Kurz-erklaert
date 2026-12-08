@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-08T18:03:49.481817Z",
+ "abgerufen": "2026-12-08T20:42:06.982337Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ah7NgYyrQXPuGrDuuY2e"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbDzKuHwftWij5QKsfpf"
  },
  "reels": [
   {
    "id": "18117893096130129",
    "timestamp": "2026-12-08T18:03:19+0000",
    "permalink": "https://www.instagram.com/reel/DgsmjJeslAP/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 173,
+    "reach": 155,
+    "likes": 2,
     "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "shares": 1,
+    "saved": 3,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 8229,
+    "ig_reels_video_view_total_time": 1250816
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 136,
-    "reach": 118,
+    "views": 138,
+    "reach": 120,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7364,
-    "ig_reels_video_view_total_time": 869045
+    "ig_reels_avg_watch_time": 7369,
+    "ig_reels_video_view_total_time": 884294
    }
   },
   {
