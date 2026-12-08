@@ -87,12 +87,25 @@
   "Warmes Zimmer, drei Symbole"
  ],
  "caption": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über Fenster geht im Winter viel verloren.\nAbends schließen 🪟 Heizkörper frei lassen 🔥 tagsüber Sonne rein ☀️\nHast du Rollläden oder Vorhänge? 👇\nStimme: KI 🎙️\n#rollläden #heizkosten #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Energiesparen im Haushalt (PDF)",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/381/publikationen/energiesparen-im-haushalt.pdf"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
+  },
+  {
+   "titel": "Bundesverband Rollladen + Sonnenschutz: Energie sparen in der kalten Jahreszeit",
+   "url": "https://www.verbaende.com/news/pressemitteilung/clever-energiesparen-rolllaeden-sorgen-fuer-behagliches-raumklima-in-der-kalten-jahreszeit-107139/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: geschlossene Rollläden senken den Wärmeverlust durchs Fenster um etwa 20 Prozent, Vorhänge nicht vor Heizkörper; Fachverband BVRS: tagsüber hochfahren und Wintersonne nutzen. Keine Textänderung.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

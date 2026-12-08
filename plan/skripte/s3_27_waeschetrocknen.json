@@ -8,7 +8,7 @@
   {
    "zeilen": [
     "Wäsche drinnen?",
-    "Dieser Fehler bringt Schimmel."
+    "Dieser Fehler fördert Schimmel."
    ],
    "schluesselwoerter": [
     "Fehler",
@@ -86,13 +86,22 @@
   "Weit geöffnetes Fenster, Luftpfeile",
   "Trockene Wäsche, drei Symbole"
  ],
- "caption": "Wäsche in der Wohnung trocknen ohne Schimmel 🧺 Die Feuchte aus der Kleidung muss wieder raus.\nKräftig schleudern 🌀 mit Abstand aufhängen ↔️ stoßlüften 🪟 (Pflegeetikett beachten, möglichst nicht im Schlafzimmer trocknen.)\nWo steht dein Wäscheständer im Winter? 👇\nStimme: KI 🎙️\n#wäschetrocknen #schimmel #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Wäsche in der Wohnung trocknen mit weniger Schimmelrisiko 🧺 Die Feuchte aus der Kleidung muss wieder raus.\nKräftig schleudern 🌀 mit Abstand aufhängen ↔️ stoßlüften 🪟 (Pflegeetikett beachten, möglichst nicht im Schlafzimmer trocknen.)\nWo steht dein Wäscheständer im Winter? 👇\nStimme: KI 🎙️\n#wäschetrocknen #schimmel #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Energiesparen im Haushalt (PDF)",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/381/publikationen/energiesparen-im-haushalt.pdf"
+  },
+  {
+   "titel": "ÖKO-TEST: Wäsche im Winter drinnen trocknen",
+   "url": "https://www.oekotest.de/bauen-wohnen/Schimmelgefahr-Sollte-man-Waesche-im-Winter-drinnen-trocknen_12384_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: drinnen mehrfach stoßlüften, sonst droht Schimmel; ÖKO-TEST: hoch schleudern, mit Abstand aufhängen, Fenster weit öffnen. Geändert: 'bringt Schimmel' zu 'fördert Schimmel', Caption 'ohne Schimmel' zu 'weniger Schimmelrisiko' (kein Versprechen).",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

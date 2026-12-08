@@ -88,12 +88,17 @@
   "Laufende Maschine, drei Symbole"
  ],
  "caption": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie braucht zusätzlich Wasser und Strom.\nTaste aus 🔘 Flecken vorbehandeln 🧼 nur bei starkem Schmutz nutzen 👖 (Pflegeetikett und Geräteanleitung beachten.)\nDrückst du die Taste noch? 👇\nStimme: KI 🎙️\n#vorwäsche #waschmaschine #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wäsche waschen, Waschmittel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: Vorwäsche ist bei heutigen Waschmitteln entbehrlich, starke Verschmutzungen mit Fleckenmittel oder Gallseife vorbehandeln. Mehrverbrauch an Wasser und Strom folgt aus dem zusätzlichen Waschgang; 'meist' und Ausnahme bei starkem Schmutz sind vorsichtig formuliert. Keine Textänderung.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

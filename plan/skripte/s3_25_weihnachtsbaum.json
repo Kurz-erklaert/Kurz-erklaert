@@ -8,17 +8,17 @@
   {
    "zeilen": [
     "Dieser Fehler",
-    "lässt deinen Baum nadeln."
+    "kann Nadeln kosten."
    ],
    "schluesselwoerter": [
     "Fehler",
-    "nadeln."
+    "Nadeln"
    ]
   },
   {
    "zeilen": [
-    "Er bekommt zu",
-    "wenig Wasser."
+    "Oft bekommt er",
+    "zu wenig Wasser."
    ],
    "schluesselwoerter": [
     "Wasser."
@@ -87,12 +87,21 @@
   "Grüner Baum, drei Symbole Säge, Kanne, Abstandspfeil"
  ],
  "caption": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ihm oft Wasser.\nStamm frisch ansägen 🪚 täglich gießen 💧 Abstand zur Heizung 🔥 (Ständer mit Wassertank nutzen, Baum standsicher aufstellen.)\nWann stellst du deinen Baum auf? 👇\nStimme: KI 🎙️\n#weihnachtsbaum #christbaum #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Schutzgemeinschaft Deutscher Wald: Weihnachtsbaum",
+   "url": "https://www.sdw.de/ueber-den-wald/waldwissen/weihnachtsbaum/"
+  },
+  {
+   "titel": "Utopia: Tannenbaum nadelt, so bleibt er länger frisch",
+   "url": "https://utopia.de/ratgeber/tannenbaum-nadelt-so-bleibt-der-weihnachtsbaum-laenger-frisch_278627/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "SDW belegt frisch anschneiden, täglich Wasser nachgießen, Abstand zur Heizung; Utopia belegt Trockenheit als Grund für Nadeln und die abgesägte Scheibe. Geändert: Hook und Ursache abgeschwächt (kann, oft), weil auch Sorte und Alter das Nadeln beeinflussen.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

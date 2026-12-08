@@ -18,7 +18,7 @@
   {
    "zeilen": [
     "Neue Netzteile",
-    "ziehen sehr wenig."
+    "ziehen meist wenig."
    ],
    "schluesselwoerter": [
     "wenig."
@@ -86,13 +86,22 @@
   "Fernseher und Konsole an schaltbarer Steckerleiste",
   "Steckerleiste aus, drei Symbole"
  ],
- "caption": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei modernen Netzteilen ist der Verbrauch sehr klein.\nAlte warme Netzteile prüfen 🌡️ nach dem Laden abziehen ✋ Standby großer Geräte abschalten 📺 (Beschädigte oder ungewöhnlich heiße Ladegeräte nicht mehr benutzen.)\nWie viele stecken bei dir gerade? 👇\nStimme: KI 🎙️\n#ladegerät #stromverbrauch #alltagswissen #kurzwissen #technikerklärt",
- "quellen": [],
- "status": "skript",
+ "caption": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei modernen Netzteilen ist der Verbrauch sehr klein.\nAlte warme Netzteile prüfen 🌡️ nach dem Laden abziehen ✋ Standby großer Geräte abschalten 📺 (Beschädigte oder ungewöhnlich heiße Ladegeräte nicht mehr benutzen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWie viele stecken bei dir gerade? 👇\nStimme: KI 🎙️\n#ladegerät #stromverbrauch #alltagswissen #kurzwissen #technikerklärt",
+ "quellen": [
+  {
+   "titel": "ÖKO-TEST: Ladegerät und Laptopkabel in der Steckdose lassen",
+   "url": "https://www.oekotest.de/freizeit-technik/Ladegeraet-und-Laptopkabel-in-der-Steckdose-lassen-Ist-das-wirklich-so-teuer_13608_1.html"
+  },
+  {
+   "titel": "ÖKO-TEST: Stand-by-Betrieb stoppen",
+   "url": "https://www.oekotest.de/geld-versicherungen/Versteckte-Stromdiebe-So-stoppen-Sie-den-Stand-by-Betrieb_12995_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ÖKO-TEST: neue Netzteile meist höchstens 0,1 Watt (EU-Grenzwert), wenige Cent im Jahr, alte teils deutlich mehr, Ausstecken sinnvoll; Stand-by-Geräte mit Schalterleiste abschalten. Geändert: 'meist' in Szene 2, Sicherheitszusatz in der Caption.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

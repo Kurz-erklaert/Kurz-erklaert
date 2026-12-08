@@ -36,10 +36,10 @@
   {
    "zeilen": [
     "Erstens: Prüf den Spalt",
-    "mit der Hand."
+    "mit einem Blatt."
    ],
    "schluesselwoerter": [
-    "Hand."
+    "Blatt."
    ]
   },
   {
@@ -86,13 +86,26 @@
   "Bürstenleiste an der Türunterkante",
   "Dichte Tür, drei Symbole"
  ],
- "caption": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht oft Wärme verloren.\nSpalt prüfen ✋ Stopper davor 🧣 Bürstendichtung anbringen 🧹 (Vor Montage Vermieter fragen. Bei Brandschutztür, Gastherme oder Ofen vorher Fachbetrieb fragen.)\nWo zieht es bei dir am meisten? 👇\nStimme: KI 🎙️\n#zugluft #türdichtung #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht oft Wärme verloren.\nMit Papier prüfen 📄 Stopper davor 🧣 Bürstendichtung anbringen 🧹 (Vor Montage Vermieter fragen. Vorsicht bei Brandschutztür, Gastherme oder Ofen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWo zieht es bei dir am meisten? 👇\nStimme: KI 🎙️\n#zugluft #türdichtung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Vattenfall: Türen abdichten",
+   "url": "https://www.vattenfall.de/infowelt-energie/energie-sparen/tueren-abdichten-spart-energie"
+  },
+  {
+   "titel": "EnBW: Fenster und Türen abdichten",
+   "url": "https://www.enbw.com/blog/wohnen/energie-sparen/tueren-und-fenster-abdichten-so-wirds-gemacht/"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: Zugluft an Türen kostet Energie, bei Gasheizungen mit Raumluft vorher Fachleute fragen; Vattenfall: Blatttest, Zugluftstopper, Bürstendichtung; EnBW: Stopper und Bürstendichtung. Geändert: Handprobe (nicht belegt gefunden) durch Blatttest ersetzt, Sicherheitszusatz in der Caption ergänzt. Produzent: Szene 4 (Bildidee) muss ein Blatt Papier statt der Hand zeigen.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

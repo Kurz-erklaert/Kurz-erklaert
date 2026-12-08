@@ -86,13 +86,26 @@
   "Schale auf der untersten Glasplatte",
   "Kühlschrank mit Schale, drei Symbole"
  ],
- "caption": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Die Kälte der Packung kühlt mit.\nAm Vorabend planen 🕗 Schale nutzen 🥣 unten abstellen ⬇️ (Auftauwasser von Fleisch und Fisch wegschütten und alles gründlich reinigen.)\nWo taust du bisher auf? 👇\nStimme: KI 🎙️\n#auftauen #kühlschrank #alltagswissen #kurzwissen #küchentipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Die Kälte des Gefrierguts kühlt mit.\nAm Vorabend planen 🕗 abgedeckte Schale nutzen 🥣 unten abstellen ⬇️ (Auftauwasser von Fleisch und Fisch wegschütten und alles gründlich reinigen.)\nWo taust du bisher auf? 👇\nStimme: KI 🎙️\n#auftauen #kühlschrank #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [
+  {
+   "titel": "co2online: Stromverbrauch Kühlschrank",
+   "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/kuehlschrank/"
+  },
+  {
+   "titel": "BZfE: Hygiene (einfache Sprache)",
+   "url": "https://www.bzfe.de/einfache-sprache/kochen-und-aufbewahren/hygiene"
+  },
+  {
+   "titel": "BfR: Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+   "url": "https://www.bfr.bund.de/de/korrektes_kuehlen_von_lebensmitteln_im_privathaushalt-309974.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "co2online: Gefriergut gibt im Kühlschrank Kälte ab und spart Arbeit; BZfE: in abgedeckter Schale auftauen, Auftauflüssigkeit wegschütten; BfR: möglichst im Kühlschrank auftauen, unterstes Fach ist am kältesten. Geändert: Caption um 'abgedeckt' ergänzt (Hygiene).",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }

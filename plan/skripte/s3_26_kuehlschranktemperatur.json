@@ -44,11 +44,11 @@
   },
   {
    "zeilen": [
-    "Zweitens: Über Nacht",
-    "in die Mitte stellen."
+    "Zweitens: Einen Tag",
+    "in der Mitte lassen."
    ],
    "schluesselwoerter": [
-    "Nacht",
+    "Tag",
     "Mitte"
    ]
   },
@@ -87,13 +87,30 @@
   "Drehregler im Kühlschrank wird verstellt",
   "Kühlschrank mit Haken, drei Symbole"
  ],
- "caption": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet unnötig Strom, meist reichen sieben Grad.\nThermometer ins Glas 🥛 über Nacht warten 🌙 Regler anpassen 🎛️ (Fleisch und Fisch an die kälteste Stelle, Hinweise auf der Packung beachten.)\nAuf welcher Stufe steht deiner? 👇\nStimme: KI 🎙️\n#kühlschrank #stromsparen #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet unnötig Strom, meist reichen sieben Grad.\nThermometer ins Glas 🥛 einen Tag warten 🕗 Regler anpassen 🎛️ (Fleisch und Fisch brauchen es kälter: ganz unten hinten lagern, Packung beachten.)\nAuf welcher Stufe steht deiner? 👇\nStimme: KI 🎙️\n#kühlschrank #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Kühlschrank, Tipps gegen unnötigen Verbrauch",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/kuehlschrank-kleinen-tipps-unnoetigen"
+  },
+  {
+   "titel": "Verbraucherzentrale: So finden Sie den passenden Kühlschrank",
+   "url": "https://www.verbraucherzentrale-bawue.de/en/node/10573"
+  },
+  {
+   "titel": "BfR: Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+   "url": "https://www.bfr.bund.de/de/korrektes_kuehlen_von_lebensmitteln_im_privathaushalt-309974.html"
+  },
+  {
+   "titel": "sanier.de: Temperatur am Kühlschrank richtig einstellen",
+   "url": "https://www.sanier.de/kueche/so-stellen-sie-die-temperatur-an-ihrem-kuehlschrank-richtig-ein"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: 7 Grad reichen; Verbraucherzentrale: je Grad kälter ca. 6 Prozent mehr Strom; sanier.de: Wasserglas ins mittlere Fach, 24 Stunden warten; BfR: Fleisch und Fisch an die kälteste Stelle. Geändert: 'Über Nacht' zu 'Einen Tag' (Quelle nennt 24 Stunden), Caption-Hinweis zu Fleisch und Fisch präzisiert. Produzent: Mond-Symbol der Bildidee 5 besser durch Uhr ersetzen.",
+  "geprueft_am": "2026-12-08"
  },
  "erstellt_am": "2026-12-08"
 }
