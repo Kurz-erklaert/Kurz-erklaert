@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T20:47:41.328219Z",
+ "abgerufen": "2026-12-08T04:55:15.677025Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVcop86AWAKki9VHPaGy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJZ9H7KYnA3qH_9qkUpa"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig",
    "insights": {
-    "views": 127,
-    "reach": 96,
+    "views": 136,
+    "reach": 122,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6391,
-    "ig_reels_video_view_total_time": 626331
+    "ig_reels_avg_watch_time": 6791,
+    "ig_reels_video_view_total_time": 842111
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
    "insights": {
-    "views": 136,
-    "reach": 127,
+    "views": 141,
+    "reach": 132,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5559,
-    "ig_reels_video_view_total_time": 700442
+    "ig_reels_avg_watch_time": 5434,
+    "ig_reels_video_view_total_time": 711856
    }
   },
   {
@@ -346,15 +346,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 1214,
+    "views": 1215,
     "reach": 1073,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 4,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7393,
-    "ig_reels_video_view_total_time": 7970569
+    "ig_reels_avg_watch_time": 7397,
+    "ig_reels_video_view_total_time": 7982082
    }
   },
   {
