@@ -1,0 +1,98 @@
+{
+ "id": "s3_27_waeschetrocknen",
+ "thema": "Wäsche in der Wohnung trocknen",
+ "kategorie": "Haushalt",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Wäsche drinnen?",
+    "Dieser Fehler bringt Schimmel."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Du lässt die Fenster",
+    "dabei zu."
+   ],
+   "schluesselwoerter": [
+    "Fenster"
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Feuchte bleibt dann im Raum.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Feuchte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schleudere",
+    "vorher kräftig."
+   ],
+   "schluesselwoerter": [
+    "Schleudere"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Häng alles",
+    "mit Abstand auf."
+   ],
+   "schluesselwoerter": [
+    "Abstand"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Öffne öfter",
+    "die Fenster ganz."
+   ],
+   "schluesselwoerter": [
+    "ganz."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Schleudern, Abstand, lüften."
+   ],
+   "schluesselwoerter": [
+    "Schleudern,",
+    "Abstand,",
+    "lüften."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Schleudern",
+  "Abstand",
+  "lüften"
+ ],
+ "bildideen": [
+  "Wäscheständer im Zimmer, dunkler Fleck in der Ecke",
+  "Geschlossenes Fenster neben dem Wäscheständer",
+  "Wassertropfen steigen auf und sammeln sich an der Wand",
+  "Waschtrommel dreht schnell, Wasser fliegt heraus",
+  "Wäschestücke mit Lücken auf dem Ständer",
+  "Weit geöffnetes Fenster, Luftpfeile",
+  "Trockene Wäsche, drei Symbole"
+ ],
+ "caption": "Wäsche in der Wohnung trocknen ohne Schimmel 🧺 Die Feuchte aus der Kleidung muss wieder raus.\nKräftig schleudern 🌀 mit Abstand aufhängen ↔️ stoßlüften 🪟 (Pflegeetikett beachten, möglichst nicht im Schlafzimmer trocknen.)\nWo steht dein Wäscheständer im Winter? 👇\nStimme: KI 🎙️\n#wäschetrocknen #schimmel #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

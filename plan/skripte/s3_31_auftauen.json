@@ -1,0 +1,98 @@
+{
+ "id": "s3_31_auftauen",
+ "thema": "Gefrorenes im Kühlschrank auftauen",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Auftauen auf dem Tisch?",
+    "Das verschenkt Kälte."
+   ],
+   "schluesselwoerter": [
+    "Tisch?",
+    "Kälte."
+   ]
+  },
+  {
+   "zeilen": [
+    "Gefrorenes kann deinen",
+    "Kühlschrank mitkühlen."
+   ],
+   "schluesselwoerter": [
+    "mitkühlen."
+   ]
+  },
+  {
+   "zeilen": [
+    "So spart er etwas Strom.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Plane schon",
+    "am Vorabend."
+   ],
+   "schluesselwoerter": [
+    "Vorabend."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Leg alles",
+    "in eine Schale."
+   ],
+   "schluesselwoerter": [
+    "Schale."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Stell sie",
+    "ins unterste Fach."
+   ],
+   "schluesselwoerter": [
+    "unterste"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Vorabend, Schale, unten."
+   ],
+   "schluesselwoerter": [
+    "Vorabend,",
+    "Schale,",
+    "unten."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Vorabend",
+  "Schale",
+  "unten"
+ ],
+ "bildideen": [
+  "Gefrorene Packung auf dem Küchentisch, Kältewölkchen verpuffen",
+  "Packung im Kühlschrank, blaue Kältepfeile",
+  "Stromzähler dreht etwas langsamer",
+  "Uhr am Abend neben dem Gefrierfach",
+  "Gefrierbeutel wird in eine Schale gelegt",
+  "Schale auf der untersten Glasplatte",
+  "Kühlschrank mit Schale, drei Symbole"
+ ],
+ "caption": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Die Kälte der Packung kühlt mit.\nAm Vorabend planen 🕗 Schale nutzen 🥣 unten abstellen ⬇️ (Auftauwasser von Fleisch und Fisch wegschütten und alles gründlich reinigen.)\nWo taust du bisher auf? 👇\nStimme: KI 🎙️\n#auftauen #kühlschrank #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

@@ -225,12 +225,14 @@
   {
    "thema": "Wäsche in der Wohnung trocknen",
    "kategorie": "Haushalt",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_27_waeschetrocknen"
   },
   {
    "thema": "Kühlschrank-Temperatur richtig einstellen",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_26_kuehlschranktemperatur"
   },
   {
    "thema": "Teewasser: Wasserkocher richtig nutzen",
@@ -297,22 +299,26 @@
   {
    "thema": "Rollläden nachts schließen hält Wärme",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_30_rolllaeden"
   },
   {
    "thema": "Gefrorenes im Kühlschrank auftauen",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_31_auftauen"
   },
   {
    "thema": "Waschmaschine: Vorwäsche meist unnötig",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_29_vorwaesche"
   },
   {
    "thema": "Zugluft unter der Wohnungstür stoppen",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_28_tuerzugluft"
   },
   {
    "thema": "Hygrometer: Luftfeuchte im Winter prüfen",
@@ -322,6 +328,53 @@
   {
    "thema": "Ladegerät in der Steckdose ohne Handy",
    "kategorie": "Technik",
+   "status": "skript",
+   "skript_id": "s3_32_ladegeraet"
+  },
+  {
+   "thema": "Weihnachtsbaum länger frisch",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_25_weihnachtsbaum"
+  },
+  {
+   "thema": "Waschmaschine voll beladen statt halb leer",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Wasserhahn-Sparaufsatz für weniger Warmwasser",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Computer: Bildschirmschoner spart keinen Strom",
+   "kategorie": "Technik",
+   "status": "idee"
+  },
+  {
+   "thema": "Kühlschrank im Urlaub leeren und abschalten",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Dunstabzugshaube: Fettfilter reinigen",
+   "kategorie": "Küche",
+   "status": "idee"
+  },
+  {
+   "thema": "Backofentür beim Backen geschlossen lassen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Topf passend zur Herdplatte wählen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Staubsauger verliert Saugkraft: Filter und Beutel prüfen",
+   "kategorie": "Haushalt",
    "status": "idee"
   }
  ],

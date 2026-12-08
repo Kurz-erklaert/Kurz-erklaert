@@ -1,0 +1,99 @@
+{
+ "id": "s3_29_vorwaesche",
+ "thema": "Vorwäsche bei der Waschmaschine",
+ "kategorie": "Haushalt",
+ "variante": "A",
+ "stil": "3d",
+ "scenes": [
+  {
+   "zeilen": [
+    "Immer mit Vorwäsche?",
+    "Das verschwendet Strom."
+   ],
+   "schluesselwoerter": [
+    "Vorwäsche?",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Meist brauchst du",
+    "sie nicht."
+   ],
+   "schluesselwoerter": [
+    "nicht."
+   ]
+  },
+  {
+   "zeilen": [
+    "Sie kostet extra Wasser und Energie.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Wasser",
+    "Energie."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wähl sie",
+    "normalerweise ab."
+   ],
+   "schluesselwoerter": [
+    "ab."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Behandle",
+    "Flecken vorher."
+   ],
+   "schluesselwoerter": [
+    "Flecken"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nutz sie nur",
+    "bei starkem Schmutz."
+   ],
+   "schluesselwoerter": [
+    "Schmutz."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abwählen, Flecken, Ausnahme."
+   ],
+   "schluesselwoerter": [
+    "Abwählen,",
+    "Flecken,",
+    "Ausnahme."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abwählen",
+  "Flecken",
+  "Ausnahme"
+ ],
+ "bildideen": [
+  "Waschmaschine, Taste Vorwäsche leuchtet",
+  "Normal getragenes Shirt, Taste durchgestrichen",
+  "Wassertropfen und Blitz füllen sich an der Maschine",
+  "Finger-Symbol schaltet die Vorwäsche-Taste aus",
+  "Fleck auf Shirt wird mit Seife betupft",
+  "Stark verschlammte Arbeitshose vor der Trommel",
+  "Laufende Maschine, drei Symbole"
+ ],
+ "caption": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie braucht zusätzlich Wasser und Strom.\nTaste aus 🔘 Flecken vorbehandeln 🧼 nur bei starkem Schmutz nutzen 👖 (Pflegeetikett und Geräteanleitung beachten.)\nDrückst du die Taste noch? 👇\nStimme: KI 🎙️\n#vorwäsche #waschmaschine #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

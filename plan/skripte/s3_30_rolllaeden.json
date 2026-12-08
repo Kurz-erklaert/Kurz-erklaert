@@ -1,0 +1,98 @@
+{
+ "id": "s3_30_rolllaeden",
+ "thema": "Rollläden nachts schließen hält Wärme",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Wärme weg über Nacht?",
+    "So bremst du das."
+   ],
+   "schluesselwoerter": [
+    "Wärme",
+    "Nacht?"
+   ]
+  },
+  {
+   "zeilen": [
+    "Über Fenster geht",
+    "viel Wärme verloren."
+   ],
+   "schluesselwoerter": [
+    "Fenster"
+   ]
+  },
+  {
+   "zeilen": [
+    "Rollläden bremsen das spürbar.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Rollläden"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Abends Rollläden",
+    "ganz schließen."
+   ],
+   "schluesselwoerter": [
+    "Abends"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Vorhänge nicht",
+    "über die Heizung."
+   ],
+   "schluesselwoerter": [
+    "Heizung."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Tagsüber",
+    "Sonne hereinlassen."
+   ],
+   "schluesselwoerter": [
+    "Sonne"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Schließen, freihalten, Sonne."
+   ],
+   "schluesselwoerter": [
+    "Schließen,",
+    "freihalten,",
+    "Sonne."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Schließen",
+  "freihalten",
+  "Sonne"
+ ],
+ "bildideen": [
+  "Fenster bei Nacht, rote Wärmepfeile nach draußen",
+  "Thermobild eines Fensters",
+  "Rollladen fährt herunter, Pfeile werden kleiner",
+  "Mond, Rollladen ganz unten",
+  "Vorhang endet oberhalb des Heizkörpers",
+  "Sonne scheint durch offenes Rollo ins Zimmer",
+  "Warmes Zimmer, drei Symbole"
+ ],
+ "caption": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über Fenster geht im Winter viel verloren.\nAbends schließen 🪟 Heizkörper frei lassen 🔥 tagsüber Sonne rein ☀️\nHast du Rollläden oder Vorhänge? 👇\nStimme: KI 🎙️\n#rollläden #heizkosten #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

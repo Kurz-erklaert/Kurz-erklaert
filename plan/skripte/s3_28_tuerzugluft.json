@@ -1,0 +1,98 @@
+{
+ "id": "s3_28_tuerzugluft",
+ "thema": "Zugluft unter der Wohnungstür stoppen",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "3d",
+ "scenes": [
+  {
+   "zeilen": [
+    "Kalte Füße?",
+    "So stoppst du Zugluft."
+   ],
+   "schluesselwoerter": [
+    "Zugluft."
+   ]
+  },
+  {
+   "zeilen": [
+    "Oft zieht es",
+    "unter der Tür."
+   ],
+   "schluesselwoerter": [
+    "Tür."
+   ]
+  },
+  {
+   "zeilen": [
+    "Durch den Spalt entweicht Wärme.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Spalt",
+    "Wärme."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Prüf den Spalt",
+    "mit der Hand."
+   ],
+   "schluesselwoerter": [
+    "Hand."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Leg einen",
+    "Zugluftstopper davor."
+   ],
+   "schluesselwoerter": [
+    "Zugluftstopper"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Dauerhaft hilft",
+    "eine Bürstendichtung."
+   ],
+   "schluesselwoerter": [
+    "Bürstendichtung."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Prüfen, Stopper, Bürste."
+   ],
+   "schluesselwoerter": [
+    "Prüfen,",
+    "Stopper,",
+    "Bürste."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Prüfen",
+  "Stopper",
+  "Bürste"
+ ],
+ "bildideen": [
+  "Tür mit Spalt, blaue Luftpfeile am Boden",
+  "Nahaufnahme Türspalt, kalte Luft strömt",
+  "Warme Pfeile verschwinden durch den Spalt",
+  "Hand-Symbol am Türspalt, Luftlinien",
+  "Stoffrolle liegt vor der Tür",
+  "Bürstenleiste an der Türunterkante",
+  "Dichte Tür, drei Symbole"
+ ],
+ "caption": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht oft Wärme verloren.\nSpalt prüfen ✋ Stopper davor 🧣 Bürstendichtung anbringen 🧹 (Vor Montage Vermieter fragen. Bei Brandschutztür, Gastherme oder Ofen vorher Fachbetrieb fragen.)\nWo zieht es bei dir am meisten? 👇\nStimme: KI 🎙️\n#zugluft #türdichtung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

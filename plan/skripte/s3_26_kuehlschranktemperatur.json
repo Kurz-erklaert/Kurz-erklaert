@@ -1,0 +1,99 @@
+{
+ "id": "s3_26_kuehlschranktemperatur",
+ "thema": "Kühlschrank Temperatur richtig einstellen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Kühlschrank zu kalt?",
+    "So sparst du Strom."
+   ],
+   "schluesselwoerter": [
+    "kalt?",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Meist reichen",
+    "sieben Grad."
+   ],
+   "schluesselwoerter": [
+    "sieben"
+   ]
+  },
+  {
+   "zeilen": [
+    "Jedes Grad kälter kostet extra.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "extra."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Thermometer",
+    "in ein Glas Wasser."
+   ],
+   "schluesselwoerter": [
+    "Thermometer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Über Nacht",
+    "in die Mitte stellen."
+   ],
+   "schluesselwoerter": [
+    "Nacht",
+    "Mitte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Regler",
+    "passend nachstellen."
+   ],
+   "schluesselwoerter": [
+    "Regler"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Messen, warten, einstellen."
+   ],
+   "schluesselwoerter": [
+    "Messen,",
+    "warten,",
+    "einstellen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Messen",
+  "warten",
+  "einstellen"
+ ],
+ "bildideen": [
+  "Vereister Kühlschrank, Stromzähler dreht",
+  "Thermometer zeigt sieben Grad",
+  "Temperatur sinkt, Stromzähler dreht schneller",
+  "Thermometer steht in einem Wasserglas",
+  "Glas im mittleren Fach, Mond als Nachtzeichen",
+  "Drehregler im Kühlschrank wird verstellt",
+  "Kühlschrank mit Haken, drei Symbole"
+ ],
+ "caption": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet unnötig Strom, meist reichen sieben Grad.\nThermometer ins Glas 🥛 über Nacht warten 🌙 Regler anpassen 🎛️ (Fleisch und Fisch an die kälteste Stelle, Hinweise auf der Packung beachten.)\nAuf welcher Stufe steht deiner? 👇\nStimme: KI 🎙️\n#kühlschrank #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}

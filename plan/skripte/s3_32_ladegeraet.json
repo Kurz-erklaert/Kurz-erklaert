@@ -1,0 +1,98 @@
+{
+ "id": "s3_32_ladegeraet",
+ "thema": "Ladegerät in der Steckdose ohne Handy",
+ "kategorie": "Technik",
+ "variante": "B",
+ "stil": "3d",
+ "scenes": [
+  {
+   "zeilen": [
+    "Ladegerät steckt noch?",
+    "So teuer ist das."
+   ],
+   "schluesselwoerter": [
+    "Ladegerät",
+    "teuer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Neue Netzteile",
+    "ziehen sehr wenig."
+   ],
+   "schluesselwoerter": [
+    "wenig."
+   ]
+  },
+  {
+   "zeilen": [
+    "Meist sind es nur Cent jährlich.",
+    "Drei Dinge zählen."
+   ],
+   "schluesselwoerter": [
+    "Cent"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Alte Netzteile",
+    "ziehen oft mehr."
+   ],
+   "schluesselwoerter": [
+    "Alte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Zieh sie",
+    "nach dem Laden ab."
+   ],
+   "schluesselwoerter": [
+    "ab."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Schalte vor allem",
+    "Standby ab."
+   ],
+   "schluesselwoerter": [
+    "Standby"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Prüfen, abziehen, Standby."
+   ],
+   "schluesselwoerter": [
+    "Prüfen,",
+    "abziehen,",
+    "Standby."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Prüfen",
+  "abziehen",
+  "Standby"
+ ],
+ "bildideen": [
+  "Ladegerät ohne Handy in der Steckdose, Fragezeichen",
+  "Neues Netzteil, winziger Stromzähler",
+  "Ein paar Cent-Münzen neben Kalenderblatt",
+  "Altes klobiges Netzteil mit Wärmewellen",
+  "Netzteil wird aus der Steckdose gezogen",
+  "Fernseher und Konsole an schaltbarer Steckerleiste",
+  "Steckerleiste aus, drei Symbole"
+ ],
+ "caption": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei modernen Netzteilen ist der Verbrauch sehr klein.\nAlte warme Netzteile prüfen 🌡️ nach dem Laden abziehen ✋ Standby großer Geräte abschalten 📺 (Beschädigte oder ungewöhnlich heiße Ladegeräte nicht mehr benutzen.)\nWie viele stecken bei dir gerade? 👇\nStimme: KI 🎙️\n#ladegerät #stromverbrauch #alltagswissen #kurzwissen #technikerklärt",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-08"
+}
