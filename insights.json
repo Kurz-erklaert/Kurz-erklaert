@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-09T07:43:36.424754Z",
+ "abgerufen": "2026-12-09T13:12:45.610535Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 69,
+  "media_count": 70,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AX1fe7RKLT4egE4OAUEQ"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdVMaLkcjP6TjLsMIcNU"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche b",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 115,
+    "reach": 103,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 6663,
+    "ig_reels_video_view_total_time": 686377
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
-    "views": 227,
-    "reach": 206,
+    "views": 236,
+    "reach": 213,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8325,
-    "ig_reels_video_view_total_time": 1681834
+    "ig_reels_avg_watch_time": 8189,
+    "ig_reels_video_view_total_time": 1719808
    }
   },
   {
@@ -792,25 +792,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 8426,
     "ig_reels_video_view_total_time": 1112267
-   }
-  },
-  {
-   "id": "18048504575142350",
-   "timestamp": "2025-05-27T06:13:59+0000",
-   "permalink": "https://www.instagram.com/reel/DKJYOVyIMst/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "#Day 20\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 198,
-    "reach": 180,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 10291,
-    "ig_reels_video_view_total_time": 1862823
    }
   }
  ]
