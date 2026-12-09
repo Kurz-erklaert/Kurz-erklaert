@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-09T05:16:11.843281Z",
+ "abgerufen": "2026-12-09T07:43:36.424754Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 68,
+  "media_count": 69,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1-Eo9gCKdw--fEksuws"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AX1fe7RKLT4egE4OAUEQ"
  },
  "reels": [
+  {
+   "id": "18068129546795119",
+   "timestamp": "2026-12-09T07:43:06+0000",
+   "permalink": "https://www.instagram.com/reel/DguEXi9vSPM/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche b",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18117893096130129",
    "timestamp": "2026-12-08T18:03:19+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
-    "views": 218,
-    "reach": 200,
+    "views": 227,
+    "reach": 206,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8054,
-    "ig_reels_video_view_total_time": 1578614
+    "ig_reels_avg_watch_time": 8325,
+    "ig_reels_video_view_total_time": 1681834
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 146,
-    "reach": 128,
+    "views": 147,
+    "reach": 129,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7248,
-    "ig_reels_video_view_total_time": 927842
+    "ig_reels_avg_watch_time": 7382,
+    "ig_reels_video_view_total_time": 952350
    }
   },
   {
@@ -556,7 +575,7 @@
    "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
    "insights": {
     "views": 1670,
-    "reach": 1505,
+    "reach": 1506,
     "likes": 15,
     "comments": 0,
     "shares": 1,
@@ -792,25 +811,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 10291,
     "ig_reels_video_view_total_time": 1862823
-   }
-  },
-  {
-   "id": "17900473284196506",
-   "timestamp": "2025-05-26T08:39:39+0000",
-   "permalink": "https://www.instagram.com/reel/DKHEF8eI8Pn/",
-   "like_count": 7,
-   "comments_count": 0,
-   "caption_anfang": "#Day 19\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 341,
-    "reach": 299,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 12271,
-    "ig_reels_video_view_total_time": 3681370
    }
   }
  ]
