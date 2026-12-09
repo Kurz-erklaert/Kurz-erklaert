@@ -1,0 +1,60 @@
+{
+ "id": "k15_waschmaschine_beladung",
+ "thema": "Waschmaschine richtig beladen",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-09",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Wissenswertes zu Waschprogrammen und Waschmittel",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wissenswertes-waschprogramme-und-waschmittel-8320"
+  },
+  {
+   "titel": "Verbraucherzentrale: Wasser und Strom sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/verbrauch-so-lassen-sich-wasser-und-strom-sparen-8290"
+  },
+  {
+   "titel": "Ökotest: Waschmaschine, Tipps zum Wasser und Strom sparen",
+   "url": "https://www.oekotest.de/bauen-wohnen/waschmaschine-diese-tipps-sparen-wasser-und-strom_12928_1.html"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Waschmaschine",
+   "titel": "Halb leer waschen? So füllst du richtig",
+   "text": "Eine Handbewegung genügt zur Kontrolle."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Voll beladen lohnt sich",
+   "text": "Große Maschinen sind laut Verbraucherzentrale nur dann wirklich sparsam, wenn sie voll beladen sind."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Große Trommel, mehr Verbrauch",
+   "text": "Je größer die Trommel ist, desto höher fallen Wasser- und Stromverbrauch aus."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Die Handprobe",
+   "text": "Kannst du die Hand noch ohne Zwang in die Wäsche stecken, ist die Maschine laut Ökotest gut ausgelastet."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Welche Größe passt zu dir?",
+   "text": "Single oder Paar kommen mit 5 bis 6 kg aus, Familien mit 7 bis 8 kg. Das Höchstgewicht steht im Produktblatt."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Sammeln, dann waschen.",
+   "text": "Fülle die Trommel, bis die Hand noch ohne Zwang hineinpasst. Dann ist die Ladung gut ausgelastet."
+  }
+ ],
+ "caption": "Waschmaschine richtig beladen: Halb leer waschen lohnt sich kaum. 🧺 Laut Verbraucherzentrale sind große Maschinen nur voll beladen wirklich sparsam. Die Handprobe zeigt dir, ob die Trommel passt.\nSpeichern für den nächsten Waschtag 🔖\nWie voll lädst du deine Maschine? 👇\nQuellen: Verbraucherzentrale, Ökotest\n#waschmaschine #stromsparen #wäsche #alltagswissen #kurzwissen"
+}

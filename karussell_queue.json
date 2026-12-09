@@ -179,5 +179,51 @@
    "karussell/k12_heizkoerper_freihalten/06.jpg"
   ],
   "caption": "Heizkörper zustellen kostet Wärme: Sofa, Vorhang und Verkleidung bremsen die Heizung. 🔥\nLaut Verbraucherzentrale: mindestens 30 Zentimeter Abstand. Speichern und heute einmal umräumen 🔖\nWas steht bei dir vor der Heizung? 👇\nQuellen: Verbraucherzentrale, co2online\n#heizkörper #heizkostensparen #heizung #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k13_heizung_weggehen",
+  "name": "Heizung beim Weggehen absenken",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k13_heizung_weggehen/01.jpg",
+   "karussell/k13_heizung_weggehen/02.jpg",
+   "karussell/k13_heizung_weggehen/03.jpg",
+   "karussell/k13_heizung_weggehen/04.jpg",
+   "karussell/k13_heizung_weggehen/05.jpg",
+   "karussell/k13_heizung_weggehen/06.jpg"
+  ],
+  "caption": "Heizung ausmachen beim Weggehen? 🏠 Besser absenken: Laut Verbraucherzentrale spart das Energie, ganz aus lässt die Wände auskühlen und erhöht das Schimmelrisiko.\nSpeichern, bevor du das nächste Mal das Haus verlässt 🔖\nLässt du die Heizung an oder drehst du sie ab? 👇\nQuelle: Verbraucherzentrale\n#heizkostensparen #heizung #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k14_luftfeuchte_hygrometer",
+  "name": "Luftfeuchte mit dem Hygrometer prüfen",
+  "hook": "frage",
+  "kategorie": "Wohnen",
+  "bilder": [
+   "karussell/k14_luftfeuchte_hygrometer/01.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/02.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/03.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/04.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/05.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/06.jpg",
+   "karussell/k14_luftfeuchte_hygrometer/07.jpg"
+  ],
+  "caption": "Luftfeuchtigkeit Wohnung Winter: 40 bis 60 Prozent sind laut Umweltbundesamt das Ziel. 💧 Ein einfaches Hygrometer zeigt dir, ob es passt, und wann du lüften solltest.\nSpeichern, bevor die Fenster wieder beschlagen 🔖\nWie hoch ist die Luftfeuchte bei dir gerade? 👇\nQuellen: Umweltbundesamt, Ökotest\n#luftfeuchtigkeit #schimmel #hygrometer #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k15_waschmaschine_beladung",
+  "name": "Waschmaschine richtig beladen",
+  "hook": "fehler",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k15_waschmaschine_beladung/01.jpg",
+   "karussell/k15_waschmaschine_beladung/02.jpg",
+   "karussell/k15_waschmaschine_beladung/03.jpg",
+   "karussell/k15_waschmaschine_beladung/04.jpg",
+   "karussell/k15_waschmaschine_beladung/05.jpg",
+   "karussell/k15_waschmaschine_beladung/06.jpg"
+  ],
+  "caption": "Waschmaschine richtig beladen: Halb leer waschen lohnt sich kaum. 🧺 Laut Verbraucherzentrale sind große Maschinen nur voll beladen wirklich sparsam. Die Handprobe zeigt dir, ob die Trommel passt.\nSpeichern für den nächsten Waschtag 🔖\nWie voll lädst du deine Maschine? 👇\nQuellen: Verbraucherzentrale, Ökotest\n#waschmaschine #stromsparen #wäsche #alltagswissen #kurzwissen"
  }
 ]

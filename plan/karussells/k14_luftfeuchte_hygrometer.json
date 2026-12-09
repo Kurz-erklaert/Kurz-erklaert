@@ -1,0 +1,62 @@
+{
+ "id": "k14_luftfeuchte_hygrometer",
+ "thema": "Luftfeuchte mit dem Hygrometer prüfen",
+ "kategorie": "Wohnen",
+ "hook": "frage",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-09",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "Ökotest: Luftfeuchtigkeit in Räumen im Winter",
+   "url": "https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Schimmel",
+   "titel": "Welche Luftfeuchte ist im Winter gut?",
+   "text": "Ein einfaches Hygrometer zeigt es dir."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Ziel: 40 bis 60 Prozent",
+   "text": "So hoch sollte die relative Luftfeuchte laut Umweltbundesamt in der Raumluft liegen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Im Winter lieber unter 50 Prozent",
+   "text": "In schlecht gedämmten Wohnungen sollte der Wert laut Ökotest im Normalfall sogar unter 50 Prozent liegen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Ab etwa 70 bis 80 Prozent droht Schimmel",
+   "text": "An der Wand können Schimmelpilze laut Ökotest ab etwa 70 bis 80 Prozent wachsen, auch ohne sichtbares Kondenswasser."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Ein Messwert gilt nur für eine Stelle",
+   "text": "Ein Hygrometer misst nur an seinem Standort. Ein einzelner Wert sagt nichts über alle Bereiche des Raums."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Zu feucht? Stoßlüften",
+   "text": "Im Winter 2 bis 3 Mal am Tag etwa 5 Minuten pro Raum, dabei die Heizung ausschalten."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Messen, dann gezielt lüften.",
+   "text": "Ziel sind 40 bis 60 Prozent. Bei sichtbarem Schimmel oder Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Luftfeuchtigkeit Wohnung Winter: 40 bis 60 Prozent sind laut Umweltbundesamt das Ziel. 💧 Ein einfaches Hygrometer zeigt dir, ob es passt, und wann du lüften solltest.\nSpeichern, bevor die Fenster wieder beschlagen 🔖\nWie hoch ist die Luftfeuchte bei dir gerade? 👇\nQuellen: Umweltbundesamt, Ökotest\n#luftfeuchtigkeit #schimmel #hygrometer #alltagswissen #kurzwissen"
+}

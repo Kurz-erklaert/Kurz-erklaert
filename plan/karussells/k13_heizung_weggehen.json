@@ -1,0 +1,52 @@
+{
+ "id": "k13_heizung_weggehen",
+ "thema": "Heizung beim Weggehen absenken",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-09",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizung, 10 einfache Tipps zum Heizkosten sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Heizung",
+   "titel": "Wer die Heizung beim Weggehen ausmacht, glaubt, das spart am meisten",
+   "text": "Besser ist etwas anderes."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Absenken statt abdrehen",
+   "text": "Ein Absenken bei Abwesenheit spart laut Verbraucherzentrale Energie, ohne dass du Komfort verlierst."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Ganz aus ist nicht ratsam",
+   "text": "Die Innenwände kühlen zu stark ab und das Schimmelrisiko steigt. Heize nicht unter 16 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Richtwerte: 20, 18 und 16 Grad",
+   "text": "Wohnzimmer etwa 20 Grad, Schlafzimmer 18 Grad, wenig genutzte Räume 16 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Zeitsteuerung und jedes Grad zählen",
+   "text": "Absenkzeiten per Zeitsteuerung gelten als größter Sparhebel. Schon 1 Grad weniger senkt den Verbrauch um 6 Prozent."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Absenken ja, abdrehen nein.",
+   "text": "Ausnahme Wärmepumpe: Sie arbeitet bei konstanter Temperatur oft effizienter. Bei Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Heizung ausmachen beim Weggehen? 🏠 Besser absenken: Laut Verbraucherzentrale spart das Energie, ganz aus lässt die Wände auskühlen und erhöht das Schimmelrisiko.\nSpeichern, bevor du das nächste Mal das Haus verlässt 🔖\nLässt du die Heizung an oder drehst du sie ab? 👇\nQuelle: Verbraucherzentrale\n#heizkostensparen #heizung #energiesparen #alltagswissen #kurzwissen"
+}
