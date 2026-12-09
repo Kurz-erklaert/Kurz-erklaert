@@ -1,95 +1,86 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-09",
  "themen": [
   {
-   "thema": "Autoscheibe enteisen: kein heißes Wasser",
-   "anlass": "Frost und vereiste Scheiben im Dezember",
-   "bis_datum": "2026-12-12",
-   "hook_idee": "Wer die Scheibe mit heißem Wasser enteist, glaubt, das sei der schnellste Weg. Aber ...",
-   "faktenkern": "Heißes Wasser auf kaltem Glas kann durch den Temperaturschock Spannungsrisse in der Scheibe verursachen; Eiskratzer oder Enteiserspray sind sicherer.",
-   "quelle_hinweis": "ADAC: Eiskratzen und Co. (adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/)",
+   "thema": "Jedes Grad weniger Raumtemperatur spart etwa 6 Prozent",
+   "anlass": "Heizperiode, Kälteeinbruch im Dezember",
+   "bis_datum": "2026-12-18",
+   "hook_idee": "Wer die Heizung auf 24 Grad dreht, glaubt, das sei normal. Aber jedes Grad kostet etwa 6 Prozent mehr.",
+   "faktenkern": "Jedes Grad weniger Raumtemperatur senkt den Heizenergieverbrauch um etwa 6 Prozent; empfohlen sind 20 Grad im Wohnzimmer, 18 im Schlafzimmer.",
+   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892); Faktenprüfer: Formulierung 'etwa' beibehalten",
    "herkunft": "konkurrenzmuster"
   },
   {
-   "thema": "Weihnachtsbaum bleibt länger frisch",
-   "anlass": "Aufstellen des Baums ab Mitte Dezember, Heiligabend 24.12.",
-   "bis_datum": "2026-12-14",
-   "hook_idee": "So nadelt dein Weihnachtsbaum bis Neujahr nicht ab.",
-   "faktenkern": "Ein etwa zwei Meter hoher Baum braucht rund zwei Liter Wasser am Tag, dazu vor dem Aufstellen eine dünne Scheibe vom Stamm absägen und Abstand zur Heizung halten.",
-   "quelle_hinweis": "Ökotest: Tipps für den Weihnachtsbaum; Stiftung Warentest (test.de) zu Brandschutz an Weihnachten; Faktenprüfer gegen zweite Quelle prüfen",
+   "thema": "Thermostat beim Lüften zudrehen",
+   "anlass": "Winterkälte, Stoßlüften bei Frost",
+   "bis_datum": "2026-12-22",
+   "hook_idee": "Wer bei offenem Fenster die Heizung laufen lässt, heizt nach draußen. Aber ein Dreh am Thermostat stoppt das.",
+   "faktenkern": "Beim Stoßlüften das Heizkörperthermostat kurz zudrehen, damit die Heizung nicht gegen die kalte Luft anheizt; danach wieder aufdrehen.",
+   "quelle_hinweis": "Verbraucherzentrale/co2online: Richtig lüften und heizen; Faktenprüfer: zweite Quelle (z. B. co2online.de) prüfen",
+   "herkunft": "trend"
+  },
+  {
+   "thema": "Heizlüfter als Zusatzheizung ist teuer",
+   "anlass": "Kältewelle, Bad schnell warm machen",
+   "bis_datum": "2026-12-27",
+   "hook_idee": "Wer mit dem Heizlüfter nur kurz das Bad heizt, glaubt, das sei billig. Aber Strom ist die teuerste Heizart.",
+   "faktenkern": "Elektrische Heizlüfter wandeln Strom direkt in Wärme um; eine kWh Strom kostet deutlich mehr als eine kWh Gas oder Fernwärme, daher nur kurz und gezielt nutzen.",
+   "quelle_hinweis": "Verbraucherzentrale: Elektroheizungen / Heizlüfter; Faktenprüfer: aktuellen Strompreis nur über Quelle belegen, keine eigene Zahl",
+   "herkunft": "trend"
+  },
+  {
+   "thema": "Kalte Räume nicht über offene Türen mitheizen",
+   "anlass": "Heizperiode, Schimmelgefahr in kalten Zimmern",
+   "bis_datum": "2026-12-29",
+   "hook_idee": "Wer die Schlafzimmertür offen lässt, um es mitzuheizen, glaubt, das spart. Aber so kommt Feuchtigkeit in den kalten Raum.",
+   "faktenkern": "Warme, feuchte Luft aus beheizten Räumen kühlt im kalten Zimmer ab und schlägt sich an kalten Wänden nieder; Türen zu kühleren Räumen geschlossen halten und diese nicht unter etwa 16 Grad auskühlen lassen.",
+   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892) (unter 16 Grad Schimmelgefahr); Verbraucherzentrale: Schimmel vermeiden",
    "herkunft": "kalender"
   },
   {
-   "thema": "Umluft statt Ober-/Unterhitze beim Plätzchenbacken",
-   "anlass": "Weihnachtsbäckerei im Advent",
-   "bis_datum": "2026-12-12",
-   "hook_idee": "Wer Plätzchen mit Ober- und Unterhitze backt, zahlt unnötig drauf. Aber ...",
-   "faktenkern": "Umluft spart laut Verbraucherzentrale etwa 15 Prozent Energie gegenüber Ober- und Unterhitze.",
-   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt, einfache Tipps (verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734)",
-   "herkunft": "kalender"
+   "thema": "Heizkörpernische dämmen",
+   "anlass": "Heizperiode, Silvester-Putz und Jahresanfang",
+   "bis_datum": "2027-01-05",
+   "hook_idee": "Hinter deinem Heizkörper geht Wärme nach draußen. Eine dünne Platte stoppt das.",
+   "faktenkern": "Eine ungedämmte Heizkörpernische verliert laut Verbraucherzentrale bis zu 30 Euro Heizwärme je Quadratmeter und Jahr; Dämmplatten kosten etwa 15 bis 25 Euro je Quadratmeter.",
+   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892)",
+   "herkunft": "trend"
   },
   {
-   "thema": "LED-Lichterkette statt alter Glühlampen-Kette",
-   "anlass": "Weihnachtsbeleuchtung und Dauerbetrieb im Advent",
-   "bis_datum": "2026-12-10",
-   "hook_idee": "Diese Lichterkette kostet dich jeden Abend mehr als nötig.",
-   "faktenkern": "LED-Leuchtmittel verbrauchen bis zu 90 Prozent weniger Strom als Glüh- und Halogenlampen.",
-   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (siehe oben); Faktenprüfer: Aussage auf Leuchtmittel beschränken, nicht auf konkrete Ketten",
-   "herkunft": "kalender"
+   "thema": "Heizungsrohre dämmen",
+   "anlass": "Heizperiode, Keller und Flur",
+   "bis_datum": "2027-01-08",
+   "hook_idee": "Diese Rohre im Keller heizen den falschen Raum. Ein Schaumstoffrohr dämmt sie.",
+   "faktenkern": "Ungedämmte Heizungsrohre in unbeheizten Räumen verschwenden Wärme; pro Meter lassen sich laut Verbraucherzentrale bis zu 10 Euro im Jahr sparen.",
+   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892)",
+   "herkunft": "trend"
   },
   {
-   "thema": "Spülmaschine oder Handspülen nach dem Festessen",
-   "anlass": "Festtagsgeschirr nach Weihnachten und Silvester",
-   "bis_datum": "2026-12-23",
-   "hook_idee": "Wer von Hand spült, glaubt Wasser und Strom zu sparen. Aber ...",
-   "faktenkern": "Kaum jemand spült von Hand sparsamer als eine moderne Spülmaschine, und das Eco-Programm braucht deutlich weniger Energie.",
-   "quelle_hinweis": "Ökotest: 7 Energiespar-Mythen im Check; für konkrete Zahlen zweite Quelle (Stiftung Warentest oder Umweltbundesamt) vom Faktenprüfer suchen lassen, keine Zahlen ohne Beleg",
-   "herkunft": "konkurrenzmuster"
-  },
-  {
-   "thema": "Kühlschrank-Temperatur: 7 Grad reichen",
-   "anlass": "Festtagsvorräte, Kühlschrank ist an Weihnachten voll",
+   "thema": "Frostschutz im Scheibenwischwasser",
+   "anlass": "Frost und Streusalz im Straßenverkehr",
    "bis_datum": "2026-12-20",
-   "hook_idee": "Dein Kühlschrank ist wahrscheinlich zu kalt eingestellt und frisst Strom.",
-   "faktenkern": "7 Grad im oberen Fach reichen aus, jedes Grad kälter erhöht den Stromverbrauch um etwa 6 Prozent; Gefrierschrank optimal bei minus 18 Grad.",
-   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (siehe oben). Hinweis: nicht für Hackfleisch/Rohkost-Lagerung verallgemeinern",
+   "hook_idee": "Wer im Winter nur Wasser in die Scheibenwaschanlage füllt, riskiert eine Eisfalle. Aber Frostschutz verhindert das.",
+   "faktenkern": "Reines Wasser in der Scheibenwaschanlage kann bei Frost gefrieren; Scheibenreiniger mit Frostschutz im richtigen Mischverhältnis schützt Behälter und Leitungen.",
+   "quelle_hinweis": "ADAC: Scheibenwaschanlage im Winter; Faktenprüfer: Mischverhältnis nicht nennen, nur auf Herstellerangabe verweisen",
    "herkunft": "kalender"
   },
   {
-   "thema": "Kippfenster ist kein Lüften",
-   "anlass": "Kältewelle, Winterlüften, Schimmelgefahr in der Heizperiode",
-   "bis_datum": "2027-01-10",
-   "hook_idee": "Wer das Fenster den ganzen Tag kippt, glaubt zu lüften. Aber ...",
-   "faktenkern": "Im Winter reichen 3 bis 5 Minuten Stoßlüften mit ganz geöffnetem Fenster; Kippen ist nur als Ergänzung in Bad oder Küche gedacht.",
-   "quelle_hinweis": "Verbraucherzentrale: Heizen und Lüften, so geht's richtig (verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426)",
-   "herkunft": "trend"
-  },
-  {
-   "thema": "Wäsche in der Wohnung trocknen ohne Schimmel",
-   "anlass": "Winter: Wäsche kann nicht draußen trocknen, Schimmelgefahr durch Feuchte",
-   "bis_datum": "2027-01-20",
-   "hook_idee": "Wer Wäsche im Wohnzimmer trocknet, riskiert Schimmel. Außer er macht das.",
-   "faktenkern": "Lufttrocknung ist sparsamer als der Trockner; dabei sollte die Luftfeuchte unter etwa 50 Prozent bleiben, bei beschlagenen Fenstern lüften.",
-   "quelle_hinweis": "Verbraucherzentrale: Strom sparen im Haushalt (Lufttrocknung) und Heizen und Lüften (Luftfeuchte 40 bis 60 Prozent, über 50 Prozent lüften)",
-   "herkunft": "trend"
-  },
-  {
-   "thema": "Heizkörper nicht zustellen",
-   "anlass": "Heizperiode, Möbel und Vorhänge vor Heizkörpern",
-   "bis_datum": "2027-01-15",
-   "hook_idee": "Dieses Möbelstück vor deiner Heizung kostet dich Wärme.",
-   "faktenkern": "Möbel vor Heizkörpern und kalten Außenwänden behindern die Luftzirkulation, was vor allem in schlecht gedämmten Gebäuden Wärme und Komfort kostet.",
-   "quelle_hinweis": "Verbraucherzentrale: Heizen und Lüften (siehe oben). Oberthema Heizung: nicht vor dem 27.12. veröffentlichen (4 Wochen Abstand zu Heizung entlüften); Faktenprüfer: keine Prozentzahlen ohne Beleg",
+   "thema": "Kerzenwachs aus Tischdecke und Holz entfernen",
+   "anlass": "Weihnachtskerzen, Advent und Silvesterdeko",
+   "bis_datum": "2026-12-24",
+   "hook_idee": "Kerzenwachs auf der Tischdecke? Wer reibt, verschmiert es nur.",
+   "faktenkern": "Hartes Wachs erst abkühlen lassen und vorsichtig abkratzen; Reste zwischen Küchenpapier mit dem Bügeleisen auf niedriger Stufe aufnehmen (Pflegehinweis des Stoffs beachten).",
+   "quelle_hinweis": "Haushalts-Ratgeber (z. B. Verbraucherzentrale/Stiftung Warentest Fleckentfernung); Faktenprüfer: zweite Quelle, Material-Warnhinweis in Caption",
    "herkunft": "kalender"
   },
   {
-   "thema": "Heizung beim Weggehen absenken statt ganz aus",
-   "anlass": "Neujahr und Kälte: Wohnung wird wegen Urlaub oder Arbeit leer",
-   "bis_datum": "2027-01-17",
-   "hook_idee": "Wer die Heizung den ganzen Tag laufen lässt, glaubt, das sei billiger. Aber ...",
-   "faktenkern": "Wer Räume ein bis zwei Stunden nicht nutzt, spart durch Absenken Energie, sollte aber nicht dauerhaft unter etwa 17 Grad gehen (Schimmelgefahr).",
-   "quelle_hinweis": "Ökotest: 7 Energiespar-Mythen im Check (Mythos Heizung dauerhaft an); Verbraucherzentrale: Heizen und Lüften (16 bis 18 Grad Mindesttemperatur). Oberthema Heizung: nicht vor dem 27.12. veröffentlichen",
-   "herkunft": "konkurrenzmuster"
+   "thema": "Silvester: Sektflasche sicher öffnen",
+   "anlass": "Silvester 31.12.",
+   "bis_datum": "2026-12-30",
+   "hook_idee": "Wer den Sektkorken knallen lässt, riskiert mehr als einen Fleck. So geht es sicher.",
+   "faktenkern": "Flasche leicht schräg halten, Korken festhalten und die Flasche drehen statt den Korken ziehen; Öffnung nie auf Personen richten, Flasche nicht schütteln.",
+   "quelle_hinweis": "Fachverband/Sektkellerei oder Verbraucherzentrale zum sicheren Öffnen; Faktenprüfer: Quelle suchen, sonst streichen",
+   "herkunft": "kalender"
   }
  ]
 }
