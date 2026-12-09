@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-08T20:42:06.982337Z",
+ "abgerufen": "2026-12-09T05:16:11.843281Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbDzKuHwftWij5QKsfpf"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1-Eo9gCKdw--fEksuws"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
-    "views": 173,
-    "reach": 155,
+    "views": 218,
+    "reach": 200,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8229,
-    "ig_reels_video_view_total_time": 1250816
+    "ig_reels_avg_watch_time": 8054,
+    "ig_reels_video_view_total_time": 1578614
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 138,
-    "reach": 120,
+    "views": 146,
+    "reach": 128,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7369,
-    "ig_reels_video_view_total_time": 884294
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7248,
+    "ig_reels_video_view_total_time": 927842
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig",
    "insights": {
-    "views": 136,
-    "reach": 122,
+    "views": 137,
+    "reach": 123,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6791,
-    "ig_reels_video_view_total_time": 842111
+    "ig_reels_avg_watch_time": 6816,
+    "ig_reels_video_view_total_time": 852037
    }
   },
   {
