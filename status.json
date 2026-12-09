@@ -1,26 +1,27 @@
 {
- "stand": "2026-12-08T21:41:37+01:00",
- "ampel": "rot",
- "hinweise": [
-  "Warteschlange: nur 4 offene Videos (Reichweite etwa 2 Tage). Unter 6 ist rot. Bitte sofort neue Folgen produzieren und einreihen.",
-  "Halde: 22 geprüfte Skripte warten auf Produktion (10 sind produziert).",
-  "Veröffentlichung läuft: 24 von 24 erwarteten Posts sind raus. Geplante Reel-Läufe der letzten 24 h vorhanden und erfolgreich, keine fehlgeschlagenen Läufe.",
-  "Kennzahlen aktuell (Abruf 8.12. um 19:03 Uhr Berlin), keine Fehler in den 42 Reel-Einträgen. Der Token-Hinweis in token_info wird ignoriert.",
-  "ElevenLabs: 17,1 Prozent des Kontingents verbraucht (6.831 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 47 bis 73 Videos möglich.",
-  "Videoprüfung der nächsten 3 Videos (s3_21, s3_10, s3_03): bestanden.",
-  "Repository: letzter Commit heute, Bot aktiv."
- ],
- "queue_offen": 4,
- "tage_reichweite_queue": 2.0,
- "posted_anzahl": 24,
- "posted_erwartet": 24,
- "letzter_insights_abruf": "2026-12-08T18:03:49Z",
- "halde": {
-  "skript": 0,
-  "geprueft": 22,
-  "ueberarbeiten": 0,
-  "abgelehnt": 0,
-  "produziert": 10
- },
- "elevenlabs_quote": 0.171
+  "stand": "2026-12-09T21:41:00+01:00",
+  "ampel": "rot",
+  "hinweise": [
+    "Warteschlange: nur 2 offene Videos (s3_03_topfdeckel, s3_16_duschwasser), Reichweite etwa 1 Tag. Unter 6 ist rot. Bitte heute noch eine Produzent-Sitzung starten: 22 geprüfte Skripte produzieren und einreihen, sonst gehen ab 10.12. um 18:30 Uhr keine Reels mehr raus.",
+    "Halde: 22 geprüfte Skripte warten auf Produktion (10 sind produziert).",
+    "Veröffentlichung läuft: 26 von 26 erwarteten Posts sind raus. Geplante Reel-Läufe der letzten 24 h vorhanden (6) und erfolgreich, keine fehlgeschlagenen Läufe.",
+    "Kennzahlen aktuell (Abruf 9.12. um 19:42 Uhr Berlin), keine Fehler in den 41 Reel-Einträgen. Der Token-Hinweis in token_info wird ignoriert.",
+    "Meta-Token: ausgestellt 21.11.2026, Ablauf rechnerisch ca. 10.1.2027. Noch kein Warnhinweis nötig (gelb ab 3.1.2027).",
+    "ElevenLabs: 17,1 Prozent des Kontingents verbraucht (6.831 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 47 bis 73 Videos möglich.",
+    "Videoprüfung der beiden offenen Videos (s3_03, s3_16): bestanden.",
+    "Repository: letzter Commit heute, Bot aktiv."
+  ],
+  "queue_offen": 2,
+  "tage_reichweite_queue": 1.0,
+  "posted_anzahl": 26,
+  "posted_erwartet": 26,
+  "letzter_insights_abruf": "2026-12-09T18:42:25Z",
+  "halde": {
+    "skript": 0,
+    "geprueft": 22,
+    "ueberarbeiten": 0,
+    "abgelehnt": 0,
+    "produziert": 10
+  },
+  "elevenlabs_quote": 0.171
 }
