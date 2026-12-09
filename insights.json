@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-09T13:12:45.610535Z",
+ "abgerufen": "2026-12-09T18:42:25.989936Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 70,
+  "media_count": 71,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdVMaLkcjP6TjLsMIcNU"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0QZgwZBx85dkjwrNjq5"
  },
  "reels": [
+  {
+   "id": "18124712794746618",
+   "timestamp": "2026-12-09T18:41:58+0000",
+   "permalink": "https://www.instagram.com/reel/DgvPwskBTFR/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18068129546795119",
    "timestamp": "2026-12-09T07:43:06+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche b",
    "insights": {
-    "views": 115,
-    "reach": 103,
+    "views": 116,
+    "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6663,
-    "ig_reels_video_view_total_time": 686377
+    "ig_reels_avg_watch_time": 6622,
+    "ig_reels_video_view_total_time": 688771
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
-    "views": 236,
-    "reach": 213,
+    "views": 244,
+    "reach": 220,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8189,
-    "ig_reels_video_view_total_time": 1719808
+    "ig_reels_avg_watch_time": 7988,
+    "ig_reels_video_view_total_time": 1733505
    }
   },
   {
@@ -61,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
-    "views": 147,
-    "reach": 129,
+    "views": 148,
+    "reach": 130,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7382,
-    "ig_reels_video_view_total_time": 952350
+    "ig_reels_avg_watch_time": 7336,
+    "ig_reels_video_view_total_time": 953756
    }
   },
   {
@@ -575,7 +594,7 @@
    "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
    "insights": {
     "views": 1670,
-    "reach": 1506,
+    "reach": 1507,
     "likes": 15,
     "comments": 0,
     "shares": 1,
@@ -773,25 +792,6 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 11031,
     "ig_reels_video_view_total_time": 2283554
-   }
-  },
-  {
-   "id": "18047205365422326",
-   "timestamp": "2025-05-28T07:06:52+0000",
-   "permalink": "https://www.instagram.com/reel/DKMDEmYINIm/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#Day 21\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 140,
-    "reach": 127,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8426,
-    "ig_reels_video_view_total_time": 1112267
    }
   }
  ]
