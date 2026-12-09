@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T18:42:25.989936Z",
+ "abgerufen": "2026-12-09T20:57:26.319660Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0QZgwZBx85dkjwrNjq5"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAvUsPD1ykTIB5T68vtL"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 60,
+    "reach": 44,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 10631,
+    "ig_reels_video_view_total_time": 467801
    }
   },
   {
