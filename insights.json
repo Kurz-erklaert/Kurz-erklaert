@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T20:57:26.319660Z",
+ "abgerufen": "2026-12-10T05:30:31.741028Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAvUsPD1ykTIB5T68vtL"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYSHXvKB93v2bsSclPz_"
  },
  "reels": [
   {
    "id": "18124712794746618",
    "timestamp": "2026-12-09T18:41:58+0000",
    "permalink": "https://www.instagram.com/reel/DgvPwskBTFR/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
    "insights": {
-    "views": 60,
-    "reach": 44,
-    "likes": 0,
+    "views": 129,
+    "reach": 104,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10631,
-    "ig_reels_video_view_total_time": 467801
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7337,
+    "ig_reels_video_view_total_time": 763088
    }
   },
   {
@@ -612,15 +612,15 @@
    "comments_count": 0,
    "caption_anfang": "#alltagswissen #heizung #technikerklärt #gutzuwissen #hausha",
    "insights": {
-    "views": 1368,
+    "views": 1369,
     "reach": 1245,
     "likes": 7,
     "comments": 0,
     "shares": 1,
     "saved": 7,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 12413,
-    "ig_reels_video_view_total_time": 15678601
+    "ig_reels_avg_watch_time": 12404,
+    "ig_reels_video_view_total_time": 15679137
    }
   },
   {
