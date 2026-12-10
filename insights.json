@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-10T07:43:27.531674Z",
+ "abgerufen": "2026-12-10T13:22:34.502837Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 72,
+  "media_count": 73,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Av8dhz39IUj1_e9OdIw8"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Anlsuo9SXV7_YgJomTBP"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 158,
+    "reach": 136,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 8923,
+    "ig_reels_video_view_total_time": 1222559
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
    "insights": {
-    "views": 129,
-    "reach": 104,
+    "views": 130,
+    "reach": 105,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7337,
-    "ig_reels_video_view_total_time": 763088
+    "ig_reels_avg_watch_time": 7274,
+    "ig_reels_video_view_total_time": 763782
    }
   },
   {
@@ -773,25 +773,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 9150,
     "ig_reels_video_view_total_time": 1299306
-   }
-  },
-  {
-   "id": "17908133529148820",
-   "timestamp": "2025-05-30T07:05:08+0000",
-   "permalink": "https://www.instagram.com/reel/DKRMdC_IHTJ/",
-   "like_count": 4,
-   "comments_count": 0,
-   "caption_anfang": "#Day 23\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 197,
-    "reach": 185,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 9919,
-    "ig_reels_video_view_total_time": 1805429
    }
   }
  ]
