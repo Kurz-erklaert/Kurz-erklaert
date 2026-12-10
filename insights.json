@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-10T05:30:31.741028Z",
+ "abgerufen": "2026-12-10T07:43:27.531674Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 71,
+  "media_count": 72,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYSHXvKB93v2bsSclPz_"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Av8dhz39IUj1_e9OdIw8"
  },
  "reels": [
+  {
+   "id": "18142764850654878",
+   "timestamp": "2026-12-10T07:43:00+0000",
+   "permalink": "https://www.instagram.com/reel/DgwpJ-NSB5y/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18124712794746618",
    "timestamp": "2026-12-09T18:41:58+0000",
@@ -773,25 +792,6 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 9919,
     "ig_reels_video_view_total_time": 1805429
-   }
-  },
-  {
-   "id": "18096734200561940",
-   "timestamp": "2025-05-29T09:05:37+0000",
-   "permalink": "https://www.instagram.com/reel/DKO1dGUo1a7/",
-   "like_count": 5,
-   "comments_count": 0,
-   "caption_anfang": "#Day 22\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 235,
-    "reach": 203,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 11031,
-    "ig_reels_video_view_total_time": 2283554
    }
   }
  ]
