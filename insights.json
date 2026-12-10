@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-10T17:31:59.565229Z",
+ "abgerufen": "2026-12-10T20:58:55.897220Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACowaIyZmv3_KmeXEseb"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADEohupUpKQ-TzMR0vZC"
  },
  "reels": [
   {
    "id": "18164430337457768",
    "timestamp": "2026-12-10T17:31:31+0000",
    "permalink": "https://www.instagram.com/reel/DgxshTQMCe6/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "So duschst du weiter warm und sparst trotzdem Energie beim W",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 142,
+    "reach": 122,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6828,
+    "ig_reels_video_view_total_time": 833084
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
    "insights": {
-    "views": 164,
-    "reach": 141,
+    "views": 169,
+    "reach": 145,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8838,
-    "ig_reels_video_view_total_time": 1255085
+    "ig_reels_avg_watch_time": 8596,
+    "ig_reels_video_view_total_time": 1263745
    }
   },
   {
