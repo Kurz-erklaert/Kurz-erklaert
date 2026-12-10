@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-10T13:22:34.502837Z",
+ "abgerufen": "2026-12-10T17:31:59.565229Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 73,
+  "media_count": 74,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Anlsuo9SXV7_YgJomTBP"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACowaIyZmv3_KmeXEseb"
  },
  "reels": [
+  {
+   "id": "18164430337457768",
+   "timestamp": "2026-12-10T17:31:31+0000",
+   "permalink": "https://www.instagram.com/reel/DgxshTQMCe6/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "So duschst du weiter warm und sparst trotzdem Energie beim W",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18142764850654878",
    "timestamp": "2026-12-10T07:43:00+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
    "insights": {
-    "views": 158,
-    "reach": 136,
+    "views": 164,
+    "reach": 141,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8923,
-    "ig_reels_video_view_total_time": 1222559
+    "ig_reels_avg_watch_time": 8838,
+    "ig_reels_video_view_total_time": 1255085
    }
   },
   {
@@ -754,25 +773,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 7517,
     "ig_reels_video_view_total_time": 623942
-   }
-  },
-  {
-   "id": "18090819223720857",
-   "timestamp": "2025-05-31T10:28:36+0000",
-   "permalink": "https://www.instagram.com/reel/DKUIimzIQ9I/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "#Day 24\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 154,
-    "reach": 144,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 9150,
-    "ig_reels_video_view_total_time": 1299306
    }
   }
  ]
