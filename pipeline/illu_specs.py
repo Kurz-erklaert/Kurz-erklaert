@@ -146,3 +146,100 @@ ILL = {
   sh(lambda c, t: (knob(c, 380, 360, 1.5, 300 - 120 * min(t / 1.0, 1)), drop(c, 600, 200, 1.0), pill(c, 380, 650, 360, 80, 'abdrehen', 50, NAVY, ORANGE), badge(c, 3, t))),
  ],
 }
+
+
+# ---------- Dezember-Themen (11.12.2026) ----------
+GREENT = (60, 150, 90); BROWN = (150, 105, 70)
+
+
+def tree(c, cx, cy, s, needles=1.0, t=0.0, drop_needles=False):
+    c.rr(cx - 16 * s, cy + 150 * s, cx + 16 * s, cy + 215 * s, 4 * s, fill=BROWN)
+    for k, (w, y) in enumerate(((150, 120), (115, 40), (80, -40))):
+        col = lerp((150, 130, 80), GREENT, needles)
+        c.poly([(cx - w * s, cy + y * s + 50 * s), (cx + w * s, cy + y * s + 50 * s), (cx, cy + y * s - 70 * s)], col)
+    c.ell(cx, cy - 120 * s, 10 * s, fill=ORANGE)
+    if drop_needles:
+        for k in range(6):
+            ph = (t * 0.5 + k / 6) % 1
+            c.line([(cx - 130 * s + k * 52 * s, cy + 80 * s + ph * 140 * s), (cx - 124 * s + k * 52 * s, cy + 92 * s + ph * 140 * s)], GREENT, 5 * s)
+
+
+def stand(c, cx, cy, s, water=0.5):
+    c.rr(cx - 90 * s, cy, cx + 90 * s, cy + 80 * s, 14 * s, fill=(190, 60, 55), out=NAVY, w=7 * s)
+    c.rr(cx - 76 * s, cy + 80 * s * (1 - water), cx + 76 * s, cy + 74 * s, 8 * s, fill=WATER) if water > 0 else None
+    c.rr(cx - 16 * s, cy - 120 * s, cx + 16 * s, cy + 8 * s, 4 * s, fill=BROWN)
+
+
+def saw(c, cx, cy, s, t=0.0):
+    x = math.sin(t * 8) * 18 * s
+    c.rr(cx - 130 * s + x, cy - 22 * s, cx + 100 * s + x, cy + 22 * s, 6 * s, fill=STEEL, out=NAVY, w=5 * s)
+    c.rr(cx + 100 * s + x, cy - 34 * s, cx + 170 * s + x, cy + 34 * s, 14 * s, fill=ORANGE, out=NAVY, w=6 * s)
+
+
+def can(c, cx, cy, s, t=0.0):
+    c.rr(cx - 80 * s, cy - 50 * s, cx + 60 * s, cy + 80 * s, 16 * s, fill=WATER, out=NAVY, w=8 * s)
+    c.line([(cx + 60 * s, cy + 10 * s), (cx + 150 * s, cy - 60 * s)], NAVY, 12 * s)
+    for k in range(3):
+        ph = (t * 0.8 + k * 0.3) % 1
+        drop(c, cx + 165 * s, cy - 40 * s + ph * 150 * s, 0.6 * s)
+
+
+def rack(c, cx, cy, s, gaps=False):
+    c.line([(cx - 150 * s, cy + 160 * s), (cx - 90 * s, cy - 90 * s), (cx + 90 * s, cy - 90 * s), (cx + 150 * s, cy + 160 * s)], STEEL, 10 * s)
+    c.line([(cx - 120 * s, cy + 30 * s), (cx + 120 * s, cy + 30 * s)], STEEL, 8 * s)
+    xs = (-70, 0, 70) if gaps else (-95, -60, -25, 10, 45, 80)
+    for i, x in enumerate(xs):
+        c.rr(cx + x * s - 22 * s, cy - 85 * s, cx + x * s + 22 * s, cy - 10 * s, 6 * s, fill=lerp(SKY, WHITE, 0.2 * (i % 3)), out=NAVY, w=4 * s)
+
+
+def moon(c, cx, cy, s):
+    c.ell(cx, cy, 60 * s, fill=(250, 235, 170))
+    c.ell(cx + 30 * s, cy - 14 * s, 54 * s, fill=BG)
+
+
+def door(c, cx, cy, s, gap=0.0):
+    c.rr(cx - 110 * s, cy - 220 * s, cx + 110 * s, cy + 190 * s, 8 * s, fill=WOOD, out=NAVY, w=9 * s)
+    c.ell(cx + 70 * s, cy, 10 * s, fill=NAVY)
+    c.rr(cx - 110 * s, cy + 190 * s, cx + 110 * s, cy + 190 * s + max(6, 26 * gap) * s, 2 * s, fill=ICE)
+
+
+def curtain(c, x0, y0, x1, y1):
+    c.rr(x0, y0, x1, y1, 10, fill=(150, 70, 90), out=NAVY, w=6)
+    for k in range(5):
+        c.line([(x0 + (x1 - x0) * (k + 0.5) / 5, y0 + 10), (x0 + (x1 - x0) * (k + 0.5) / 5, y1 - 10)], (110, 45, 65), 5)
+
+
+ILL.update({
+ 's3_27_waeschetrocknen': [
+  sh(lambda c, t: (rack(c, 330, 420, 1.3), wall(c, 560, 200, 700, 560, 0.4, mold=True), pill(c, 380, 90, 400, 84, 'Fehler?', 54, RED, WHITE))),
+  sh(lambda c, t: (window(c, 520, 400, 1.2), rack(c, 190, 450, 0.8), pill(c, 380, 690, 300, 80, 'zu', 52, RED, WHITE))),
+  sh(lambda c, t: (rack(c, 380, 520, 1.1), [drop(c, 220 + k * 70, 330 - ((t * 0.6 + k * 0.3) % 1) * 200, 0.8) for k in range(5)], wall(c, 120, 120, 640, 150, 0.8))),
+  sh(lambda c, t: (washer(c, 380, 400, 1.5, t * 2), badge(c, 1, t))),
+  sh(lambda c, t: (rack(c, 380, 420, 1.5, gaps=True), badge(c, 2, t))),
+  sh(lambda c, t: (window(c, 380, 400, 1.5, open_=True), airflow(c, 140, 620, 400, t), badge(c, 3, t))),
+ ],
+ 's3_30_rolllaeden': [
+  sh(lambda c, t: (window(c, 380, 420, 1.5), moon(c, 600, 150, 0.9), [c.line([(520 + k * 40 + ((t * 0.6 + k * 0.3) % 1) * 90, 400 + k * 60), (570 + k * 40 + ((t * 0.6 + k * 0.3) % 1) * 90, 400 + k * 60)], RED, 12) for k in range(3)])),
+  sh(lambda c, t: (window(c, 380, 420, 1.5), heat_arrows(c, 380, 450, t), snow(c, 620, 150, 50, ICE, 9))),
+  sh(lambda c, t: (rolladen(c, 220, 130, 540, 600, min(t / 1.5, 1)), heat_arrows(c, 380, 760, 0, 0) if False else None)),
+  sh(lambda c, t: (rolladen(c, 220, 200, 540, 620, 1.0), moon(c, 600, 120, 0.8), badge(c, 1, t))),
+  sh(lambda c, t: (curtain(c, 190, 120, 340, 560), radiator(c, 520, 470, 1.1, t), c.line([(340, 400), (440, 400)], RED, 10), badge(c, 2, t))),
+  sh(lambda c, t: (window(c, 380, 430, 1.4, open_=True), sun(c, 560, 160, 70, t), badge(c, 3, t))),
+ ],
+ 's3_25_weihnachtsbaum': [
+  sh(lambda c, t: (tree(c, 380, 380, 1.3, needles=0.6, t=t, drop_needles=True), pill(c, 380, 90, 400, 84, 'Fehler?', 54, RED, WHITE))),
+  sh(lambda c, t: (stand(c, 380, 560, 1.5, water=0.0), tree(c, 380, 330, 1.0, needles=0.5), pill(c, 380, 90, 360, 80, 'zu wenig Wasser', 44, NAVY, ORANGE))),
+  sh(lambda c, t: (stand(c, 380, 520, 1.5, water=max(0.1, 0.7 - t * 0.12)), tree(c, 380, 280, 1.0))),
+  sh(lambda c, t: (saw(c, 380, 380, 1.3, t), c.rr(260, 430, 500, 470, 4, fill=BROWN), badge(c, 1, t))),
+  sh(lambda c, t: (can(c, 380, 380, 1.6, t), badge(c, 2, t))),
+  sh(lambda c, t: (tree(c, 220, 380, 0.9), radiator(c, 600, 480, 0.9, t), c.line([(340, 350), (440, 350)], ORANGE, 12), badge(c, 3, t))),
+ ],
+ 's3_28_tuerzugluft': [
+  sh(lambda c, t: (door(c, 380, 360, 1.3, gap=1.0), cold_arrows(c, 380, 620, 700, t, 2), snow(c, 640, 140, 44, ICE, 8))),
+  sh(lambda c, t: (c.rr(120, 380, 640, 450, 10, fill=WOOD, out=NAVY, w=6), c.rr(120, 450, 640, 480, 4, fill=(18, 22, 34)), cold_arrows(c, 380, 520, 640, t, 3))),
+  sh(lambda c, t: (door(c, 380, 360, 1.3, gap=1.0), heat_arrows(c, 380, 640, t, up=False), wavy(c, 130, 640, 1.3, t, ORANGE, n=5))),
+  sh(lambda c, t: (door(c, 380, 340, 1.3, gap=1.0), paper(c, 380, 640, 0.7, 0), badge(c, 1, t))),
+  sh(lambda c, t: (door(c, 380, 340, 1.3, gap=0.2), c.rr(200, 590, 560, 650, 28, fill=(150, 70, 90), out=NAVY, w=7), badge(c, 2, t))),
+  sh(lambda c, t: (door(c, 380, 340, 1.3, gap=0.0), c.rr(270, 545, 490, 575, 4, fill=GREY), [c.line([(280 + k * 14, 575), (280 + k * 14, 592)], ORANGE, 5) for k in range(16)], badge(c, 3, t))),
+ ],
+})

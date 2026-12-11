@@ -99,11 +99,12 @@
    "url": "https://www.oekotest.de/freizeit-technik/Energie-sparen-beim-Backofen-10-Tipps-fuer-guenstiges-Backen-und-Garen_13729_1.html"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok. VZ und ÖKO-TEST: Vorheizen meist unnötig, Ausnahmen z. B. Biskuit, Blätterteig, Soufflé (Hinweis zu Brot in der Caption ist vorsichtig formuliert); Umluft ca. 20 (VZ: 20-30) Grad niedriger; Restwärme durch früheres Ausschalten.",
   "geprueft_am": "2026-12-01"
  },
- "erstellt_am": "2026-12-01"
+ "erstellt_am": "2026-12-01",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

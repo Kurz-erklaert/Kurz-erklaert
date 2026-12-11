@@ -294,5 +294,49 @@
   "cover": "covers/s3_16_duschwasser.jpg",
   "name": "Warmwasser beim Duschen sparen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_27_waeschetrocknen.mp4",
+  "caption": "Wäsche in der Wohnung trocknen mit weniger Schimmelrisiko 🧺 Die Feuchte aus der Kleidung muss wieder raus.\nKräftig schleudern 🌀 mit Abstand aufhängen ↔️ stoßlüften 🪟 (Pflegeetikett beachten, möglichst nicht im Schlafzimmer trocknen.)\nWo steht dein Wäscheständer im Winter? 👇\nStimme: KI 🎙️\n#wäschetrocknen #schimmel #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Wäsche in der Wohnung trocknen",
+  "stil": "text",
+  "cover": "covers/s3_27_waeschetrocknen.jpg",
+  "name": "Wäsche in der Wohnung trocknen",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_30_rolllaeden.mp4",
+  "caption": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über Fenster geht im Winter viel verloren.\nAbends schließen 🪟 Heizkörper frei lassen 🔥 tagsüber Sonne rein ☀️\nHast du Rollläden oder Vorhänge? 👇\nStimme: KI 🎙️\n#rollläden #heizkosten #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Rollläden nachts schließen hält Wärme",
+  "stil": "text",
+  "cover": "covers/s3_30_rolllaeden.jpg",
+  "name": "Rollläden nachts schließen hält Wärme",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_25_weihnachtsbaum.mp4",
+  "caption": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ihm oft Wasser.\nStamm frisch ansägen 🪚 täglich gießen 💧 Abstand zur Heizung 🔥 (Ständer mit Wassertank nutzen, Baum standsicher aufstellen.)\nWann stellst du deinen Baum auf? 👇\nStimme: KI 🎙️\n#weihnachtsbaum #christbaum #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Weihnachtsbaum länger frisch",
+  "stil": "text",
+  "cover": "covers/s3_25_weihnachtsbaum.jpg",
+  "name": "Weihnachtsbaum länger frisch",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_28_tuerzugluft.mp4",
+  "caption": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht oft Wärme verloren.\nMit Papier prüfen 📄 Stopper davor 🧣 Bürstendichtung anbringen 🧹 (Vor Montage Vermieter fragen. Vorsicht bei Brandschutztür, Gastherme oder Ofen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWo zieht es bei dir am meisten? 👇\nStimme: KI 🎙️\n#zugluft #türdichtung #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Zugluft unter der Wohnungstür stoppen",
+  "stil": "text",
+  "cover": "covers/s3_28_tuerzugluft.jpg",
+  "name": "Zugluft unter der Wohnungstür stoppen",
+  "hook": "versprechen"
  }
 ]

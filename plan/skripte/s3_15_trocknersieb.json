@@ -103,11 +103,12 @@
    "url": "https://www.siemens-home.bsh-group.com/de/kundendienst/hilfe/probleme/waeschetrockner/flusensieb-reinigen"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok. Stiftung Warentest: zugesetzte Siebe erhöhen auf Dauer Verbrauch und Laufzeit, nach jedem Durchlauf reinigen, gut schleudern. Siemens: verstopftes Flusensieb mindert den Luftstrom. VZ: gründlich schleudern, feuchtegesteuerte Programme schalten automatisch ab.",
   "geprueft_am": "2026-12-01"
  },
- "erstellt_am": "2026-12-01"
+ "erstellt_am": "2026-12-01",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

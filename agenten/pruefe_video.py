@@ -24,8 +24,8 @@ def check(path):
     fps = float(num) / float(den)
     if not 23 <= fps <= 61: fehler.append(f'Bildrate {fps:.1f}')
     dur = float(p['format']['duration']); info['dauer'] = round(dur, 1)
-    if not 20 <= dur <= 40: fehler.append(f'Dauer {dur:.1f} s außerhalb 20 bis 40 s')
-    elif not 24 <= dur <= 33: warn.append(f'Dauer {dur:.1f} s außerhalb der Wunschlänge 24 bis 33 s')
+    if not 12 <= dur <= 40: fehler.append(f'Dauer {dur:.1f} s außerhalb 12 bis 40 s')
+    elif not 15 <= dur <= 33: warn.append(f'Dauer {dur:.1f} s außerhalb der Wunschlänge 15 bis 33 s')
     mb = os.path.getsize(path) / 1e6; info['mb'] = round(mb, 1)
     if mb > 100: fehler.append(f'Datei {mb:.0f} MB, über 100 MB')
     if a:

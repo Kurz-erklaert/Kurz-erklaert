@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-11",
  "stil": "flat",
- "skripte_pro_lauf": 8,
- "ziel_geprueft_auf_halde": 10,
+ "skripte_pro_lauf": 4,
+ "ziel_geprueft_auf_halde": 4,
  "hook_mix": "abwechselnd A und B",
  "kategorien_schwerpunkt": [
   "Küche",
@@ -11,7 +11,7 @@
   "Energie",
   "Wohnen"
  ],
- "hinweise": "Stand 07.12. (Analystenbericht vom 07.12., aktuell). Stil-Test: Analyst sagt unentschieden (ab 72 h: flat 10, flat-dunkel 3, 3d 2; 3d bei Wiedergabe 1,49-fach, knapp unter der Schwelle 1,5; 3d-Vorsprung fast nur durch Heizung entlüften). Standard bleibt flat, stil_test = weitere_3d_testen: von den 8 Skripten je Lauf bis zu 4 mit stil 3d schreiben (bis 6 je Gruppe fehlen 4x 3d, 2x flat-dunkel); die übrigen flat. Neue Skripte (auch 3d) müssen die Regel für faule Zuschauer aus agenten/README.md einhalten: Hook in 1,5 s, Ziel 15 bis 20 s, höchstens 45 gesprochene Wörter, Sätze unter 10 Wörtern, Bild vor Text, nur eine Aussage. Seit 6.12. läuft zusätzlich der Stil text (alle 7 offenen Videos); er ist getrennt beobachtet und kein Teil des Stil-Tests. Hook-Test nicht belastbar (A 2, B 3 ab 48 h, mit Stil vermischt), weiter abwechselnd; neue Hook-Muster nicht an einen Stil koppeln. Themen weiter gleich gewichtet; Analyst-Tendenz: Alltagsprobleme mit sofort sichtbarem Nutzen (Bananen 425 Aufrufe, Wasserkocher 31,1 % Anteil), Heizen mit neuem Blickwinkel frühestens ab 27.12. Bedarf: Vorrat 21 (7 offene Videos, 14 geprüfte unproduzierte Skripte), nach den Posts bis Dienstag etwa 17; skripte_pro_lauf bleibt 8 (Vorrat 20 sichern, die alten Skripte folgen der neuen Kurzregel nicht).",
+ "hinweise": "Stand 11.12. NEUE REGELN DES NUTZERS: (1) Themen werden ab sofort über Firecrawl gesucht (Trends Deutschland, aufsteigende Suchanfragen, aktuelle Verbraucher-Artikel), siehe plan/saison_themen.json (herkunft firecrawl) und agenten/README.md Abschnitt Themenrunde. (2) Es wird immer nur für 2 Tage vorproduziert (4 Reels, 2 Karussells), danach werden neue Themen gesucht, damit alles aktuell bleibt. Alte Skripte s3_01 bis s3_24 stehen auf status reserve (nicht produzieren, nur wenn das Thema wieder aktuell ist). skripte_pro_lauf 4. Kurzregel (Hook 1,5 s, 15 bis 20 s, höchstens 45 Wörter, Bild vor Text) gilt weiter.",
  "stil_test": "weitere_3d_testen",
  "experiment": {
   "name": "Stil-Test Staffel 2",
@@ -29,5 +29,7 @@
   },
   "entscheidung_ab": "offen: frühestens bei 10 Reels je verglichener Gruppe mit mindestens 72 Stunden Laufzeit",
   "hinweis": "Stil-Test stockt: seit 6.12. entstehen nur Videos im Stil text, in der Queue ist kein 3d und kein flat-dunkel. Ohne Produktion dieser Stile bleibt die Frage offen."
- }
+ },
+ "themen_quelle": "firecrawl",
+ "vorrat_tage": 2
 }

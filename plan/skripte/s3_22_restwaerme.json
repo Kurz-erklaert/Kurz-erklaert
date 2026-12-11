@@ -104,11 +104,12 @@
    "url": "https://www.test.de/Leserfrage-Besser-kochen-mit-Induktion-4612787-0/"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok. co2online: früher ausschalten und Restwärme nutzen, Gussplatten bleiben lange heiß, Topfgröße passend, mit Deckel kochen. HEA: Glaskeramik mit Strahlungsheizkörper hält viel Restwärme, Induktion nur geringe. Stiftung Warentest: Kochstelle vor dem Garpunkt ausschalten.",
   "geprueft_am": "2026-12-04"
  },
- "erstellt_am": "2026-12-04"
+ "erstellt_am": "2026-12-04",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

@@ -1,86 +1,60 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-11",
+ "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen) und Verbraucher-Nachrichten, 11.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen.",
  "themen": [
   {
-   "thema": "Jedes Grad weniger Raumtemperatur spart etwa 6 Prozent",
-   "anlass": "Heizperiode, Kälteeinbruch im Dezember",
-   "bis_datum": "2026-12-18",
-   "hook_idee": "Wer die Heizung auf 24 Grad dreht, glaubt, das sei normal. Aber jedes Grad kostet etwa 6 Prozent mehr.",
-   "faktenkern": "Jedes Grad weniger Raumtemperatur senkt den Heizenergieverbrauch um etwa 6 Prozent; empfohlen sind 20 Grad im Wohnzimmer, 18 im Schlafzimmer.",
-   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892); Faktenprüfer: Formulierung 'etwa' beibehalten",
-   "herkunft": "konkurrenzmuster"
-  },
-  {
-   "thema": "Thermostat beim Lüften zudrehen",
-   "anlass": "Winterkälte, Stoßlüften bei Frost",
+   "thema": "Schimmel am Fenster: Kondenswasser abwischen und lüften",
+   "anlass": "Suchanfrage 'schimmel am fenster' +170 % in Deutschland (Google Trends, 3 Monate), Kältewelle",
    "bis_datum": "2026-12-22",
-   "hook_idee": "Wer bei offenem Fenster die Heizung laufen lässt, heizt nach draußen. Aber ein Dreh am Thermostat stoppt das.",
-   "faktenkern": "Beim Stoßlüften das Heizkörperthermostat kurz zudrehen, damit die Heizung nicht gegen die kalte Luft anheizt; danach wieder aufdrehen.",
-   "quelle_hinweis": "Verbraucherzentrale/co2online: Richtig lüften und heizen; Faktenprüfer: zweite Quelle (z. B. co2online.de) prüfen",
-   "herkunft": "trend"
+   "hook_idee": "Nasses Fenster am Morgen? Dieser Fehler lässt Schimmel wachsen.",
+   "faktenkern": "Kondenswasser an kalten Fensterflächen sollte abgewischt und der Raum regelmäßig stoßgelüftet werden, sonst droht Schimmel an Rahmen und Dichtung.",
+   "quelle_hinweis": "Verbraucherzentrale oder Umweltbundesamt zu Schimmel/Lüften prüfen",
+   "herkunft": "firecrawl"
   },
   {
-   "thema": "Heizlüfter als Zusatzheizung ist teuer",
-   "anlass": "Kältewelle, Bad schnell warm machen",
-   "bis_datum": "2026-12-27",
-   "hook_idee": "Wer mit dem Heizlüfter nur kurz das Bad heizt, glaubt, das sei billig. Aber Strom ist die teuerste Heizart.",
-   "faktenkern": "Elektrische Heizlüfter wandeln Strom direkt in Wärme um; eine kWh Strom kostet deutlich mehr als eine kWh Gas oder Fernwärme, daher nur kurz und gezielt nutzen.",
-   "quelle_hinweis": "Verbraucherzentrale: Elektroheizungen / Heizlüfter; Faktenprüfer: aktuellen Strompreis nur über Quelle belegen, keine eigene Zahl",
-   "herkunft": "trend"
-  },
-  {
-   "thema": "Kalte Räume nicht über offene Türen mitheizen",
-   "anlass": "Heizperiode, Schimmelgefahr in kalten Zimmern",
-   "bis_datum": "2026-12-29",
-   "hook_idee": "Wer die Schlafzimmertür offen lässt, um es mitzuheizen, glaubt, das spart. Aber so kommt Feuchtigkeit in den kalten Raum.",
-   "faktenkern": "Warme, feuchte Luft aus beheizten Räumen kühlt im kalten Zimmer ab und schlägt sich an kalten Wänden nieder; Türen zu kühleren Räumen geschlossen halten und diese nicht unter etwa 16 Grad auskühlen lassen.",
-   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892) (unter 16 Grad Schimmelgefahr); Verbraucherzentrale: Schimmel vermeiden",
-   "herkunft": "kalender"
-  },
-  {
-   "thema": "Heizkörpernische dämmen",
-   "anlass": "Heizperiode, Silvester-Putz und Jahresanfang",
-   "bis_datum": "2027-01-05",
-   "hook_idee": "Hinter deinem Heizkörper geht Wärme nach draußen. Eine dünne Platte stoppt das.",
-   "faktenkern": "Eine ungedämmte Heizkörpernische verliert laut Verbraucherzentrale bis zu 30 Euro Heizwärme je Quadratmeter und Jahr; Dämmplatten kosten etwa 15 bis 25 Euro je Quadratmeter.",
-   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892)",
-   "herkunft": "trend"
-  },
-  {
-   "thema": "Heizungsrohre dämmen",
-   "anlass": "Heizperiode, Keller und Flur",
-   "bis_datum": "2027-01-08",
-   "hook_idee": "Diese Rohre im Keller heizen den falschen Raum. Ein Schaumstoffrohr dämmt sie.",
-   "faktenkern": "Ungedämmte Heizungsrohre in unbeheizten Räumen verschwenden Wärme; pro Meter lassen sich laut Verbraucherzentrale bis zu 10 Euro im Jahr sparen.",
-   "quelle_hinweis": "Verbraucherzentrale NRW: Heizung, 10 einfache Tipps zum Heizkosten sparen (verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/heizung-10-tipps-zum-heizkosten-sparen-13892)",
-   "herkunft": "trend"
-  },
-  {
-   "thema": "Frostschutz im Scheibenwischwasser",
-   "anlass": "Frost und Streusalz im Straßenverkehr",
+   "thema": "Heizung gluckert oder klopft: Entlüften",
+   "anlass": "'wie entlüftet man eine heizung richtig' +160 %, 'heizung klopft' +40 % (Google Trends, 1 Monat)",
    "bis_datum": "2026-12-20",
-   "hook_idee": "Wer im Winter nur Wasser in die Scheibenwaschanlage füllt, riskiert eine Eisfalle. Aber Frostschutz verhindert das.",
-   "faktenkern": "Reines Wasser in der Scheibenwaschanlage kann bei Frost gefrieren; Scheibenreiniger mit Frostschutz im richtigen Mischverhältnis schützt Behälter und Leitungen.",
-   "quelle_hinweis": "ADAC: Scheibenwaschanlage im Winter; Faktenprüfer: Mischverhältnis nicht nennen, nur auf Herstellerangabe verweisen",
-   "herkunft": "kalender"
+   "hook_idee": "Heizung gluckert? Dann steckt meist Luft drin.",
+   "faktenkern": "Gluckernde Geräusche und ein oben kalter Heizkörper deuten oft auf Luft im Heizkörper; Entlüften bei Bedarf mit Tuch und Entlüftungsschlüssel, danach Wasserdruck der Anlage prüfen. Recycling-Winkel zum Reel 'Heizung wieder warm'.",
+   "quelle_hinweis": "Verbraucherzentrale/co2online: Heizkörper entlüften",
+   "herkunft": "firecrawl"
   },
   {
-   "thema": "Kerzenwachs aus Tischdecke und Holz entfernen",
-   "anlass": "Weihnachtskerzen, Advent und Silvesterdeko",
+   "thema": "Kältewelle: Heizung nie ganz ausstellen",
+   "anlass": "'kältewelle' 5000+ Suchen, +400 % (Trending Deutschland 11.12.)",
+   "bis_datum": "2026-12-18",
+   "hook_idee": "Heizung ganz aus, weil du weg bist? Das kann teuer werden.",
+   "faktenkern": "Bei Frost Räume nicht auskühlen lassen: Heizkörperthermostat auf niedrige Stufe (Frostschutz) statt ganz aus, damit Wände und Leitungen nicht auskühlen.",
+   "quelle_hinweis": "Verbraucherzentrale/Umweltbundesamt zu Heizen bei Abwesenheit prüfen; vorsichtig formulieren",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Autotür oder Scheibe vereist: Gummidichtung pflegen",
+   "anlass": "'glatteis' 1.000.000+ Suchen, 'eisregen wetter' (Trending Deutschland 11.12.)",
+   "bis_datum": "2026-12-17",
+   "hook_idee": "Autotür eingefroren? Mit Gewalt aufziehen ist der Fehler.",
+   "faktenkern": "Gummidichtungen mit Pflegestift behandeln, damit sie nicht festfrieren; eingefrorene Tür nicht aufreißen. Quelle prüfen (ADAC).",
+   "quelle_hinweis": "ADAC: Winter-Tipps, Türdichtungen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Weihnachtsstern pflegen",
+   "anlass": "'weihnachtsstern' +400 % (Trending Deutschland 11.12.)",
    "bis_datum": "2026-12-24",
-   "hook_idee": "Kerzenwachs auf der Tischdecke? Wer reibt, verschmiert es nur.",
-   "faktenkern": "Hartes Wachs erst abkühlen lassen und vorsichtig abkratzen; Reste zwischen Küchenpapier mit dem Bügeleisen auf niedriger Stufe aufnehmen (Pflegehinweis des Stoffs beachten).",
-   "quelle_hinweis": "Haushalts-Ratgeber (z. B. Verbraucherzentrale/Stiftung Warentest Fleckentfernung); Faktenprüfer: zweite Quelle, Material-Warnhinweis in Caption",
-   "herkunft": "kalender"
+   "hook_idee": "Weihnachtsstern hängt die Blätter? Das ist meist der Standort.",
+   "faktenkern": "Weihnachtssterne mögen es hell und warm (nicht unter etwa 15 Grad, keine Zugluft) und vertragen Staunässe schlecht. Quelle prüfen.",
+   "quelle_hinweis": "Gärtnerei/Botanischer Garten/Verbraucherzentrale prüfen",
+   "herkunft": "firecrawl"
   },
   {
-   "thema": "Silvester: Sektflasche sicher öffnen",
-   "anlass": "Silvester 31.12.",
-   "bis_datum": "2026-12-30",
-   "hook_idee": "Wer den Sektkorken knallen lässt, riskiert mehr als einen Fleck. So geht es sicher.",
-   "faktenkern": "Flasche leicht schräg halten, Korken festhalten und die Flasche drehen statt den Korken ziehen; Öffnung nie auf Personen richten, Flasche nicht schütteln.",
-   "quelle_hinweis": "Fachverband/Sektkellerei oder Verbraucherzentrale zum sicheren Öffnen; Faktenprüfer: Quelle suchen, sonst streichen",
-   "herkunft": "kalender"
+   "thema": "Luftbefeuchter und Heizung: Wie trocken ist die Luft?",
+   "anlass": "'luftbefeuchter heizung' +80 % (Google Trends, 1 Monat)",
+   "bis_datum": "2026-12-28",
+   "hook_idee": "Trockene Heizungsluft? Zuerst messen, dann kaufen.",
+   "faktenkern": "Empfohlen sind etwa 40 bis 60 Prozent relative Luftfeuchte in Wohnräumen; ein Hygrometer zeigt, ob Befeuchten nötig ist, zu viel Feuchte fördert Schimmel. Quelle prüfen.",
+   "quelle_hinweis": "Umweltbundesamt zu Innenraumluft",
+   "herkunft": "firecrawl"
   }
  ]
 }

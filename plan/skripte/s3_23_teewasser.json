@@ -103,11 +103,12 @@
    "url": "https://utopia.de/ratgeber/mindestfuellmenge-im-wasserkocher-das-passiert-wenn-du-sie-missachtest_419905/"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok nach Korrektur. VZ und UBA: nur benötigte Wassermenge erhitzen, Wasserkocher effizienter als Herd. Öko-Test: mit der Tasse abmessen, kleine Mengen im Kocher meist etwas sparsamer, bei nicht abschaltbarem Display Stecker ziehen. Geändert: Caption-Hinweis zur Mindestfüllmenge ergänzt (Geräteschutz beim Abmessen kleiner Mengen).",
   "geprueft_am": "2026-12-04"
  },
- "erstellt_am": "2026-12-04"
+ "erstellt_am": "2026-12-04",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

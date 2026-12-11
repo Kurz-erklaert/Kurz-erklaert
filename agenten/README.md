@@ -76,3 +76,10 @@ Gilt für alle Skripte, Videos und Karussells:
 5. Karussell: Titelfolie in höchstens 6 Wörtern, je Folie ein Satz unter 12 Wörtern und ein Bild.
 6. Alles muss ohne Ton verständlich sein.
 Skript-Autor und Faktenprüfer halten diese Grenzen ein, der Manager bewertet den Analysten-Bericht auch nach Haltedauer.
+
+### Themenrunde über Firecrawl und Vorrat für nur 2 Tage (Nutzer, 11.12.2026)
+1. Themen werden ab sofort mit Firecrawl gesucht (nicht mehr nur Kalender und Websuche): Trends Deutschland (`trends/trending_now` geo DE, 168 h), aufsteigende Suchanfragen (`trends/related_queries` für Schimmel, Heizung, Lüften, Strom usw.), aktuelle Verbraucher-Artikel (`firecrawl_search`, Quellen: Verbraucherzentrale, co2online, Umweltbundesamt, Stiftung Warentest, Tagesschau). Ergebnis: plan/saison_themen.json mit herkunft `firecrawl`, Anlass mit Zahl und Datum.
+2. Vorrat: immer nur für 2 Tage produzieren (4 Reels, 2 Karussells). Erst wenn der Vorrat unter 2 Tage fällt, neue Themenrunde und neue Skripte, damit nur aktuelle Themen laufen. Nichts auf Halde schreiben oder produzieren, was länger als 2 Tage wartet.
+3. Alte Skripte s3_01 bis s3_24 haben status `reserve` und werden nicht produziert, außer das Thema ist wieder aktuell.
+4. Skript-Autor, Karussell-Autor und Saison-Planer: Wo ein Prompt höhere Vorratszahlen nennt (z. B. Karussell-Vorrat 7, 8 Skripte pro Lauf), gilt diese Regel: Karussell-Vorrat höchstens 2, Skripte höchstens 4 pro Lauf.
+5. Teurer Teil (Stimme per ElevenLabs, Rendern) wird deshalb erst kurz vor dem Slot gemacht.

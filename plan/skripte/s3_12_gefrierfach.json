@@ -108,11 +108,12 @@
    "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Fragen_und_Antworten_zum_Schutz_vor_Lebensmittelinfektionen_im_Privathaushalt.pdf"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok. ÖKO-TEST und EnBW: Feuchtigkeit beim Türöffnen bildet Eis, Eis erhöht den Verbrauch, Tür kurz öffnen, Speisen abgekühlt und verpackt, abtauen, kein Messer; EnBW rät vom Föhn ab. Gorenje-Anleitung: keine nicht empfohlenen Hilfsmittel oder Elektrogeräte beim Abtauen. BfR: Speisen zügig abkühlen.",
   "geprueft_am": "2026-12-01"
  },
- "erstellt_am": "2026-12-01"
+ "erstellt_am": "2026-12-01",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

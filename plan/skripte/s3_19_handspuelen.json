@@ -99,11 +99,12 @@
    "url": "https://www.verbraucherzentrale.de/node/5562"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok nach Korrektur. UBA: volle Maschine im Eco-Programm sparsamer als Spülen von Hand, nicht vorspülen. VZ: Eco läuft länger, grobe Reste in den Müll, Vorspülen nur bei hartnäckigem Schmutz. Geändert: 'Viele spülen von Hand' zu 'Manche spülen von Hand' (Häufigkeit nicht belegt).",
   "geprueft_am": "2026-12-04"
  },
- "erstellt_am": "2026-12-04"
+ "erstellt_am": "2026-12-04",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }

@@ -104,11 +104,12 @@
    "url": "https://www-assets.liebherr.com/media/bu-media/lhbu-hau/documents/ratgeber_kuehlschrankpflege_mig.pdf"
   }
  ],
- "status": "geprueft",
+ "status": "reserve",
  "faktencheck": {
   "ergebnis": "ok",
   "notizen": "ok nach Korrektur. Öko-Test: Taschenlampentest in abgedunkeltem Raum, defekte Dichtung erneuern. co2online: Dichtungen prüfen, defekte erhöhen den Stromverbrauch. Liebherr: defekte Dichtung erhöht die Stromkosten, Austausch bzw. Kundendienst. Geändert: Caption ergänzt, dass der Lampentest nur ein erster Hinweis ist.",
   "geprueft_am": "2026-12-04"
  },
- "erstellt_am": "2026-12-04"
+ "erstellt_am": "2026-12-04",
+ "reserve_grund": "11.12.2026: Themen nur noch aktuell über Firecrawl, nur Vorrat für 2 Tage"
 }
