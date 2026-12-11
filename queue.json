@@ -338,5 +338,16 @@
   "cover": "covers/s3_28_tuerzugluft.jpg",
   "name": "Zugluft unter der Wohnungstür stoppen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_32_ladegeraet.mp4",
+  "caption": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei modernen Netzteilen ist der Verbrauch sehr klein.\nAlte warme Netzteile prüfen 🌡️ nach dem Laden abziehen ✋ Standby großer Geräte abschalten 📺 (Beschädigte oder ungewöhnlich heiße Ladegeräte nicht mehr benutzen.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWie viele stecken bei dir gerade? 👇\nStimme: KI 🎙️\n#ladegerät #stromverbrauch #alltagswissen #kurzwissen #technikerklärt",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Ladegerät in der Steckdose ohne Handy",
+  "stil": "text",
+  "cover": "covers/s3_32_ladegeraet.jpg",
+  "name": "Ladegerät in der Steckdose ohne Handy",
+  "hook": "versprechen"
  }
 ]
