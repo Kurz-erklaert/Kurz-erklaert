@@ -85,13 +85,22 @@
   "Offenes Fenster mit Frischluftpfeilen",
   "Thermostat Stufe zwei, Tür, Fenster als Symbole"
  ],
- "caption": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen Räume stark aus, setzt sich Feuchte an kalten Wänden ab und Schimmel droht.\nThermostat auf Stufe zwei 🌡️ Türen zu kalten Räumen schließen 🚪 vor der Abreise kurz stoßlüften 🪟 (Bei Frost und Unsicherheit: Hausverwaltung oder Fachbetrieb fragen.)\nWie machst du es, wenn du verreist? 👇\nStimme: KI 🎙️\n#heizenimwinter #energiesparen #alltagswissen #kurzwissen #schimmelvermeiden",
- "quellen": [],
- "status": "skript",
+ "caption": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen Räume stark aus, setzt sich Feuchte an kalten Wänden ab und Schimmel droht.\nThermostat auf Stufe zwei 🌡️ Türen zu kalten Räumen schließen 🚪 vor der Abreise kurz stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nWie machst du es, wenn du verreist? 👇\nStimme: KI 🎙️\n#heizenimwinter #energiesparen #alltagswissen #kurzwissen #schimmelvermeiden",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Bayern: Heizspar-Mythen, drei Legenden auf dem Prüfstand",
+   "url": "https://www.verbraucherzentrale.bayern/pressemitteilungen/heizsparmythen-drei-legenden-auf-dem-pruefstand-83134"
+  },
+  {
+   "titel": "SHK-Journal (Deutscher Verband Flüssiggas): So heizen und lüften Sie in Abwesenheit richtig",
+   "url": "https://www.shk-journal.de/news/bye-bye-verschwendung-so-heizen-und-lueften-sie-in-abwesenheit-richtig.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale Bayern: Heizung nicht ganz ausschalten, Räume nicht unter 16 Grad auskühlen lassen (Schimmel), Thermostat Stufe 2 (etwa 16 Grad) beim Verlassen, Türen zu kühleren Räumen geschlossen halten. DVFG/SHK-Journal: vor langer Abreise ausgiebig lüften, Türen zu, mindestens 16 Grad gegen Schimmel und Frost. Geändert: Sicherheitszusatz in der Caption auf den Pflichtwortlaut 'Bei Unsicherheit: Fachbetrieb fragen.' gesetzt.",
+  "geprueft_am": "2026-12-11"
  },
  "erstellt_am": "2026-12-11"
 }
