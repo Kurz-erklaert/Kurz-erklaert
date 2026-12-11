@@ -1,0 +1,97 @@
+{
+ "id": "s3_33_heizungabwesend",
+ "thema": "Heizen bei Abwesenheit: absenken statt ganz aus",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Heizung aus im Urlaub?",
+    "Das kann teuer werden."
+   ],
+   "schluesselwoerter": [
+    "aus",
+    "teuer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Räume kühlen aus."
+   ],
+   "schluesselwoerter": [
+    "kühlen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Kalte Wände fördern Schimmel.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Stell das Thermostat",
+    "auf Stufe zwei."
+   ],
+   "schluesselwoerter": [
+    "Stufe"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Halte die Türen",
+    "zu kalten Räumen zu."
+   ],
+   "schluesselwoerter": [
+    "Türen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lüfte",
+    "kurz vor der Abreise."
+   ],
+   "schluesselwoerter": [
+    "Lüfte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Stufe zwei, Türen, lüften."
+   ],
+   "schluesselwoerter": [
+    "Stufe",
+    "Türen,",
+    "lüften."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Stufe",
+  "Türen",
+  "lüften"
+ ],
+ "bildideen": [
+  "Heizkörperthermostat auf Aus, Koffer daneben",
+  "Wand mit blauen Kältepfeilen",
+  "Kalte Wand mit Schimmelfleck",
+  "Thermostat dreht auf Stufe zwei",
+  "Geschlossene Zimmertür, links warm, rechts kalt",
+  "Offenes Fenster mit Frischluftpfeilen",
+  "Thermostat Stufe zwei, Tür, Fenster als Symbole"
+ ],
+ "caption": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen Räume stark aus, setzt sich Feuchte an kalten Wänden ab und Schimmel droht.\nThermostat auf Stufe zwei 🌡️ Türen zu kalten Räumen schließen 🚪 vor der Abreise kurz stoßlüften 🪟 (Bei Frost und Unsicherheit: Hausverwaltung oder Fachbetrieb fragen.)\nWie machst du es, wenn du verreist? 👇\nStimme: KI 🎙️\n#heizenimwinter #energiesparen #alltagswissen #kurzwissen #schimmelvermeiden",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-11"
+}

@@ -260,7 +260,8 @@
   {
    "thema": "Heizen bei Abwesenheit: absenken statt ganz aus",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_33_heizungabwesend"
   },
   {
    "thema": "Schleudern vor dem Trockner",
@@ -375,6 +376,46 @@
   {
    "thema": "Staubsauger verliert Saugkraft: Filter und Beutel prüfen",
    "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizkörper entlüften: Gluckern und kalte Stellen erkennen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Stoßlüften bei Frost: wie lange reicht es",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Möbel nicht vor den Heizkörper stellen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Wasser im Topf: Deckel drauf beim Nudelkochen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Wäscheständer am Heizkörper: Mythos Feuchte",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Zimmertemperatur: Warum 20 Grad reichen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizkörper nicht abdecken mit Handtüchern",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Fenster nachts: Vorhänge zu gegen Kälte",
+   "kategorie": "Wohnen",
    "status": "idee"
   }
  ],
