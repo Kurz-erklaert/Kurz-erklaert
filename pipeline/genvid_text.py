@@ -4,16 +4,16 @@ Ausgabe: videos/<id>.mp4 (ohne Normalisierung, danach agenten/normalisiere_ton.p
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
-FD = '/usr/share/fonts/opentype/inter/'
+FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts', 'inter') + '/'
 W, H, FPS = 1080, 1920, 30
 BG, FG, DIM, ACC, CHIP, RED = (8, 10, 16), (232, 238, 248), (70, 78, 98), (255, 170, 50), (34, 40, 62), (214, 69, 60)
 TOP, BOT = 470, 1230          # Textbereich (Cover legt ab y=1236 den Titel darüber)
 _f = {}
 try:
     sys_path = __import__('sys').path; sys_path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from illu_specs import ILL
-except Exception:
-    ILL = {}
+    import auto_illu
+except Exception as e:
+    print('Illustrationen nicht verfügbar:', e); auto_illu = None
 IL_TOP, IL_SIZE, TXT_TOP, TXT_BOT = 215, 860, 1000, 1500
 
 
@@ -137,7 +137,7 @@ def render(sid):
     last = len(scenes) - 1
     for fr in range(int(total * FPS)):
         im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-        frame(d, fr / FPS, scenes, total, kicker, last, im, ILL.get(sid))
+        frame(d, fr / FPS, scenes, total, kicker, last, im, auto_illu.get(sid) if auto_illu else None)
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
     if p.returncode == 0: os.replace(tmp, out); print(sid, 'ok', round(total, 1), 's')

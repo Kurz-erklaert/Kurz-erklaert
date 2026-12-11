@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-11",
  "stil": "flat",
- "skripte_pro_lauf": 4,
- "ziel_geprueft_auf_halde": 4,
+ "skripte_pro_lauf": 2,
+ "ziel_geprueft_auf_halde": -4,
  "hook_mix": "abwechselnd A und B",
  "kategorien_schwerpunkt": [
   "Küche",
@@ -11,7 +11,7 @@
   "Energie",
   "Wohnen"
  ],
- "hinweise": "Stand 11.12. NEUE REGELN DES NUTZERS: (1) Themen werden ab sofort über Firecrawl gesucht (Trends Deutschland, aufsteigende Suchanfragen, aktuelle Verbraucher-Artikel), siehe plan/saison_themen.json (herkunft firecrawl) und agenten/README.md Abschnitt Themenrunde. (2) Es wird immer nur für 2 Tage vorproduziert (4 Reels, 2 Karussells), danach werden neue Themen gesucht, damit alles aktuell bleibt. Alte Skripte s3_01 bis s3_24 stehen auf status reserve (nicht produzieren, nur wenn das Thema wieder aktuell ist). skripte_pro_lauf 4. Kurzregel (Hook 1,5 s, 15 bis 20 s, höchstens 45 Wörter, Bild vor Text) gilt weiter.",
+ "hinweise": "Stand 11.12. NEUE REGELN DES NUTZERS: (1) Themen werden ab sofort über Firecrawl gesucht (Trends Deutschland, aufsteigende Suchanfragen, aktuelle Verbraucher-Artikel), siehe plan/saison_themen.json (herkunft firecrawl) und agenten/README.md Abschnitt Themenrunde. (2) Es wird immer nur für 2 Tage vorproduziert (4 Reels, 2 Karussells), danach werden neue Themen gesucht, damit alles aktuell bleibt. Alte Skripte s3_01 bis s3_24 stehen auf status reserve (nicht produzieren, nur wenn das Thema wieder aktuell ist). skripte_pro_lauf 4. Kurzregel (Hook 1,5 s, 15 bis 20 s, höchstens 45 Wörter, Bild vor Text) gilt weiter. AUTOMATIK (11.12.): Die Produktion läuft jetzt selbst: Workflow produktion.yml (GitHub Actions, 3 Mal täglich) füllt queue.json auf 4 offene Videos auf, aus Skripten mit status geprueft (neueste zuerst): Stimme, Video mit automatischen Bildern, Cover. Skript-Autor und Faktenprüfer laufen deshalb täglich; geprüfte Halde höchstens 4 Skripte (skripte_pro_lauf 2, ist die Halde schon 4 oder mehr: nichts schreiben).",
  "stil_test": "weitere_3d_testen",
  "experiment": {
   "name": "Stil-Test Staffel 2",

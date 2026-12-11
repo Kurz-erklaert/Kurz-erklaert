@@ -5,7 +5,7 @@ W, H, FPS = 1080, 1920, 30
 NAVY = (232, 238, 248); ORANGE = (255, 170, 50); BG = (8, 10, 16)
 PEACH = (40, 48, 70); SKY = (46, 78, 120); WATER = (70, 160, 225)
 RED = (214, 64, 52); WHITE = (255, 255, 255); GREY = (44, 52, 72); GREEN = (140, 190, 120)
-FD = '/usr/share/fonts/opentype/inter/'
+FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts', 'inter') + '/'
 OUT = '/tmp'
 
 

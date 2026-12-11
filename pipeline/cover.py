@@ -3,7 +3,7 @@ Aufruf: python3 pipeline/cover.py <video.mp4> <cover.jpg> "<Titel>" <flat|3d> [s
 import sys, subprocess, tempfile, os
 from PIL import Image, ImageDraw, ImageFont
 
-FD = '/usr/share/fonts/opentype/inter/'
+FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts', 'inter') + '/'
 W, H = 1080, 1920
 
 

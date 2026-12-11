@@ -83,3 +83,8 @@ Skript-Autor und Faktenprüfer halten diese Grenzen ein, der Manager bewertet de
 3. Alte Skripte s3_01 bis s3_24 haben status `reserve` und werden nicht produziert, außer das Thema ist wieder aktuell.
 4. Skript-Autor, Karussell-Autor und Saison-Planer: Wo ein Prompt höhere Vorratszahlen nennt (z. B. Karussell-Vorrat 7, 8 Skripte pro Lauf), gilt diese Regel: Karussell-Vorrat höchstens 2, Skripte höchstens 4 pro Lauf.
 5. Teurer Teil (Stimme per ElevenLabs, Rendern) wird deshalb erst kurz vor dem Slot gemacht.
+
+### Automatische Produktion (11.12.2026)
+- Workflow `produktion.yml` (05:35, 08:35, 15:35 UTC und von Hand startbar) führt `pipeline/produziere.py` aus. Es zählt die offenen Videos in queue.json; sind es weniger als 4 (2 Tage), nimmt es geprüfte Skripte (status geprueft, neueste zuerst), erzeugt Stimme (Secret XI), Video im Stil `text` mit automatischen Bildern (`pipeline/auto_illu.py`, Stichwort-Regeln; handgemachte Einträge in `pipeline/illu_specs.py` haben Vorrang), normalisiert den Ton, prüft, macht das Cover (`darkill`) und trägt es in queue.json ein; Skript status `produziert`.
+- Damit immer Skripte da sind, laufen Skript-Autor und Faktenprüfer täglich. Die geprüfte Halde bleibt bei höchstens 4 Skripten (Skript-Autor: sind es 4 oder mehr, nichts schreiben).
+- Fehlt das Secret XI oder die Stimme schlägt fehl, bleibt das Skript auf geprueft liegen und der nächste Lauf versucht es erneut. Läuft die Halde leer, kommt keine Meldung vom Workflow; der Slot-Wächter meldet leere Warteschlange.
