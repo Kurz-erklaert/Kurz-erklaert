@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '35 5,8,15 * * *'
   workflow_dispatch:
+    inputs:
+      vorrat:
+        description: "Ziel-Vorrat offener Videos (leer = 4)"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -21,6 +25,7 @@ jobs:
       - name: Produzieren
         env:
           XI: ${{ secrets.XI }}
+          VORRAT: ${{ github.event.inputs.vorrat }}
         run: python3 pipeline/produziere.py
       - name: Ablegen
         run: |

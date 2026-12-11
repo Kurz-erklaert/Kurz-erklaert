@@ -4,7 +4,7 @@ Nimmt geprüfte Skripte (status geprueft), erzeugt Stimme (ElevenLabs, Umgebungs
 Tonnormalisierung, Cover und Eintrag in queue.json. Aufruf im Repo-Hauptordner: python3 pipeline/produziere.py [--dry]"""
 import glob, json, os, subprocess, sys
 
-VORRAT = 4
+VORRAT = int(os.environ.get('VORRAT') or 4)
 dry = '--dry' in sys.argv
 
 
