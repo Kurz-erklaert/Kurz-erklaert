@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-11T13:09:11.424764Z",
+ "abgerufen": "2026-12-11T18:44:06.107146Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 76,
+  "media_count": 77,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtK4z1Ur3U2cKW4N1i3N"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlbbhTgj2jSGhF3QwonU"
  },
  "reels": [
+  {
+   "id": "17969765184245928",
+   "timestamp": "2026-12-11T18:43:33+0000",
+   "permalink": "https://www.instagram.com/reel/Dg0ZjqfS4uq/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18112002356123307",
    "timestamp": "2026-12-11T07:43:01+0000",
@@ -735,25 +754,6 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 11324,
     "ig_reels_video_view_total_time": 1970532
-   }
-  },
-  {
-   "id": "18140827030363042",
-   "timestamp": "2025-06-03T12:56:39+0000",
-   "permalink": "https://www.instagram.com/reel/DKcH2EeoQJm/",
-   "like_count": 4,
-   "comments_count": 0,
-   "caption_anfang": "#Day 27\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 230,
-    "reach": 207,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 10120,
-    "ig_reels_video_view_total_time": 2034257
    }
   }
  ]
