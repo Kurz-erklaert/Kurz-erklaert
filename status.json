@@ -1,27 +1,28 @@
 {
-  "stand": "2026-12-10T21:41:00+01:00",
+  "stand": "2026-12-11T21:41:00+01:00",
   "ampel": "rot",
   "hinweise": [
-    "Warteschlange leer: 0 offene Videos. Die nächsten Reels (11.12. um 8:00) können nicht erscheinen. Bitte sofort eine Produzent-Sitzung starten und geprüfte Skripte produzieren und einreihen.",
-    "Halde: 22 geprüfte Skripte warten auf Produktion (10 sind produziert).",
-    "Veröffentlichung läuft: 28 von 28 erwarteten Posts sind raus. Geplante Reel-Läufe der letzten 24 h vorhanden und erfolgreich, keine fehlgeschlagenen Läufe.",
-    "Kennzahlen aktuell (Abruf 10.12. um 18:31 Uhr Berlin), keine Fehler in den 40 Reel-Einträgen.",
+    "Warteschlange: nur 3 offene Videos (1,5 Tage). Unter 6 ist rot. Die Reichweite reicht bis 13.12. um 8:00 Uhr, der Slot 13.12. um 18:30 Uhr bliebe leer.",
+    "Der Lauf „Produktion (Vorrat auffüllen)“ war zuletzt erfolgreich (11.12. 16:59 UTC), aber die Warteschlange ist nicht gewachsen. Bitte das Lauf-Log prüfen. Sofort helfen: den Workflow von Hand starten. Halde: 4 geprüfte Skripte warten.",
+    "Veröffentlichung läuft: 30 von 30 erwarteten Posts sind raus. Geplante Läufe der letzten 24 h vorhanden, die 15 letzten Läufe sind erfolgreich.",
+    "Kennzahlen aktuell (Abruf 11.12. um 19:44 Uhr Berlin), keine Fehler in den 39 Reel-Einträgen.",
     "Meta-Token: ausgestellt 21.11.2026, rechnerisch Ablauf ca. 10.1.2027. Warnung ab 3.1.2027.",
-    "ElevenLabs: 17,1 Prozent verbraucht (6.831 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 47 bis 73 Videos.",
-    "Videoprüfung der Queue entfällt, weil keine offenen Videos vorliegen.",
-    "Repository: letzter Commit vom 10.12., Bot aktiv."
+    "ElevenLabs: 18,7 Prozent verbraucht (7.489 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 46 bis 72 Videos.",
+    "Videoprüfung: die 3 offenen Videos sind in Ordnung (Lautstärke -16,6 bis -16,8 LUFS).",
+    "Repository: letzter Commit vom 11.12., Bot aktiv."
   ],
-  "queue_offen": 0,
-  "tage_reichweite_queue": 0.0,
-  "posted_anzahl": 28,
-  "posted_erwartet": 28,
-  "letzter_insights_abruf": "2026-12-10T17:31:59Z",
+  "queue_offen": 3,
+  "tage_reichweite_queue": 1.5,
+  "posted_anzahl": 30,
+  "posted_erwartet": 30,
+  "letzter_insights_abruf": "2026-12-11T18:44:06Z",
   "halde": {
     "skript": 0,
-    "geprueft": 22,
+    "geprueft": 4,
     "ueberarbeiten": 0,
     "abgelehnt": 0,
-    "produziert": 10
+    "produziert": 15,
+    "reserve": 14
   },
-  "elevenlabs_quote": 0.171
+  "elevenlabs_quote": 0.187
 }
