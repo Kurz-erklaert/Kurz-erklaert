@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-11T07:43:31.867512Z",
+ "abgerufen": "2026-12-11T13:09:11.424764Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 75,
+  "media_count": 76,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMXzWcAmP3jQxRQyUuUK"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtK4z1Ur3U2cKW4N1i3N"
  },
  "reels": [
   {
    "id": "18112002356123307",
    "timestamp": "2026-12-11T07:43:01+0000",
    "permalink": "https://www.instagram.com/reel/DgzN87uByyb/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Wäsche in der Wohnung trocknen mit weniger Schimmelrisiko 🧺 ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 121,
+    "reach": 106,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5209,
+    "ig_reels_video_view_total_time": 557447
    }
   },
   {
@@ -57,19 +57,19 @@
    "id": "18142764850654878",
    "timestamp": "2026-12-10T07:43:00+0000",
    "permalink": "https://www.instagram.com/reel/DgwpJ-NSB5y/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
    "insights": {
     "views": 171,
     "reach": 147,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8580,
-    "ig_reels_video_view_total_time": 1278430
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8536,
+    "ig_reels_video_view_total_time": 1280411
    }
   },
   {
@@ -87,8 +87,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7274,
-    "ig_reels_video_view_total_time": 763782
+    "ig_reels_avg_watch_time": 7208,
+    "ig_reels_video_view_total_time": 764141
    }
   },
   {
@@ -754,25 +754,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 10120,
     "ig_reels_video_view_total_time": 2034257
-   }
-  },
-  {
-   "id": "18351691363155492",
-   "timestamp": "2025-06-02T16:14:05+0000",
-   "permalink": "https://www.instagram.com/reel/DKZ5p09o8-J/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#Day 26\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 133,
-    "reach": 131,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8502,
-    "ig_reels_video_view_total_time": 1079769
    }
   }
  ]
