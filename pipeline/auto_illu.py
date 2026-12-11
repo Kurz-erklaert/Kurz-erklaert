@@ -70,9 +70,9 @@ RULES = [
     (r'brille', lambda c, t: glasses(c, 380, 380, 1.5, fog=0.4)),
     (r'brötchen|brot|toast', lambda c, t: bun(c, 380, 400, 1.7, crumbs=True)),
     (r'apfel|obst|banane|zitrone', lambda c, t: apple(c, 380, 390, 2.0)),
-    (r'licht|lampe|glühbirne|led|kerze', lambda c, t: bulb(c, 380, 380, 1.7)),
-    (r'strom|kosten|energie|spar|euro|geld|teuer|rechnung', lambda c, t: (coins(c, 380, 520, 1.5, 4), bolt(c, 380, 250, 1.6))),
-    (r'kalt|frost|eis|glatt|schnee|winter', lambda c, t: (snow(c, 380, 380, 130, ICE, 14))),
+    (r'\blicht|lampe|glühbirne|\bled\b|kerze', lambda c, t: bulb(c, 380, 380, 1.7)),
+    (r'strom|kosten|energie|spar|euro|geld|teuer|rechnung|cent\b|münze', lambda c, t: (coins(c, 380, 520, 1.5, 4), bolt(c, 380, 250, 1.6))),
+    (r'\bkalt|frost|\beis\b|glatt|schnee|winter', lambda c, t: (snow(c, 380, 380, 130, ICE, 14))),
     (r'sonne|hell|wärme|warm', lambda c, t: (sun(c, 380, 380, 110, t), wavy(c, 130, 640, 1.4, t, ORANGE, n=6))),
     (r'wasser|tropf|gieß|nass', lambda c, t: (I.bucket(c, 380, 520, 1.5, fill=min(t / 3, 1)), drop(c, 380, 150 + ((t * 0.7) % 1) * 150, 1.2))),
     (r'uhr|minute|zeit|täglich|stunde|sekunde|lang', lambda c, t: clock(c, 380, 380, 160, t=t * 0.5)),
@@ -94,13 +94,13 @@ def keyword_card(word):
 
 
 ACCENTS = [
-    (r'kalt|kühl|frost|eis|zug|winter', lambda c, t: snow(c, 620, 140, 48, ICE, 9)),
+    (r'\bkalt|\bkühl|frost|\beis\b|zugluft|winter', lambda c, t: snow(c, 620, 140, 48, ICE, 9)),
     (r'warm|heiß|hitze|sonne', lambda c, t: sun(c, 620, 140, 44, t)),
     (r'strom|kosten|energie|spar|euro|geld|teuer', lambda c, t: coins(c, 640, 190, 0.7, 3)),
     (r'minute|zeit|täglich|stunde|sekunde|lang|nacht', lambda c, t: clock(c, 630, 150, 52, t=t * 0.5)),
     (r'wasser|tropf|nass|feucht|dampf', lambda c, t: [drop(c, 580 + k * 36, 100 + ((t * 0.6 + k * 0.3) % 1) * 90, 0.7) for k in range(3)]),
     (r'sauber|frisch|neu|ganz|richtig|besser|hilft|helfen', lambda c, t: sparkle(c, 620, 150 + math.sin(t * 4) * 8, 34)),
-    (r'nie|kein|nicht|statt|ohne|weg', lambda c, t: (c.line([(560, 100), (680, 220)], RED, 18), c.line([(680, 100), (560, 220)], RED, 18))),
+    (r'\bnie\b|\bkein|\bnicht\b|\bstatt\b|\bohne\b', lambda c, t: (c.line([(560, 100), (680, 220)], RED, 18), c.line([(680, 100), (560, 220)], RED, 18))),
 ]
 
 
