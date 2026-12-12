@@ -349,5 +349,16 @@
   "cover": "covers/s3_32_ladegeraet.jpg",
   "name": "Ladegerät in der Steckdose ohne Handy",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_33_heizungabwesend.mp4",
+  "caption": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen Räume stark aus, setzt sich Feuchte an kalten Wänden ab und Schimmel droht.\nThermostat auf Stufe zwei 🌡️ Türen zu kalten Räumen schließen 🚪 vor der Abreise kurz stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nWie machst du es, wenn du verreist? 👇\nStimme: KI 🎙️\n#heizenimwinter #energiesparen #alltagswissen #kurzwissen #schimmelvermeiden",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Heizen bei Abwesenheit: absenken statt ganz aus",
+  "stil": "text",
+  "cover": "covers/s3_33_heizungabwesend.jpg",
+  "name": "Heizen bei Abwesenheit: absenken statt ganz aus",
+  "hook": "fehler"
  }
 ]
