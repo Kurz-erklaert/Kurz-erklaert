@@ -360,5 +360,16 @@
   "cover": "covers/s3_33_heizungabwesend.jpg",
   "name": "Heizen bei Abwesenheit: absenken statt ganz aus",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_34_heizluefter.mp4",
+  "caption": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird schnell teuer 💸 Strom kostet meist deutlich mehr als Gas.\nNur kurz ⏱️ Tür zu 🚪 frei stellen ↔️ (Nie abdecken, nie unbeaufsichtigt laufen lassen, nicht an die Mehrfachsteckdose und Abstand zu Wasser und Textilien halten.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWann schaltest du deinen ein? 👇\nStimme: KI 🎙️\n#heizlüfter #stromsparen #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Heizlüfter: warum er teuer heizt",
+  "stil": "text",
+  "cover": "covers/s3_34_heizluefter.jpg",
+  "name": "Heizlüfter: warum er teuer heizt",
+  "hook": "versprechen"
  }
 ]
