@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-12T12:52:37.873117Z",
+ "abgerufen": "2026-12-12T18:10:11.362232Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 79,
+  "media_count": 80,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdFP0jfy4So229EW3JNQ"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9y8TGfatuFKRd8AgY8D"
  },
  "reels": [
+  {
+   "id": "18106053287451747",
+   "timestamp": "2026-12-12T18:09:39+0000",
+   "permalink": "https://www.instagram.com/reel/Dg26dWXhF4J/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18206215897391146",
    "timestamp": "2026-12-12T07:28:18+0000",
@@ -716,25 +735,6 @@
     "total_interactions": 15,
     "ig_reels_avg_watch_time": 12404,
     "ig_reels_video_view_total_time": 15679137
-   }
-  },
-  {
-   "id": "18046379549531012",
-   "timestamp": "2025-06-06T20:11:53+0000",
-   "permalink": "https://www.instagram.com/reel/DKkn0J_IT3j/",
-   "like_count": 16,
-   "comments_count": 0,
-   "caption_anfang": "#Day 30\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 648,
-    "reach": 377,
-    "likes": 16,
-    "comments": 0,
-    "shares": 44,
-    "saved": 3,
-    "total_interactions": 64,
-    "ig_reels_avg_watch_time": 20958,
-    "ig_reels_video_view_total_time": 9557075
    }
   }
  ]
