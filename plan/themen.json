@@ -417,6 +417,27 @@
    "thema": "Fenster nachts: Vorhänge zu gegen Kälte",
    "kategorie": "Wohnen",
    "status": "idee"
+  },
+  {
+   "thema": "Heizlüfter: warum er teuer heizt",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_34_heizluefter"
+  },
+  {
+   "thema": "Heizkosten: Heizkörper regelmäßig abstauben",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Gefrierschrank: volle Fächer halten die Kälte besser",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Spülmaschine: Teller nicht unter fließendem Wasser vorspülen",
+   "kategorie": "Küche",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."

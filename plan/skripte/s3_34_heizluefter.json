@@ -1,0 +1,100 @@
+{
+ "id": "s3_34_heizluefter",
+ "thema": "Heizlüfter: warum er teuer heizt",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "3d",
+ "scenes": [
+  {
+   "zeilen": [
+    "Heizlüfter an im Winter?",
+    "So kostet er dich weniger."
+   ],
+   "schluesselwoerter": [
+    "Heizlüfter",
+    "weniger."
+   ]
+  },
+  {
+   "zeilen": [
+    "Er macht seine Wärme",
+    "direkt aus Strom."
+   ],
+   "schluesselwoerter": [
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Viele Geräte ziehen zweitausend Watt.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "zweitausend",
+    "Watt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Nutz ihn nur kurz,",
+    "nicht als Dauerheizung."
+   ],
+   "schluesselwoerter": [
+    "kurz,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Halte dabei",
+    "die Tür geschlossen."
+   ],
+   "schluesselwoerter": [
+    "Tür"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Stell ihn frei auf.",
+    "Deck ihn niemals ab."
+   ],
+   "schluesselwoerter": [
+    "frei",
+    "niemals"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Kurz heizen, Tür zu, frei stellen."
+   ],
+   "schluesselwoerter": [
+    "Kurz",
+    "Tür",
+    "frei"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Kurz",
+  "Tür",
+  "frei"
+ ],
+ "bildideen": [
+  "Heizlüfter läuft, Stromzähler dreht schnell",
+  "Stromkabel wird zu warmer Luft",
+  "Typenschild am Heizlüfter mit zweitausend Watt",
+  "Küchenuhr neben dem Heizlüfter",
+  "Zimmertür schließt, Wärme bleibt im Raum",
+  "Heizlüfter frei auf dem Boden, Handtuch durchgestrichen",
+  "Heizlüfter mit Uhr, Tür und freiem Abstand als Symbole"
+ ],
+ "caption": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird schnell teuer 💸 Strom kostet meist deutlich mehr als Gas.\nNur kurz ⏱️ Tür zu 🚪 frei stellen ↔️ (Nie abdecken, nie unbeaufsichtigt laufen lassen und Abstand zu Wasser und Textilien halten.)\nWann schaltest du deinen ein? 👇\nStimme: KI 🎙️\n#heizlüfter #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-12"
+}
