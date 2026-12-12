@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-11T20:56:28.592978Z",
+ "abgerufen": "2026-12-12T05:07:43.472824Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApVm0hK9AxyyCQYlKaRy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVLWGakQUICgbzibiB6G"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
    "insights": {
-    "views": 119,
-    "reach": 106,
+    "views": 120,
+    "reach": 107,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5749,
-    "ig_reels_video_view_total_time": 609499
+    "ig_reels_avg_watch_time": 5833,
+    "ig_reels_video_view_total_time": 624207
    }
   },
   {
