@@ -1,59 +1,59 @@
 {
- "stand": "2026-12-11",
- "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen) und Verbraucher-Nachrichten, 11.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen.",
+ "stand": "2026-12-12",
+ "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat) und Verbraucher-Quellen, abgerufen 12.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Die beiden Lüften-Themen nicht direkt nacheinander veröffentlichen.",
  "themen": [
   {
-   "thema": "Schimmel am Fenster: Kondenswasser abwischen und lüften",
-   "anlass": "Suchanfrage 'schimmel am fenster' +170 % in Deutschland (Google Trends, 3 Monate), Kältewelle",
+   "thema": "Lüften bei Minusgraden: wie lange reicht",
+   "anlass": "Suchanfrage 'lüften bei minusgraden' und 'wie lange bei minusgraden lüften' Breakout (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
+   "bis_datum": "2026-12-19",
+   "hook_idee": "Draußen Frost und du lüftest 15 Minuten? Viel zu lang.",
+   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften mit weit geöffnetem Fenster.",
+   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften: So geht's richtig' (verbraucherzentrale.de, Artikel 10426)",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
+   "anlass": "'was hilft gegen schimmel an der wand' Breakout, 'schimmel mit essig entfernen' +200 % (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
    "bis_datum": "2026-12-22",
-   "hook_idee": "Nasses Fenster am Morgen? Dieser Fehler lässt Schimmel wachsen.",
-   "faktenkern": "Kondenswasser an kalten Fensterflächen sollte abgewischt und der Raum regelmäßig stoßgelüftet werden, sonst droht Schimmel an Rahmen und Dichtung.",
-   "quelle_hinweis": "Verbraucherzentrale oder Umweltbundesamt zu Schimmel/Lüften prüfen",
+   "hook_idee": "Schimmel an der Wand? Nimm bloß keinen Essig.",
+   "faktenkern": "Auf vielen Baustoffen, besonders Kalk, wird Essig neutralisiert und bringt zusätzlich Nährstoffe für Pilze mit; bei großen Flächen (über etwa einen halben Quadratmeter) Fachbetrieb fragen.",
+   "quelle_hinweis": "Umweltbundesamt, Ratgeber 'Schimmel im Haus' (umweltbundesamt.de). Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Heizung gluckert oder klopft: Entlüften",
-   "anlass": "'wie entlüftet man eine heizung richtig' +160 %, 'heizung klopft' +40 % (Google Trends, 1 Monat)",
-   "bis_datum": "2026-12-20",
-   "hook_idee": "Heizung gluckert? Dann steckt meist Luft drin.",
-   "faktenkern": "Gluckernde Geräusche und ein oben kalter Heizkörper deuten oft auf Luft im Heizkörper; Entlüften bei Bedarf mit Tuch und Entlüftungsschlüssel, danach Wasserdruck der Anlage prüfen. Recycling-Winkel zum Reel 'Heizung wieder warm'.",
-   "quelle_hinweis": "Verbraucherzentrale/co2online: Heizkörper entlüften",
+   "thema": "Heizung beim Stoßlüften abdrehen",
+   "anlass": "'beim lüften heizung aus oder nicht' und 'richtiges heizen und lüften' Breakout (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
+   "bis_datum": "2026-12-23",
+   "hook_idee": "Fenster auf und Heizung läuft weiter? Das kostet.",
+   "faktenkern": "Während des kurzen Stoßlüftens das Thermostat am Heizkörper zudrehen und danach wieder aufdrehen.",
+   "quelle_hinweis": "co2online oder Verbraucherzentrale zum Thermostat beim Lüften prüfen",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Kältewelle: Heizung nie ganz ausstellen",
-   "anlass": "'kältewelle' 5000+ Suchen, +400 % (Trending Deutschland 11.12.)",
-   "bis_datum": "2026-12-18",
-   "hook_idee": "Heizung ganz aus, weil du weg bist? Das kann teuer werden.",
-   "faktenkern": "Bei Frost Räume nicht auskühlen lassen: Heizkörperthermostat auf niedrige Stufe (Frostschutz) statt ganz aus, damit Wände und Leitungen nicht auskühlen.",
-   "quelle_hinweis": "Verbraucherzentrale/Umweltbundesamt zu Heizen bei Abwesenheit prüfen; vorsichtig formulieren",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Autotür oder Scheibe vereist: Gummidichtung pflegen",
-   "anlass": "'glatteis' 1.000.000+ Suchen, 'eisregen wetter' (Trending Deutschland 11.12.)",
-   "bis_datum": "2026-12-17",
-   "hook_idee": "Autotür eingefroren? Mit Gewalt aufziehen ist der Fehler.",
-   "faktenkern": "Gummidichtungen mit Pflegestift behandeln, damit sie nicht festfrieren; eingefrorene Tür nicht aufreißen. Quelle prüfen (ADAC).",
-   "quelle_hinweis": "ADAC: Winter-Tipps, Türdichtungen",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Weihnachtsstern pflegen",
-   "anlass": "'weihnachtsstern' +400 % (Trending Deutschland 11.12.)",
+   "thema": "Heizlüfter: warum er teuer heizt",
+   "anlass": "'heizlüfter strom' unter den häufigsten Suchen zu Heizlüftern (Index 35 von 100), 'strom heizung' Index 22 bei Heizung (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
    "bis_datum": "2026-12-24",
-   "hook_idee": "Weihnachtsstern hängt die Blätter? Das ist meist der Standort.",
-   "faktenkern": "Weihnachtssterne mögen es hell und warm (nicht unter etwa 15 Grad, keine Zugluft) und vertragen Staunässe schlecht. Quelle prüfen.",
-   "quelle_hinweis": "Gärtnerei/Botanischer Garten/Verbraucherzentrale prüfen",
+   "hook_idee": "Heizlüfter an, weil es schnell geht? Schau auf den Zähler.",
+   "faktenkern": "Ein Heizlüfter braucht für eine Kilowattstunde Wärme eine Kilowattstunde Strom und ist deshalb meist eine teure Notlösung.",
+   "quelle_hinweis": "verbraucherzentrale-energieberatung.de: Elektrische Direktheizung",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Luftbefeuchter und Heizung: Wie trocken ist die Luft?",
-   "anlass": "'luftbefeuchter heizung' +80 % (Google Trends, 1 Monat)",
-   "bis_datum": "2026-12-28",
-   "hook_idee": "Trockene Heizungsluft? Zuerst messen, dann kaufen.",
-   "faktenkern": "Empfohlen sind etwa 40 bis 60 Prozent relative Luftfeuchte in Wohnräumen; ein Hygrometer zeigt, ob Befeuchten nötig ist, zu viel Feuchte fördert Schimmel. Quelle prüfen.",
-   "quelle_hinweis": "Umweltbundesamt zu Innenraumluft",
+   "thema": "Außenwasserhahn vor Frost absperren und entleeren",
+   "anlass": "'entwässerungsventil wasserleitung' +4.850 % und 'heizband für wasserleitung' +4.250 % (Google Trends DE, 1 Monat, Abruf 12.12.2026); 'wasserrohrbruch' 5.000+ Suchen, +400 % am 5.12.",
+   "bis_datum": "2026-12-18",
+   "hook_idee": "Gartenhahn noch voll Wasser? Beim nächsten Frost kann das Rohr platzen.",
+   "faktenkern": "Vor Frost die Zuleitung zum Außenhahn innen absperren, den Hahn draußen öffnen und das Restwasser ablaufen lassen.",
+   "quelle_hinweis": "Bisher nur Versicherer- und Fachbetrieb-Seiten gefunden; mit Stadtwerken, Wasserversorger oder GDV belegen. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Stromausfall: Kühlschrank zulassen",
+   "anlass": "'stromausfall bernau' 20.000+ Suchen, +1.000 % (Trending Deutschland, 9.12.2026)",
+   "bis_datum": "2026-12-21",
+   "hook_idee": "Strom weg? Der erste Griff zum Kühlschrank ist der Fehler.",
+   "faktenkern": "Bleiben Kühlschrank und Gefrierschrank beim Stromausfall geschlossen, halten sie die Kälte deutlich länger.",
+   "quelle_hinweis": "Verbraucherzentrale oder BBK (Stromausfall), auch BR24 'Stromausfall im Haushalt'; Stundenwerte nur mit Quelle nennen",
    "herkunft": "firecrawl"
   }
  ]
