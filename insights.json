@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-12T07:28:45.274830Z",
+ "abgerufen": "2026-12-12T12:52:37.873117Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 78,
+  "media_count": 79,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmIA7yF0pTeRltZb1Mb2"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdFP0jfy4So229EW3JNQ"
  },
  "reels": [
   {
    "id": "18206215897391146",
    "timestamp": "2026-12-12T07:28:18+0000",
    "permalink": "https://www.instagram.com/reel/Dg1xEPONjWd/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 133,
+    "reach": 114,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8315,
+    "ig_reels_video_view_total_time": 931345
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
    "insights": {
-    "views": 122,
-    "reach": 108,
+    "views": 123,
+    "reach": 109,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5997,
-    "ig_reels_video_view_total_time": 647758
+    "ig_reels_avg_watch_time": 5960,
+    "ig_reels_video_view_total_time": 649741
    }
   },
   {
@@ -735,25 +735,6 @@
     "total_interactions": 64,
     "ig_reels_avg_watch_time": 20958,
     "ig_reels_video_view_total_time": 9557075
-   }
-  },
-  {
-   "id": "18030762971437991",
-   "timestamp": "2025-06-05T18:22:03+0000",
-   "permalink": "https://www.instagram.com/reel/DKh2tD-oGDf/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "#Day 29\n#thankyou #memes #funnyvideos #funnymemes #funny #re",
-   "insights": {
-    "views": 311,
-    "reach": 256,
-    "likes": 0,
-    "comments": 0,
-    "shares": 6,
-    "saved": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 10938,
-    "ig_reels_video_view_total_time": 2592465
    }
   }
  ]
