@@ -88,13 +88,42 @@
   "Heizlüfter frei auf dem Boden, Handtuch durchgestrichen",
   "Heizlüfter mit Uhr, Tür und freiem Abstand als Symbole"
  ],
- "caption": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird schnell teuer 💸 Strom kostet meist deutlich mehr als Gas.\nNur kurz ⏱️ Tür zu 🚪 frei stellen ↔️ (Nie abdecken, nie unbeaufsichtigt laufen lassen und Abstand zu Wasser und Textilien halten.)\nWann schaltest du deinen ein? 👇\nStimme: KI 🎙️\n#heizlüfter #stromsparen #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird schnell teuer 💸 Strom kostet meist deutlich mehr als Gas.\nNur kurz ⏱️ Tür zu 🚪 frei stellen ↔️ (Nie abdecken, nie unbeaufsichtigt laufen lassen, nicht an die Mehrfachsteckdose und Abstand zu Wasser und Textilien halten.) (Bei Unsicherheit: Fachbetrieb fragen.)\nWann schaltest du deinen ein? 👇\nStimme: KI 🎙️\n#heizlüfter #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "co2online: Heizlüfter-Ratgeber",
+   "url": "https://www.co2online.de/modernisieren-und-bauen/heizung/heizluefter/"
+  },
+  {
+   "titel": "Öko-Test: Mit dem Heizlüfter heizen, wann es sich lohnt und wann nicht",
+   "url": "https://www.oekotest.de/bauen-wohnen/mit-dem-heizluefter-heizen-wann-es-sich-lohnt-und-wann-nicht_602312_1.html"
+  },
+  {
+   "titel": "Öko-Test: Heizkosten sparen, Experten warnen vor diesen 5 Fehlern",
+   "url": "https://www.oekotest.de/freizeit-technik/heizkosten-sparen-experten-warnen-vor-diesen-5-fehlern_601960_1.html"
+  },
+  {
+   "titel": "EnBW: Heizlüfter, keine sinnvolle Alternative zur Heizung",
+   "url": "https://www.enbw.com/blog/wohnen/energie-sparen/heizluefter-keine-sinnvolle-alternative-zur-heizung/"
+  },
+  {
+   "titel": "ingenieur.de: Heizen mit Heizlüfter",
+   "url": "https://www.ingenieur.de/heizen-mit-heizluefter-wann-es-sinnvoll-ist-und-wann-es-teuer-wird-6ddfc19f-a594-42b5-be13-c38a590590f0/"
+  },
+  {
+   "titel": "VPV: Heizen mit Strom, oftmals teuer, manchmal gefährlich",
+   "url": "https://www.vpv.de/service/ratgeber-news/news/heizen-mit-strom-oftmals-teuer-manchmal-gefaehrlich.html"
+  },
+  {
+   "titel": "Feuerwehr Kleinwallstadt: Aktuelle Informationen zum Heizen",
+   "url": "https://feuerwehr-kleinwallstadt.de/aktuelles/aktuelle-informationen-zum-heizen"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "co2online: Heizlüfter um ein Vielfaches teurer als übliches Heizen, nicht für Dauereinsatz, freistehend, Abstand zu Textilien und Wasser, anwesend bleiben. Öko-Test/Verbraucherzentrale: Strom-Wärme ca. 3- bis 4-mal teurer als Gas, nur kurz und gezielt. EnBW (500 bis 3000 W) und ingenieur.de (meist 2000 W): Leistung. Öko-Test/VZ Rheinland-Pfalz: Türen zu ungeheizten Räumen schließen (allgemeiner Heiztipp, hier übertragen). VPV und Feuerwehr Kleinwallstadt: nicht abdecken, nicht unbeaufsichtigt, kein Wasser, Vorsicht mit Mehrfachsteckdosen. Geändert: Caption um Mehrfachsteckdosen-Warnung und Pflichtzusatz 'Bei Unsicherheit: Fachbetrieb fragen' ergänzt (Sicherheitsthema Strom/Brand).",
+  "geprueft_am": "2026-12-12"
  },
  "erstellt_am": "2026-12-12"
 }
