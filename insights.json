@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-13T12:54:19.251973Z",
+ "abgerufen": "2026-12-13T18:11:41.328441Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 82,
+  "media_count": 83,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,83 +12,102 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AE7M6T4Ot-kp22KcNIts"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANboIF477Bu7BAg7ptLg"
  },
  "reels": [
+  {
+   "id": "18119908952585711",
+   "timestamp": "2026-12-13T18:11:12+0000",
+   "permalink": "https://www.instagram.com/reel/Dg5fcA6iQKP/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18055464116824524",
    "timestamp": "2026-12-13T07:42:45+0000",
    "permalink": "https://www.instagram.com/reel/Dg4XgmDNkxX/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei",
    "insights": {
-    "views": 133,
-    "reach": 115,
-    "likes": 1,
+    "views": 134,
+    "reach": 116,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7580,
-    "ig_reels_video_view_total_time": 871801
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7498,
+    "ig_reels_video_view_total_time": 877367
    }
   },
   {
    "id": "18106053287451747",
    "timestamp": "2026-12-12T18:09:39+0000",
    "permalink": "https://www.instagram.com/reel/Dg26dWXhF4J/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht",
    "insights": {
     "views": 123,
     "reach": 107,
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5135,
-    "ig_reels_video_view_total_time": 559789
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5230,
+    "ig_reels_video_view_total_time": 575340
    }
   },
   {
    "id": "18206215897391146",
    "timestamp": "2026-12-12T07:28:18+0000",
    "permalink": "https://www.instagram.com/reel/Dg1xEPONjWd/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ",
    "insights": {
     "views": 134,
     "reach": 115,
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8248,
-    "ig_reels_video_view_total_time": 932102
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 8209,
+    "ig_reels_video_view_total_time": 935901
    }
   },
   {
    "id": "17969765184245928",
    "timestamp": "2026-12-11T18:43:33+0000",
    "permalink": "https://www.instagram.com/reel/Dg0ZjqfS4uq/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
    "insights": {
     "views": 123,
     "reach": 109,
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5960,
-    "ig_reels_video_view_total_time": 649741
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5927,
+    "ig_reels_video_view_total_time": 652075
    }
   },
   {
@@ -106,8 +125,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5209,
-    "ig_reels_video_view_total_time": 557447
+    "ig_reels_avg_watch_time": 5174,
+    "ig_reels_video_view_total_time": 558891
    }
   },
   {
@@ -697,25 +716,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 8874,
     "ig_reels_video_view_total_time": 1189119
-   }
-  },
-  {
-   "id": "18200591971383114",
-   "timestamp": "2026-11-23T14:44:40+0000",
-   "permalink": "https://www.instagram.com/reel/DgFn2szREAl/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "#akku #gutzuwissen #haushalttipps #technik",
-   "insights": {
-    "views": 124,
-    "reach": 116,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 2,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 9630,
-    "ig_reels_video_view_total_time": 1194204
    }
   }
  ]
