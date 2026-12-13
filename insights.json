@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-13T07:43:20.665149Z",
+ "abgerufen": "2026-12-13T12:54:19.251973Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 81,
+  "media_count": 82,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AA64r4dfrY0QSLqgSTsG"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AE7M6T4Ot-kp22KcNIts"
  },
  "reels": [
   {
    "id": "18055464116824524",
    "timestamp": "2026-12-13T07:42:45+0000",
    "permalink": "https://www.instagram.com/reel/Dg4XgmDNkxX/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 133,
+    "reach": 115,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7580,
+    "ig_reels_video_view_total_time": 871801
    }
   },
   {
@@ -716,25 +716,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 9630,
     "ig_reels_video_view_total_time": 1194204
-   }
-  },
-  {
-   "id": "18113040074247764",
-   "timestamp": "2026-11-22T10:14:34+0000",
-   "permalink": "https://www.instagram.com/reel/DgCkJjYx3cw/",
-   "like_count": 15,
-   "comments_count": 0,
-   "caption_anfang": "#alltagswissen #heizung #heizen #technikerklärt #gutzuwissen",
-   "insights": {
-    "views": 1670,
-    "reach": 1507,
-    "likes": 15,
-    "comments": 0,
-    "shares": 1,
-    "saved": 6,
-    "total_interactions": 22,
-    "ig_reels_avg_watch_time": 13754,
-    "ig_reels_video_view_total_time": 20701054
    }
   }
  ]
