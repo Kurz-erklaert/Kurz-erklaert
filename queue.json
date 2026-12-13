@@ -382,5 +382,16 @@
   "cover": "covers/s3_31_auftauen.jpg",
   "name": "Gefrorenes im Kühlschrank auftauen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_36_stromausfall.mp4",
+  "caption": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen 🔌 So bleibt die Kälte länger drin.\nTüren zu 🚪 Verderbliches zuerst verbrauchen 🥛 im Zweifel entsorgen 🗑️ (Rohes Fleisch und rohen Fisch nur vollständig durchgegart essen.)\nWie lange war bei dir schon mal der Strom weg? 👇\nStimme: KI 🎙️\n#stromausfall #kühlschrank #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Stromausfall: Kühlschrank zulassen",
+  "stil": "text",
+  "cover": "covers/s3_36_stromausfall.jpg",
+  "name": "Stromausfall: Kühlschrank zulassen",
+  "hook": "versprechen"
  }
 ]
