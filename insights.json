@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-13T18:11:41.328441Z",
+ "abgerufen": "2026-12-13T20:43:05.637574Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANboIF477Bu7BAg7ptLg"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A-mjjU1DW9qqBqOja0vk"
  },
  "reels": [
   {
    "id": "18119908952585711",
    "timestamp": "2026-12-13T18:11:12+0000",
    "permalink": "https://www.instagram.com/reel/Dg5fcA6iQKP/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 115,
+    "reach": 102,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4027,
+    "ig_reels_video_view_total_time": 410769
    }
   },
   {
