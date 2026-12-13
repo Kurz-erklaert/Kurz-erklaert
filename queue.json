@@ -371,5 +371,16 @@
   "cover": "covers/s3_34_heizluefter.jpg",
   "name": "Heizlüfter: warum er teuer heizt",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_31_auftauen.mp4",
+  "caption": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Die Kälte des Gefrierguts kühlt mit.\nAm Vorabend planen 🕗 abgedeckte Schale nutzen 🥣 unten abstellen ⬇️ (Auftauwasser von Fleisch und Fisch wegschütten und alles gründlich reinigen.)\nWo taust du bisher auf? 👇\nStimme: KI 🎙️\n#auftauen #kühlschrank #alltagswissen #kurzwissen #küchentipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Gefrorenes im Kühlschrank auftauen",
+  "stil": "text",
+  "cover": "covers/s3_31_auftauen.jpg",
+  "name": "Gefrorenes im Kühlschrank auftauen",
+  "hook": "fehler"
  }
 ]
