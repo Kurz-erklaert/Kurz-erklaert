@@ -1,0 +1,97 @@
+{
+ "id": "s3_36_stromausfall",
+ "thema": "Stromausfall: Kühlschrank zulassen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "3d",
+ "scenes": [
+  {
+   "zeilen": [
+    "Strom weg?",
+    "So bleibt dein Essen länger kalt."
+   ],
+   "schluesselwoerter": [
+    "kalt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Lass jetzt den Kühlschrank",
+    "möglichst zu."
+   ],
+   "schluesselwoerter": [
+    "zu."
+   ]
+  },
+  {
+   "zeilen": [
+    "Bei jedem Öffnen entweicht wertvolle Kälte.",
+    "Drei einfache Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Kälte."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Auch das Gefrierfach",
+    "bleibt am besten geschlossen."
+   ],
+   "schluesselwoerter": [
+    "geschlossen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Verbrauch Fleisch und",
+    "Milch zuerst, solange sie kalt sind."
+   ],
+   "schluesselwoerter": [
+    "zuerst,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Im Zweifel wirf",
+    "die Lebensmittel lieber weg."
+   ],
+   "schluesselwoerter": [
+    "weg."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Zulassen, Empfindliches, Zweifel."
+   ],
+   "schluesselwoerter": [
+    "Zulassen",
+    "Empfindliches",
+    "Zweifel."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Zulassen",
+  "Empfindliches",
+  "Zweifel"
+ ],
+ "bildideen": [
+  "Dunkle Küche, Lampe aus, Kühlschrank",
+  "Geschlossene Kühlschranktür mit Schloss",
+  "Offene Tür, blaue Kälte strömt heraus",
+  "Gefrierschrank mit geschlossenen Schubladen",
+  "Milchpackung und Fleischpackung vorn, Thermometer",
+  "Fragezeichen über Dose, Mülleimer",
+  "Drei Symbole Tür, Milch, Fragezeichen"
+ ],
+ "caption": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen 🔌 So bleibt die Kälte länger drin.\nTüren zu 🚪 Empfindliches zuerst verbrauchen 🥛 im Zweifel entsorgen 🗑️ (Aufgetaute rohe Lebensmittel nur gut durchgegart essen.)\nWie lange war bei dir schon mal der Strom weg? 👇\nStimme: KI 🎙️\n#stromausfall #kühlschrank #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-13"
+}

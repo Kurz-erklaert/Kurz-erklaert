@@ -1,0 +1,98 @@
+{
+ "id": "s3_35_vorspuelen",
+ "thema": "Spülmaschine: nicht vorspülen",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Teller vorspülen?",
+    "Dieser Fehler macht Spülen teurer."
+   ],
+   "schluesselwoerter": [
+    "vorspülen?",
+    "teurer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Deine Maschine schafft das",
+    "auch ganz allein."
+   ],
+   "schluesselwoerter": [
+    "allein."
+   ]
+  },
+  {
+   "zeilen": [
+    "Am Hahn verbrauchst du nur unnötig Wasser.",
+    "Drei Schritte helfen dir."
+   ],
+   "schluesselwoerter": [
+    "Wasser."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Streif grobe Reste vorher",
+    "nur kurz ab."
+   ],
+   "schluesselwoerter": [
+    "ab."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Wähle dann möglichst",
+    "das Eco-Programm."
+   ],
+   "schluesselwoerter": [
+    "Eco-Programm."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Starte die Maschine",
+    "erst, wenn sie richtig voll ist."
+   ],
+   "schluesselwoerter": [
+    "voll"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abstreifen, Eco, voll beladen."
+   ],
+   "schluesselwoerter": [
+    "Abstreifen",
+    "Eco",
+    "voll"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abstreifen",
+  "Eco",
+  "voll"
+ ],
+ "bildideen": [
+  "Teller unter laufendem Wasserhahn, rotes Kreuz",
+  "Offene Spülmaschine mit schmutzigem Teller",
+  "Wasserhahn läuft, Wassertropfen und Eurozeichen",
+  "Löffel streift Essensreste in den Biomüll",
+  "Programmwahl mit leuchtender Eco-Taste",
+  "Voll eingeräumte Körbe, Tür schließt",
+  "Drei Symbole Löffel, Eco, voller Korb"
+ ],
+ "caption": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Wasserhahn verbrauchst du extra Wasser, mit warmem Wasser auch Energie.\nReste abstreifen 🥄 Eco-Programm wählen 🌱 voll beladen 📦\nSpülst du noch vor oder räumst du direkt ein? 👇\nStimme: KI 🎙️\n#spülmaschine #energiesparen #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-13"
+}

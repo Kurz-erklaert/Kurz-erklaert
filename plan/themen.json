@@ -437,6 +437,33 @@
   {
    "thema": "Spülmaschine: Teller nicht unter fließendem Wasser vorspülen",
    "kategorie": "Küche",
+   "status": "skript",
+   "skript_id": "s3_35_vorspuelen"
+  },
+  {
+   "thema": "Stromausfall: Kühlschrank zulassen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_36_stromausfall"
+  },
+  {
+   "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Waschmaschine: bei Kochwäsche reichen oft sechzig Grad",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Kühlschrank: heißes Essen erst abkühlen lassen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Außenwasserhahn vor Frost absperren und entleeren",
+   "kategorie": "Wohnen",
    "status": "idee"
   }
  ],
