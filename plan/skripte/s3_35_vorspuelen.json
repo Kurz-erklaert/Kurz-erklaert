@@ -18,7 +18,7 @@
   {
    "zeilen": [
     "Deine Maschine schafft das",
-    "auch ganz allein."
+    "meist auch ganz allein."
    ],
    "schluesselwoerter": [
     "allein."
@@ -87,12 +87,25 @@
   "Drei Symbole Löffel, Eco, voller Korb"
  ],
  "caption": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Wasserhahn verbrauchst du extra Wasser, mit warmem Wasser auch Energie.\nReste abstreifen 🥄 Eco-Programm wählen 🌱 voll beladen 📦\nSpülst du noch vor oder räumst du direkt ein? 👇\nStimme: KI 🎙️\n#spülmaschine #energiesparen #alltagswissen #kurzwissen #küchentipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Geschirrspüler (Spülmaschine)",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/geschirrspueler-spuelmaschine"
+  },
+  {
+   "titel": "Stiftung Warentest: FAQ Geschirrspüler",
+   "url": "https://www.test.de/FAQ-Geschirrspueler-Ihre-Fragen-unsere-Antworten-5051515-0/"
+  },
+  {
+   "titel": "Ökotest: 10 Spülmaschinen-Fehler",
+   "url": "https://www.oekotest.de/freizeit-technik/10-Spuelmaschinen-Fehler-die-Sie-sich-sparen-sollten_12099_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: nicht vorspülen (v. a. nicht warm), Eco-Programm nutzen, nur voll beladen laufen lassen. Stiftung Warentest: grobe Speisereste vom Geschirr wischen. Ökotest: Vorspülen nur noch in Ausnahmefällen nötig. Geändert: in Szene 1 'meist' ergänzt, weil die Quelle Ausnahmen (z. B. Angebranntes) nennt.",
+  "geprueft_am": "2026-12-13"
  },
  "erstellt_am": "2026-12-13"
 }

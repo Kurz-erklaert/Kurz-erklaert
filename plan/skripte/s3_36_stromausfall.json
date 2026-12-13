@@ -43,8 +43,8 @@
   },
   {
    "zeilen": [
-    "Zweitens: Verbrauch Fleisch und",
-    "Milch zuerst, solange sie kalt sind."
+    "Zweitens: Verbrauch Verderbliches",
+    "zuerst, solange es noch gut kalt ist."
    ],
    "schluesselwoerter": [
     "zuerst,"
@@ -62,18 +62,18 @@
   {
    "zeilen": [
     "Merk dir:",
-    "Zulassen, Empfindliches, Zweifel."
+    "Zulassen, Verderbliches, Zweifel."
    ],
    "schluesselwoerter": [
     "Zulassen",
-    "Empfindliches",
+    "Verderbliches",
     "Zweifel."
    ]
   }
  ],
  "merksatz_woerter": [
   "Zulassen",
-  "Empfindliches",
+  "Verderbliches",
   "Zweifel"
  ],
  "bildideen": [
@@ -85,13 +85,22 @@
   "Fragezeichen über Dose, Mülleimer",
   "Drei Symbole Tür, Milch, Fragezeichen"
  ],
- "caption": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen 🔌 So bleibt die Kälte länger drin.\nTüren zu 🚪 Empfindliches zuerst verbrauchen 🥛 im Zweifel entsorgen 🗑️ (Aufgetaute rohe Lebensmittel nur gut durchgegart essen.)\nWie lange war bei dir schon mal der Strom weg? 👇\nStimme: KI 🎙️\n#stromausfall #kühlschrank #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen 🔌 So bleibt die Kälte länger drin.\nTüren zu 🚪 Verderbliches zuerst verbrauchen 🥛 im Zweifel entsorgen 🗑️ (Rohes Fleisch und rohen Fisch nur vollständig durchgegart essen.)\nWie lange war bei dir schon mal der Strom weg? 👇\nStimme: KI 🎙️\n#stromausfall #kühlschrank #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Was tun bei Stromausfall?",
+   "url": "https://www.verbraucherzentrale.de/energie/was-tun-bei-stromausfall-gut-vorbereitet-und-richtig-handeln-116320"
+  },
+  {
+   "titel": "Verbraucherzentrale Niedersachsen: Verpflegung bei Stromausfall",
+   "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/verpflegung-bei-stromausfall-vorraete-sichern-tiefkuehlkost-retten-und-ohne-strom-kochen-124714"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale: Kühl- und Gefrierschrank möglichst geschlossen halten. VZ Niedersachsen: leicht Verderbliches zuerst verbrauchen, solange unter 7 °C; rohe tierische Produkte durcherhitzen; im Zweifel entsorgen. Geändert (Szenen 4 und 6, merksatz_woerter, Caption): 'Fleisch und Milch' durch 'Verderbliches' ersetzt, damit niemand rohes Fleisch ohne Garen als Sofortverzehr versteht; Garhinweis in der Caption auf rohes Fleisch/Fisch klargestellt. Kein 'Fachbetrieb'-Zusatz: Thema ist Lebensmittelhygiene, kein Eingriff in Strom oder Geräte.",
+  "geprueft_am": "2026-12-13"
  },
  "erstellt_am": "2026-12-13"
 }
