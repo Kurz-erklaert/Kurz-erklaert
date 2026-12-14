@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-14T05:33:59.016913Z",
+ "abgerufen": "2026-12-14T07:43:37.834346Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 29,
-  "media_count": 83,
+  "media_count": 84,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfRh86QyEOKEaMotFScc"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A8_zHAZ93i9Z0WNF_Nmg"
  },
  "reels": [
+  {
+   "id": "17912739549329558",
+   "timestamp": "2026-12-14T07:43:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dg68WHCRpoD/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18119908952585711",
    "timestamp": "2026-12-13T18:11:12+0000",
@@ -24,13 +43,13 @@
    "caption_anfang": "Heizen bei Abwesenheit: ganz aus kann teuer werden 🥶 Kühlen ",
    "insights": {
     "views": 115,
-    "reach": 0,
+    "reach": 102,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4027,
     "ig_reels_video_view_total_time": 410769
    }
   },
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 134,
+    "reach": 116,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7498,
+    "ig_reels_video_view_total_time": 877367
    }
   },
   {
@@ -62,14 +81,14 @@
    "caption_anfang": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht",
    "insights": {
     "views": 123,
-    "reach": 0,
+    "reach": 107,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5230,
+    "ig_reels_video_view_total_time": 575340
    }
   },
   {
@@ -80,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 134,
+    "reach": 115,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 8209,
+    "ig_reels_video_view_total_time": 935901
    }
   },
   {
@@ -99,15 +118,15 @@
    "comments_count": 0,
    "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 123,
+    "reach": 109,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5927,
+    "ig_reels_video_view_total_time": 652075
    }
   },
   {
@@ -118,15 +137,15 @@
    "comments_count": 0,
    "caption_anfang": "Wäsche in der Wohnung trocknen mit weniger Schimmelrisiko 🧺 ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 121,
+    "reach": 106,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5174,
+    "ig_reels_video_view_total_time": 558891
    }
   },
   {
@@ -137,15 +156,15 @@
    "comments_count": 0,
    "caption_anfang": "So duschst du weiter warm und sparst trotzdem Energie beim W",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 143,
+    "reach": 123,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6780,
+    "ig_reels_video_view_total_time": 840732
    }
   },
   {
@@ -156,15 +175,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 171,
+    "reach": 147,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8536,
+    "ig_reels_video_view_total_time": 1280411
    }
   },
   {
@@ -175,15 +194,15 @@
    "comments_count": 0,
    "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 130,
+    "reach": 105,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7208,
+    "ig_reels_video_view_total_time": 764141
    }
   },
   {
@@ -194,15 +213,15 @@
    "comments_count": 0,
    "caption_anfang": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche b",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 116,
+    "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 6622,
+    "ig_reels_video_view_total_time": 688771
    }
   },
   {
@@ -214,14 +233,14 @@
    "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
    "insights": {
     "views": 244,
-    "reach": 0,
+    "reach": 220,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 3,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 7988,
+    "ig_reels_video_view_total_time": 1733505
    }
   },
   {
@@ -233,14 +252,14 @@
    "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
    "insights": {
     "views": 148,
-    "reach": 0,
+    "reach": 130,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7336,
+    "ig_reels_video_view_total_time": 953756
    }
   },
   {
@@ -252,13 +271,13 @@
    "caption_anfang": "Kippfenster oder Stoßlüften: So lüftest du im Winter richtig",
    "insights": {
     "views": 137,
-    "reach": 0,
+    "reach": 123,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6816,
     "ig_reels_video_view_total_time": 852037
    }
   },
@@ -271,14 +290,14 @@
    "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
    "insights": {
     "views": 141,
-    "reach": 0,
+    "reach": 132,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5434,
+    "ig_reels_video_view_total_time": 711856
    }
   },
   {
@@ -289,15 +308,15 @@
    "comments_count": 0,
    "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 115,
+    "reach": 101,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4275,
+    "ig_reels_video_view_total_time": 448902
    }
   },
   {
@@ -308,15 +327,15 @@
    "comments_count": 0,
    "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 113,
+    "reach": 107,
     "likes": 1,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4226,
+    "ig_reels_video_view_total_time": 460718
    }
   },
   {
@@ -327,13 +346,13 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wa",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 115,
+    "reach": 103,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
+    "total_interactions": 1,
     "ig_reels_avg_watch_time": 5688,
     "ig_reels_video_view_total_time": 597248
    }
@@ -346,15 +365,15 @@
    "comments_count": 0,
    "caption_anfang": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 125,
+    "reach": 113,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5756,
+    "ig_reels_video_view_total_time": 661961
    }
   },
   {
@@ -365,15 +384,15 @@
    "comments_count": 0,
    "caption_anfang": "Warum werden Finger im Wasser schrumpelig? 🖐️💧 Nicht Aufquel",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 124,
+    "reach": 112,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5643,
+    "ig_reels_video_view_total_time": 637710
    }
   },
   {
@@ -384,15 +403,15 @@
    "comments_count": 0,
    "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 425,
+    "reach": 350,
     "likes": 11,
     "comments": 0,
-    "shares": 0,
+    "shares": 3,
     "saved": 2,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 16,
+    "ig_reels_avg_watch_time": 9792,
+    "ig_reels_video_view_total_time": 3505753
    }
   },
   {
@@ -403,15 +422,15 @@
    "comments_count": 0,
    "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 124,
+    "reach": 113,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5840,
+    "ig_reels_video_view_total_time": 671676
    }
   },
   {
@@ -423,14 +442,14 @@
    "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
    "insights": {
     "views": 142,
-    "reach": 0,
+    "reach": 127,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4414,
+    "ig_reels_video_view_total_time": 560664
    }
   },
   {
@@ -442,14 +461,14 @@
    "caption_anfang": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig ",
    "insights": {
     "views": 182,
-    "reach": 0,
+    "reach": 144,
     "likes": 5,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 7308,
+    "ig_reels_video_view_total_time": 1096330
    }
   },
   {
@@ -460,15 +479,15 @@
    "comments_count": 0,
    "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 129,
+    "reach": 110,
     "likes": 3,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6258,
+    "ig_reels_video_view_total_time": 713497
    }
   },
   {
@@ -480,14 +499,14 @@
    "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
    "insights": {
     "views": 151,
-    "reach": 0,
+    "reach": 130,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6849,
+    "ig_reels_video_view_total_time": 911038
    }
   },
   {
@@ -498,15 +517,15 @@
    "comments_count": 0,
    "caption_anfang": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby zieh",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 122,
+    "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5053,
+    "ig_reels_video_view_total_time": 576125
    }
   },
   {
@@ -517,15 +536,15 @@
    "comments_count": 0,
    "caption_anfang": "Dieser Fehler macht deinen Apfel braun 🍎 Luft kommt an die S",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 134,
+    "reach": 116,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 0,
+    "total_interactions": 3,
     "ig_reels_avg_watch_time": 5080,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_video_view_total_time": 624943
    }
   },
   {
@@ -536,15 +555,15 @@
    "comments_count": 0,
    "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 190,
+    "reach": 171,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 1,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5163,
+    "ig_reels_video_view_total_time": 934540
    }
   },
   {
@@ -555,14 +574,14 @@
    "comments_count": 0,
    "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 221,
+    "reach": 193,
     "likes": 5,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 8485,
     "ig_reels_video_view_total_time": 1705504
    }
   },
@@ -574,15 +593,15 @@
    "comments_count": 0,
    "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1215,
+    "reach": 1073,
     "likes": 12,
     "comments": 0,
-    "shares": 0,
+    "shares": 3,
     "saved": 4,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 19,
+    "ig_reels_avg_watch_time": 7397,
+    "ig_reels_video_view_total_time": 7982082
    }
   },
   {
@@ -593,15 +612,15 @@
    "comments_count": 0,
    "caption_anfang": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden set",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 123,
+    "reach": 109,
     "likes": 3,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 4603,
+    "ig_reels_video_view_total_time": 538656
    }
   },
   {
@@ -612,13 +631,13 @@
    "comments_count": 0,
    "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 304,
+    "reach": 277,
     "likes": 3,
     "comments": 0,
-    "shares": 0,
+    "shares": 2,
     "saved": 4,
-    "total_interactions": 0,
+    "total_interactions": 9,
     "ig_reels_avg_watch_time": 6296,
     "ig_reels_video_view_total_time": 1870092
    }
@@ -631,15 +650,15 @@
    "comments_count": 0,
    "caption_anfang": "Dein Brot ist nach 2 Tagen hart? 🍞 Schuld ist die Retrograda",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 122,
+    "reach": 107,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5682,
+    "ig_reels_video_view_total_time": 670559
    }
   },
   {
@@ -650,15 +669,15 @@
    "comments_count": 0,
    "caption_anfang": "8 Stunden geschlafen und trotzdem platt? 😴 Das ist Schlafträ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 133,
+    "reach": 118,
     "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5124,
+    "ig_reels_video_view_total_time": 650838
    }
   },
   {
@@ -669,15 +688,15 @@
    "comments_count": 0,
    "caption_anfang": "#schluckauf #gutzuwissen",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 115,
+    "reach": 108,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4319,
+    "ig_reels_video_view_total_time": 492474
    }
   },
   {
@@ -688,34 +707,15 @@
    "comments_count": 0,
    "caption_anfang": "#fenster #nass #gutzuwissen #haushalt #haushalttipps",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 133,
+    "reach": 119,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
-   }
-  },
-  {
-   "id": "18128702185930784",
-   "timestamp": "2026-11-23T20:22:37+0000",
-   "permalink": "https://www.instagram.com/reel/DgGOlrIx9zY/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "#schlaf #schlafträgheit #alltag #müde #gutzuwissen",
-   "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5597,
+    "ig_reels_video_view_total_time": 699740
    }
   }
  ]
