@@ -404,5 +404,16 @@
   "cover": "covers/s3_35_vorspuelen.jpg",
   "name": "Spülmaschine: nicht vorspülen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_37_ventilstift.mp4",
+  "caption": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht? 🥶 Oft klemmt nur der Ventilstift unter dem Thermostatkopf.\nKopf abnehmen 🔧 Stift sanft bewegen 👆 wieder aufsetzen ✅ (Keine Gewalt, Stift nicht herausziehen, Ventil nicht aufschrauben. Befestigung je nach Modell anders.) (Bei Unsicherheit: Fachbetrieb fragen.)\nBleibt bei dir ein Heizkörper kalt? 👇\nStimme: KI 🎙️\n#heizung #thermostat #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Heizkörper bleibt kalt: Ventilstift klemmt",
+  "stil": "text",
+  "cover": "covers/s3_37_ventilstift.jpg",
+  "name": "Heizkörper bleibt kalt: Ventilstift klemmt",
+  "hook": "fehler"
  }
 ]
