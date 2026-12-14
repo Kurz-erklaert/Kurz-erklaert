@@ -1,28 +1,28 @@
 {
-  "stand": "2026-12-13T21:42:00+01:00",
+  "stand": "2026-12-14T21:41:00+01:00",
   "ampel": "rot",
   "hinweise": [
-    "Warteschlange: nur 3 offene Videos (1,5 Tage). Unter 6 ist rot. Der Produktionslauf um 16:34 UTC sah 4 offene Videos und füllte deshalb nichts auf; seither hat die Veröffentlichung eines verbraucht.",
-    "Handlung: Workflow „Produktion (Vorrat auffüllen)“ in GitHub Actions von Hand starten (Run workflow). Die 3 geprüften Skripte liegen bereit. Der nächste planmäßige Lauf (05:35 UTC) füllt sonst ebenfalls auf.",
-    "Veröffentlichung läuft: 34 von 34 erwarteten Posts sind raus. Geplante Läufe „Reel veröffentlichen“ der letzten 24 h vorhanden (20:40 und 19:40 UTC, beide erfolgreich). Keine fehlgeschlagenen Läufe in den letzten 60.",
-    "Kennzahlen aktuell (Abruf 13.12. um 19:11 Uhr Berlin, 37 Reels), keine Fehler. Der Eintrag token_info ist wie vorgesehen ignoriert.",
+    "Warteschlange: nur 3 offene Videos (1,5 Tage). Unter 6 ist rot. Handlung: Workflow „Produktion (Vorrat auffüllen)“ in GitHub Actions von Hand starten (Run workflow). Es liegen nur 2 geprüfte Skripte bereit; danach Skript-Autor und Faktenprüfer von Hand starten, sonst bleibt die Warteschlange unter 6.",
+    "Halde: 2 geprüfte Skripte sind noch nicht produziert (status geprueft). Keine Skripte im Status skript.",
+    "Veröffentlichung läuft: 36 von 36 erwarteten Posts sind raus. Geplante Läufe „Reel veröffentlichen“ der letzten 24 h vorhanden (20:25, 18:59, 17:35, 10:33, 08:14 UTC), alle erfolgreich. Keine fehlgeschlagenen Läufe in den letzten 30.",
+    "Kennzahlen aktuell (Abruf 14.12. um 18:36 Uhr Berlin, 36 Reels), keine Fehler in den Reels. Der Eintrag token_info ist wie vorgesehen ignoriert (Meta verlangt dafür ein anderes Token).",
     "Meta-Token: ausgestellt 21.11.2026, rechnerisch Ablauf ca. 10.1.2027. Warnung ab 3.1.2027.",
-    "ElevenLabs: 20,2 Prozent verbraucht (8.080 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 45 bis 70 Videos.",
-    "Videoprüfung: die 3 offenen Videos sind in Ordnung (Lautstärke -16,4 bis -17,0 LUFS).",
-    "Repository: letzter Commit vom 13.12. (Bot aktiv). Das Anhängen per add_repo war in dieser Sitzung nicht verfügbar; geprüft wurde ein vorhandener Klon auf origin/main."
+    "ElevenLabs: 21,0 Prozent verbraucht (8.408 von 40.000 Zeichen). Reset am 23.12.2026, rechnerisch noch etwa 45 bis 70 Videos.",
+    "Videoprüfung: die 3 offenen Videos sind in Ordnung (Lautstärke -16,5 bis -16,7 LUFS, Auflösung und Codec korrekt).",
+    "Repository: letzter Commit vom 14.12. um 18:38 Uhr Berlin (Bot aktiv). Das Anhängen per add_repo war in dieser Sitzung nicht verfügbar; geprüft wurde der vorhandene Klon auf origin/main."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 34,
-  "posted_erwartet": 34,
-  "letzter_insights_abruf": "2026-12-13T18:11:41Z",
+  "posted_anzahl": 36,
+  "posted_erwartet": 36,
+  "letzter_insights_abruf": "2026-12-14T17:36:36Z",
   "halde": {
     "skript": 0,
-    "geprueft": 3,
+    "geprueft": 2,
     "ueberarbeiten": 0,
     "abgelehnt": 0,
-    "produziert": 19,
+    "produziert": 21,
     "reserve": 14
   },
-  "elevenlabs_quote": 0.202
+  "elevenlabs_quote": 0.21
 }
