@@ -1,0 +1,99 @@
+{
+ "id": "s3_37_ventilstift",
+ "thema": "Heizkörper bleibt kalt: Ventilstift klemmt",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Heizkörper kalt trotz Stufe fünf?",
+    "Ruf nicht gleich den Handwerker."
+   ],
+   "schluesselwoerter": [
+    "kalt",
+    "Handwerker."
+   ]
+  },
+  {
+   "zeilen": [
+    "Oft klemmt nur",
+    "ein kleiner Stift."
+   ],
+   "schluesselwoerter": [
+    "Stift."
+   ]
+  },
+  {
+   "zeilen": [
+    "Dann kommt kein warmes Wasser durch.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Wasser"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Dreh auf fünf",
+    "und nimm den Thermostatkopf ab."
+   ],
+   "schluesselwoerter": [
+    "Thermostatkopf"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Drück den Stift",
+    "sanft rein, ohne Gewalt."
+   ],
+   "schluesselwoerter": [
+    "sanft",
+    "Gewalt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Federt er wieder,",
+    "setz den Kopf auf."
+   ],
+   "schluesselwoerter": [
+    "Federt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abnehmen, drücken, aufsetzen."
+   ],
+   "schluesselwoerter": [
+    "Abnehmen",
+    "drücken",
+    "aufsetzen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abnehmen",
+  "drücken",
+  "aufsetzen"
+ ],
+ "bildideen": [
+  "Heizkörper bleibt kalt, Thermostat steht auf fünf",
+  "Nahaufnahme Heizkörperventil, kleiner Stift hervorgehoben",
+  "Stift sitzt fest, warmes Wasser staut sich vor dem Heizkörper",
+  "Thermostatkopf steht auf fünf und wird vom Heizkörper abgenommen",
+  "Finger drückt vorsichtig auf den Stift am Thermostatventil",
+  "Stift federt zurück, Thermostatkopf wird wieder aufgesetzt",
+  "Warmer Heizkörper, Merkwörter"
+ ],
+ "caption": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht? 🥶 Oft klemmt nur der Ventilstift unter dem Thermostatkopf.\nKopf abnehmen 🔧 Stift sanft bewegen 👆 wieder aufsetzen ✅ (Keine Gewalt, Stift nicht herausziehen, Befestigung je nach Modell anders. Bei Unsicherheit Vermieter oder Fachbetrieb fragen.)\nBleibt bei dir ein Heizkörper kalt? 👇\nStimme: KI 🎙️\n#heizung #thermostat #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-14"
+}

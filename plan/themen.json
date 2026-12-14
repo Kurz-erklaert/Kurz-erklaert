@@ -465,6 +465,27 @@
    "thema": "Außenwasserhahn vor Frost absperren und entleeren",
    "kategorie": "Wohnen",
    "status": "idee"
+  },
+  {
+   "thema": "Heizkörper bleibt kalt: Ventilstift klemmt",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_37_ventilstift"
+  },
+  {
+   "thema": "Waschmittel richtig dosieren: mehr macht nicht sauberer",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Backen mit Umluft: niedrigere Temperatur reicht",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Trockner: Wäsche nicht übertrocknen",
+   "kategorie": "Energie",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."
