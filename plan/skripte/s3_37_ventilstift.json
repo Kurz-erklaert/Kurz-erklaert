@@ -87,13 +87,22 @@
   "Stift federt zurück, Thermostatkopf wird wieder aufgesetzt",
   "Warmer Heizkörper, Merkwörter"
  ],
- "caption": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht? 🥶 Oft klemmt nur der Ventilstift unter dem Thermostatkopf.\nKopf abnehmen 🔧 Stift sanft bewegen 👆 wieder aufsetzen ✅ (Keine Gewalt, Stift nicht herausziehen, Befestigung je nach Modell anders. Bei Unsicherheit Vermieter oder Fachbetrieb fragen.)\nBleibt bei dir ein Heizkörper kalt? 👇\nStimme: KI 🎙️\n#heizung #thermostat #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht? 🥶 Oft klemmt nur der Ventilstift unter dem Thermostatkopf.\nKopf abnehmen 🔧 Stift sanft bewegen 👆 wieder aufsetzen ✅ (Keine Gewalt, Stift nicht herausziehen, Ventil nicht aufschrauben. Befestigung je nach Modell anders.) (Bei Unsicherheit: Fachbetrieb fragen.)\nBleibt bei dir ein Heizkörper kalt? 👇\nStimme: KI 🎙️\n#heizung #thermostat #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "ÖKO-TEST: Heizungsthermostat klemmt – was tun?",
+   "url": "https://www.oekotest.de/freizeit-technik/Heizungsthermostat-klemmt-Was-tun_16170_1.html"
+  },
+  {
+   "titel": "co2online: Die häufigsten Probleme bei der Heizung und ihre Lösungen",
+   "url": "https://www.co2online.de/heizungsprobleme"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ÖKO-TEST (mit Verweis auf co2online): meist klemmt der Ventilstift, bes. zu Beginn der Heizperiode; Kopf auf höchster Stufe (5) abnehmen; Stift lässt sich mit wenig Kraft eindrücken und federt zurück; Stift nicht herausziehen; Kopf wieder aufsetzen; bei Unsicherheit Fachkraft. co2online: Ventil bleibt häufig hängen, Kopf abnehmen, Stift vorsichtig bewegen, sonst Fachkraft. Geändert: Caption-Warnhinweis um Pflichtsatz '(Bei Unsicherheit: Fachbetrieb fragen.)' und 'Ventil nicht aufschrauben' ergänzt (Heizungsanlage). Videotext unverändert.",
+  "geprueft_am": "2026-12-14"
  },
  "erstellt_am": "2026-12-14"
 }
