@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-14T13:32:11.313685Z",
+ "abgerufen": "2026-12-14T17:36:36.415373Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 29,
-  "media_count": 85,
+  "followers_count": 28,
+  "media_count": 86,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AquSj2WgFCznO2ryHkdF"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1gkcfmAi__sWQnlEALE"
  },
  "reels": [
+  {
+   "id": "18152385793580373",
+   "timestamp": "2026-12-14T17:36:05+0000",
+   "permalink": "https://www.instagram.com/reel/Dg8ANXoBILa/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Di",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17912739549329558",
    "timestamp": "2026-12-14T07:43:06+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird",
    "insights": {
-    "views": 22,
-    "reach": 17,
+    "views": 46,
+    "reach": 37,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9190,
-    "ig_reels_video_view_total_time": 165425
+    "ig_reels_avg_watch_time": 7001,
+    "ig_reels_video_view_total_time": 266069
    }
   },
   {
@@ -678,25 +697,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5124,
     "ig_reels_video_view_total_time": 650838
-   }
-  },
-  {
-   "id": "17888351307512530",
-   "timestamp": "2026-11-26T19:31:03+0000",
-   "permalink": "https://www.instagram.com/reel/DgN3Fi4Rv9S/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "#schluckauf #gutzuwissen",
-   "insights": {
-    "views": 115,
-    "reach": 108,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4319,
-    "ig_reels_video_view_total_time": 492474
    }
   }
  ]
