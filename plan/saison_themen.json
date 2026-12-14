@@ -1,59 +1,59 @@
 {
- "stand": "2026-12-12",
- "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat) und Verbraucher-Quellen, abgerufen 12.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Die beiden Lüften-Themen nicht direkt nacheinander veröffentlichen.",
+ "stand": "2026-12-14",
+ "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat), Verbraucher- und Behördenquellen, Wetterprognose, abgerufen 14.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Die Schimmel- und Lüften-Themen nicht direkt nacheinander veröffentlichen. Laut Prognose vorerst mild, daher aktuell keine Frost-Themen mit Vorrang.",
  "themen": [
   {
-   "thema": "Lüften bei Minusgraden: wie lange reicht",
-   "anlass": "Suchanfrage 'lüften bei minusgraden' und 'wie lange bei minusgraden lüften' Breakout (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
-   "bis_datum": "2026-12-19",
-   "hook_idee": "Draußen Frost und du lüftest 15 Minuten? Viel zu lang.",
-   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften mit weit geöffnetem Fenster.",
-   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften: So geht's richtig' (verbraucherzentrale.de, Artikel 10426)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
-   "anlass": "'was hilft gegen schimmel an der wand' Breakout, 'schimmel mit essig entfernen' +200 % (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
-   "bis_datum": "2026-12-22",
-   "hook_idee": "Schimmel an der Wand? Nimm bloß keinen Essig.",
-   "faktenkern": "Auf vielen Baustoffen, besonders Kalk, wird Essig neutralisiert und bringt zusätzlich Nährstoffe für Pilze mit; bei großen Flächen (über etwa einen halben Quadratmeter) Fachbetrieb fragen.",
-   "quelle_hinweis": "Umweltbundesamt, Ratgeber 'Schimmel im Haus' (umweltbundesamt.de). Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Heizung beim Stoßlüften abdrehen",
-   "anlass": "'beim lüften heizung aus oder nicht' und 'richtiges heizen und lüften' Breakout (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
-   "bis_datum": "2026-12-23",
-   "hook_idee": "Fenster auf und Heizung läuft weiter? Das kostet.",
-   "faktenkern": "Während des kurzen Stoßlüftens das Thermostat am Heizkörper zudrehen und danach wieder aufdrehen.",
-   "quelle_hinweis": "co2online oder Verbraucherzentrale zum Thermostat beim Lüften prüfen",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Heizlüfter: warum er teuer heizt",
-   "anlass": "'heizlüfter strom' unter den häufigsten Suchen zu Heizlüftern (Index 35 von 100), 'strom heizung' Index 22 bei Heizung (Google Trends DE, 1 Monat, Abruf 12.12.2026)",
-   "bis_datum": "2026-12-24",
-   "hook_idee": "Heizlüfter an, weil es schnell geht? Schau auf den Zähler.",
-   "faktenkern": "Ein Heizlüfter braucht für eine Kilowattstunde Wärme eine Kilowattstunde Strom und ist deshalb meist eine teure Notlösung.",
-   "quelle_hinweis": "verbraucherzentrale-energieberatung.de: Elektrische Direktheizung",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Außenwasserhahn vor Frost absperren und entleeren",
-   "anlass": "'entwässerungsventil wasserleitung' +4.850 % und 'heizband für wasserleitung' +4.250 % (Google Trends DE, 1 Monat, Abruf 12.12.2026); 'wasserrohrbruch' 5.000+ Suchen, +400 % am 5.12.",
-   "bis_datum": "2026-12-18",
-   "hook_idee": "Gartenhahn noch voll Wasser? Beim nächsten Frost kann das Rohr platzen.",
-   "faktenkern": "Vor Frost die Zuleitung zum Außenhahn innen absperren, den Hahn draußen öffnen und das Restwasser ablaufen lassen.",
-   "quelle_hinweis": "Bisher nur Versicherer- und Fachbetrieb-Seiten gefunden; mit Stadtwerken, Wasserversorger oder GDV belegen. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "thema": "Schlafzimmertür zu: nicht mit warmer Wohnungsluft mitheizen",
+   "anlass": "'schimmel trotz lüften und heizen' und 'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
+   "bis_datum": "2026-12-21",
+   "hook_idee": "Schlafzimmertür auf, damit es warm wird? So holst du dir Feuchte an die Wand.",
+   "faktenkern": "Die Tür zu kühleren Schlafzimmern sollte geschlossen bleiben, weil wärmere, feuchtere Luft aus anderen Räumen dort an kalten Flächen kondensiert und Schimmel fördert.",
+   "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur)",
    "herkunft": "firecrawl"
   },
   {
    "thema": "Stromausfall: Kühlschrank zulassen",
-   "anlass": "'stromausfall bernau' 20.000+ Suchen, +1.000 % (Trending Deutschland, 9.12.2026)",
-   "bis_datum": "2026-12-21",
-   "hook_idee": "Strom weg? Der erste Griff zum Kühlschrank ist der Fehler.",
+   "anlass": "'stromausfall bernau' 20.000+ Suchen (9.12.2026), weitere Meldungen zu Karlsruhe (10.12.) und Flensburg (12.12.); Prognose vom 11.12.: stürmische Böen 19. bis 21.12. (Google Trends DE, trending now; wetterprognose-wettervorhersage.de)",
+   "bis_datum": "2026-12-18",
+   "hook_idee": "Strom weg? Der Griff zum Kühlschrank ist der Fehler.",
    "faktenkern": "Bleiben Kühlschrank und Gefrierschrank beim Stromausfall geschlossen, halten sie die Kälte deutlich länger.",
-   "quelle_hinweis": "Verbraucherzentrale oder BBK (Stromausfall), auch BR24 'Stromausfall im Haushalt'; Stundenwerte nur mit Quelle nennen",
+   "quelle_hinweis": "BBK oder Verbraucherzentrale (Stromausfall); Stundenwerte nur mit Quelle nennen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
+   "anlass": "'fruchtsäure gegen schimmel', 'schimmel wand entfernen hausmittel' und 'was hilft gegen schimmel an der wand' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
+   "bis_datum": "2026-12-23",
+   "hook_idee": "Schimmel an der Wand? Nimm bloß keinen Essig.",
+   "faktenkern": "Auf vielen Baustoffen, besonders Kalk, wird Essig neutralisiert und bringt zusätzlich Nährstoffe für Pilze mit; bei Flächen über etwa einem halben Quadratmeter Fachbetrieb fragen.",
+   "quelle_hinweis": "Umweltbundesamt, Ratgeber 'Schimmel im Haus'. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Bad nach dem Duschen: Tür zu, Fenster weit auf",
+   "anlass": "'badezimmer richtig lüften' Breakout, 'bad ohne fenster lüften' +4.100 % (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
+   "bis_datum": "2026-12-24",
+   "hook_idee": "Nach dem Duschen die Badtür auf? Falsche Richtung.",
+   "faktenkern": "Feuchtigkeit nach dem Duschen sollte direkt 5 bis 10 Minuten durch das weit geöffnete Fenster nach draußen, nicht in die Wohnung; Wände und Boden abziehen hilft zusätzlich.",
+   "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (Abschnitt Küche/Bad)",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Heizkörper bleibt kalt: Ventilstift klemmt",
+   "anlass": "'heizung thermostat' Index 43 und 'heizung wird nicht warm' Index 19 bei den Top-Suchen zu Heizung (Google Trends DE, 1 Monat, Abruf 14.12.2026); 'heizung' am 13.12. mit 5.000+ Suchen in Trending Deutschland",
+   "bis_datum": "2026-12-27",
+   "hook_idee": "Thermostat auf 5 und alles bleibt kalt? Oft klemmt nur ein kleiner Stift.",
+   "faktenkern": "Nach längerer Ruhe kann der Ventilstift unter dem Thermostatkopf festsitzen, dann kommt trotz aufgedrehtem Thermostat kein Heizwasser in den Heizkörper.",
+   "quelle_hinweis": "co2online zu kaltem Heizkörper bzw. Thermostatventil. Keine Gewalt anwenden, Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Lüften bei Minusgraden: wie lange reicht",
+   "anlass": "'lüften bei minusgraden' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026); erst bei Frost vorziehen",
+   "bis_datum": "2026-12-28",
+   "hook_idee": "Draußen Frost und du lüftest 15 Minuten? Viel zu lang.",
+   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen wenige Minuten Stoßlüften mit weit geöffnetem Fenster.",
+   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften' oder Umweltbundesamt 'Wie lüfte ich richtig?'; Minutenangabe genau nach Quelle",
    "herkunft": "firecrawl"
   }
  ]
