@@ -393,5 +393,16 @@
   "cover": "covers/s3_36_stromausfall.jpg",
   "name": "Stromausfall: Kühlschrank zulassen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_35_vorspuelen.mp4",
+  "caption": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Wasserhahn verbrauchst du extra Wasser, mit warmem Wasser auch Energie.\nReste abstreifen 🥄 Eco-Programm wählen 🌱 voll beladen 📦\nSpülst du noch vor oder räumst du direkt ein? 👇\nStimme: KI 🎙️\n#spülmaschine #energiesparen #alltagswissen #kurzwissen #küchentipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Spülmaschine: nicht vorspülen",
+  "stil": "text",
+  "cover": "covers/s3_35_vorspuelen.jpg",
+  "name": "Spülmaschine: nicht vorspülen",
+  "hook": "fehler"
  }
 ]
