@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-14T17:36:36.415373Z",
+ "abgerufen": "2026-12-14T21:04:21.058537Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1gkcfmAi__sWQnlEALE"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6_svyUFUmaQ3Yu792By"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Di",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 21,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 2781,
+    "ig_reels_video_view_total_time": 27810
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird",
    "insights": {
-    "views": 46,
-    "reach": 37,
+    "views": 105,
+    "reach": 83,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7001,
-    "ig_reels_video_view_total_time": 266069
+    "ig_reels_avg_watch_time": 5918,
+    "ig_reels_video_view_total_time": 503056
    }
   },
   {
