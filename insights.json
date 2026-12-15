@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-15T07:43:24.936764Z",
+ "abgerufen": "2026-12-15T13:15:25.715035Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 87,
+  "media_count": 88,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aa64_5leT7rJnfSm2W53"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALJ13dIewsaFjkfqR8fJ"
  },
  "reels": [
   {
    "id": "18177202150458176",
    "timestamp": "2026-12-15T07:42:56+0000",
    "permalink": "https://www.instagram.com/reel/Dg9hH_ltJku/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 118,
+    "reach": 93,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7501,
+    "ig_reels_video_view_total_time": 690137
    }
   },
   {
@@ -42,7 +42,7 @@
    "comments_count": 0,
    "caption_anfang": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Di",
    "insights": {
-    "views": 119,
+    "views": 120,
     "reach": 102,
     "likes": 0,
     "comments": 0,
@@ -678,25 +678,6 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 6296,
     "ig_reels_video_view_total_time": 1870092
-   }
-  },
-  {
-   "id": "18079481918769679",
-   "timestamp": "2026-11-27T17:56:23+0000",
-   "permalink": "https://www.instagram.com/reel/DgQRBI1NHrt/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Dein Brot ist nach 2 Tagen hart? 🍞 Schuld ist die Retrograda",
-   "insights": {
-    "views": 122,
-    "reach": 107,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5682,
-    "ig_reels_video_view_total_time": 670559
    }
   }
  ]
