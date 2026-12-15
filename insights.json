@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-15T13:15:25.715035Z",
+ "abgerufen": "2026-12-15T18:43:55.662084Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 88,
+  "media_count": 89,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALJ13dIewsaFjkfqR8fJ"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6KqfufbYzS1cXWzzOWe"
  },
  "reels": [
+  {
+   "id": "18096401873705727",
+   "timestamp": "2026-12-15T18:43:21+0000",
+   "permalink": "https://www.instagram.com/reel/Dg-srzwShEU/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Was",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18177202150458176",
    "timestamp": "2026-12-15T07:42:56+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen",
    "insights": {
-    "views": 118,
-    "reach": 93,
+    "views": 123,
+    "reach": 104,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7501,
-    "ig_reels_video_view_total_time": 690137
+    "ig_reels_avg_watch_time": 7068,
+    "ig_reels_video_view_total_time": 728026
    }
   },
   {
@@ -43,14 +62,14 @@
    "caption_anfang": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Di",
    "insights": {
     "views": 120,
-    "reach": 102,
+    "reach": 103,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4303,
-    "ig_reels_video_view_total_time": 438951
+    "ig_reels_avg_watch_time": 4280,
+    "ig_reels_video_view_total_time": 440921
    }
   },
   {
@@ -659,25 +678,6 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 4603,
     "ig_reels_video_view_total_time": 538656
-   }
-  },
-  {
-   "id": "18039219509854123",
-   "timestamp": "2026-11-28T07:07:44+0000",
-   "permalink": "https://www.instagram.com/reel/DgRrkE8CdSC/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "Schwarz vor Augen beim Aufstehen? 😵 Beim Aufstehen sackt Blu",
-   "insights": {
-    "views": 304,
-    "reach": 277,
-    "likes": 3,
-    "comments": 0,
-    "shares": 2,
-    "saved": 4,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 6296,
-    "ig_reels_video_view_total_time": 1870092
    }
   }
  ]
