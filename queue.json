@@ -415,5 +415,16 @@
   "cover": "covers/s3_37_ventilstift.jpg",
   "name": "Heizkörper bleibt kalt: Ventilstift klemmt",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_29_vorwaesche.mp4",
+  "caption": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie braucht zusätzlich Wasser und Strom.\nTaste aus 🔘 Flecken vorbehandeln 🧼 nur bei starkem Schmutz nutzen 👖 (Pflegeetikett und Geräteanleitung beachten.)\nDrückst du die Taste noch? 👇\nStimme: KI 🎙️\n#vorwäsche #waschmaschine #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Vorwäsche bei der Waschmaschine",
+  "stil": "text",
+  "cover": "covers/s3_29_vorwaesche.jpg",
+  "name": "Vorwäsche bei der Waschmaschine",
+  "hook": "fehler"
  }
 ]
