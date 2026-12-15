@@ -17,7 +17,7 @@
   {
    "zeilen": [
     "Essig hilft meist nicht.",
-    "Er bringt sogar Nährstoffe mit."
+    "Er kann sogar Nährstoffe liefern."
    ],
    "schluesselwoerter": [
     "Nährstoffe"
@@ -43,8 +43,8 @@
   },
   {
    "zeilen": [
-    "Zweitens: Ab einem halben Quadratmeter",
-    "ruf eine Fachfirma."
+    "Zweitens: Bei mehr als einem halben",
+    "Quadratmeter ruf eine Fachfirma."
    ],
    "schluesselwoerter": [
     "Fachfirma."
@@ -85,13 +85,18 @@
   "Weit offenes Fenster mit Luftpfeilen und Uhr",
   "Wand sauber, drei Merksymbole"
  ],
- "caption": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, auf Kalk wird Essig neutralisiert und die Feuchte bleibt.\nUrsache beseitigen 💧 ab einem halben Quadratmeter Fachfirma 🧰 danach stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal Schimmel in der Wohnung? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, auf Kalk wird Essig neutralisiert und die Feuchte bleibt.\nUrsache beseitigen 💧 über einem halben Quadratmeter Fachfirma 🧰 danach stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal Schimmel in der Wohnung? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Ratgeber Schimmel im Haus, Ursachen, Wirkungen, Abhilfe",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/ratgeber_schimmel_im_haus_0.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA-Ratgeber belegt: von Essiglösungen wird abgeraten, Kalk neutralisiert den Essig, organische Nährstoffe können das Pilzwachstum fördern; Ursache (Feuchte) von Fachkraft klären; Stoßlüften 5 bis 10 Minuten bei weit geöffnetem Fenster; kleinflächiger Befall bis etwa 0,5 m² meist ohne Fachfirma, größere Arbeiten durch Firmen. Geändert: „bringt Nährstoffe mit“ zu „kann Nährstoffe liefern“ (Quelle sagt „können fördern“); Fachfirma „ab“ zu „bei mehr als“ einem halben Quadratmeter (Quelle: bis etwa 0,5 m² selbst möglich). Caption entsprechend, Zusatz „Bei Unsicherheit: Fachbetrieb fragen“ ist vorhanden. Zweitquelle (stmb24 Ratgeber) bestätigt Kalk-Neutralisierung, nicht als offizielle Quelle eingetragen.",
+  "geprueft_am": "2026-12-15"
  },
  "erstellt_am": "2026-12-15"
 }

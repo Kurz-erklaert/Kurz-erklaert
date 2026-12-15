@@ -37,10 +37,10 @@
   {
    "zeilen": [
     "Erstens: Rück Möbel",
-    "etwa dreißig Zentimeter weg."
+    "mindestens dreißig Zentimeter weg."
    ],
    "schluesselwoerter": [
-    "dreißig"
+    "mindestens"
    ]
   },
   {
@@ -88,12 +88,21 @@
   "Heizkörper frei, drei Merksymbole"
  ],
  "caption": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die Wärme, das Thermostat kann zu früh abregeln.\nAbstand zum Sofa halten 🛋️ Vorhang oberhalb enden lassen 🪟 Thermostat frei lassen 🌡️\nWas steht bei dir direkt vor dem Heizkörper? 👇\nStimme: KI 🎙️\n#heizkörper #heizen #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Rheinland-Pfalz: 20 Prozent weniger Heizenergie Nr. 3, Rollläden und Heizkörper",
+   "url": "https://www.verbraucherzentrale-rlp.de/20-prozent-weniger-heizenergie-nr3-rolllaeden-heizkoerper-kleinvieh-macht-auch-mist-82597"
+  },
+  {
+   "titel": "Verbraucherzentrale: Heizkosten sparen, Thermostat richtig einstellen und wechseln",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale RLP belegt: Heizkörper nicht hinter Möbeln/Vorhängen verstecken (Wärmestau), Möbelabstand mindestens 30 cm, Vorhänge oberhalb des Heizkörpers enden lassen, Thermostatkopf nicht verdecken (Fühler misst sonst falsch). Geändert: Szene 3 „etwa dreißig“ zu „mindestens dreißig Zentimeter“, weil die Quelle mindestens 30 cm nennt; Schlüsselwort angepasst. Keine unbelegten Prozentzahlen im Text.",
+  "geprueft_am": "2026-12-15"
  },
  "erstellt_am": "2026-12-15"
 }
