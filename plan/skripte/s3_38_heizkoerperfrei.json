@@ -1,0 +1,99 @@
+{
+ "id": "s3_38_heizkoerperfrei",
+ "thema": "Heizkörper nicht zustellen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "So heizt dein Heizkörper",
+    "den Raum besser warm."
+   ],
+   "schluesselwoerter": [
+    "besser"
+   ]
+  },
+  {
+   "zeilen": [
+    "Möbel und Vorhänge",
+    "bremsen ihn aus."
+   ],
+   "schluesselwoerter": [
+    "bremsen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Wärme staut sich dahinter,",
+    "das Thermostat regelt zu früh ab.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "staut",
+    "früh"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Rück Möbel",
+    "etwa dreißig Zentimeter weg."
+   ],
+   "schluesselwoerter": [
+    "dreißig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lass Vorhänge",
+    "oberhalb vom Heizkörper enden."
+   ],
+   "schluesselwoerter": [
+    "oberhalb"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Halte die Oberseite",
+    "und das Thermostat frei."
+   ],
+   "schluesselwoerter": [
+    "frei."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abstand, Vorhang kurz, frei."
+   ],
+   "schluesselwoerter": [
+    "Abstand",
+    "Vorhang",
+    "frei."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abstand",
+  "Vorhang",
+  "frei"
+ ],
+ "bildideen": [
+  "Heizkörper mit warmen Wellen, die den Raum füllen",
+  "Sofa und langer Vorhang verdecken den Heizkörper",
+  "Wärmepfeile stauen sich hinter dem Vorhang, Thermostat dreht ab",
+  "Sofa rückt mit Maßband-Pfeil vom Heizkörper weg",
+  "Vorhang endet sichtbar über dem Heizkörper",
+  "Freie Oberseite und freier Thermostatkopf, Wärme steigt auf",
+  "Heizkörper frei, drei Merksymbole"
+ ],
+ "caption": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die Wärme, das Thermostat kann zu früh abregeln.\nAbstand zum Sofa halten 🛋️ Vorhang oberhalb enden lassen 🪟 Thermostat frei lassen 🌡️\nWas steht bei dir direkt vor dem Heizkörper? 👇\nStimme: KI 🎙️\n#heizkörper #heizen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-15"
+}

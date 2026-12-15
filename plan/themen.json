@@ -255,7 +255,8 @@
   {
    "thema": "Heizkörper hinter Möbeln und Vorhängen",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_38_heizkoerperfrei"
   },
   {
    "thema": "Heizen bei Abwesenheit: absenken statt ganz aus",
@@ -449,7 +450,8 @@
   {
    "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_39_essigschimmel"
   },
   {
    "thema": "Waschmaschine: bei Kochwäsche reichen oft sechzig Grad",
@@ -484,6 +486,36 @@
   },
   {
    "thema": "Trockner: Wäsche nicht übertrocknen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Heizung nachts ganz ausmachen spart am meisten",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Offene Zimmertüren verteilen die Wärme gleichmäßig",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Wäscheständer direkt am Heizkörper: Feuchte im Raum",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Gefrierschrank voll halten spart Strom",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Trockner-Wärmepumpe oder Ablufttrockner im Alltag",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizkörper-Thermostat Stufe drei entspricht etwa 20 Grad",
    "kategorie": "Energie",
    "status": "idee"
   }

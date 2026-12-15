@@ -1,0 +1,97 @@
+{
+ "id": "s3_39_essigschimmel",
+ "thema": "Essig gegen Schimmel an der Wand",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Schimmel an der Wand?",
+    "Nimm bloß keinen Essig."
+   ],
+   "schluesselwoerter": [
+    "Essig."
+   ]
+  },
+  {
+   "zeilen": [
+    "Essig hilft meist nicht.",
+    "Er bringt sogar Nährstoffe mit."
+   ],
+   "schluesselwoerter": [
+    "Nährstoffe"
+   ]
+  },
+  {
+   "zeilen": [
+    "Kalk neutralisiert ihn, die Feuchte bleibt.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Feuchte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Finde die Feuchtigkeit",
+    "und beseitige die Ursache."
+   ],
+   "schluesselwoerter": [
+    "Ursache."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Ab einem halben Quadratmeter",
+    "ruf eine Fachfirma."
+   ],
+   "schluesselwoerter": [
+    "Fachfirma."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lüfte danach regelmäßig,",
+    "kurz und mit weit offenem Fenster."
+   ],
+   "schluesselwoerter": [
+    "kurz"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Ursache, Fachfirma, Stoßlüften."
+   ],
+   "schluesselwoerter": [
+    "Ursache",
+    "Fachfirma",
+    "Stoßlüften."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Ursache",
+  "Fachfirma",
+  "Stoßlüften"
+ ],
+ "bildideen": [
+  "Schimmelfleck an der Wand, Essigflasche mit rotem Kreuz",
+  "Essigflasche, Tropfen mit Nährstoff-Symbolen",
+  "Wand aus Kalk, Essigtropfen verschwindet, Feuchtigkeitstropfen bleiben",
+  "Feuchte Wandecke mit Lupe, Tropfen als Ursache",
+  "Wand mit Flächenraster, halber Quadratmeter markiert, Fachfirma-Symbol",
+  "Weit offenes Fenster mit Luftpfeilen und Uhr",
+  "Wand sauber, drei Merksymbole"
+ ],
+ "caption": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, auf Kalk wird Essig neutralisiert und die Feuchte bleibt.\nUrsache beseitigen 💧 ab einem halben Quadratmeter Fachfirma 🧰 danach stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal Schimmel in der Wohnung? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-15"
+}
