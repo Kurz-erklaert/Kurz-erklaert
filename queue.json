@@ -426,5 +426,16 @@
   "cover": "covers/s3_29_vorwaesche.jpg",
   "name": "Vorwäsche bei der Waschmaschine",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_39_essigschimmel.mp4",
+  "caption": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, auf Kalk wird Essig neutralisiert und die Feuchte bleibt.\nUrsache beseitigen 💧 über einem halben Quadratmeter Fachfirma 🧰 danach stoßlüften 🪟 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal Schimmel in der Wohnung? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Essig gegen Schimmel an der Wand",
+  "stil": "text",
+  "cover": "covers/s3_39_essigschimmel.jpg",
+  "name": "Essig gegen Schimmel an der Wand",
+  "hook": "fehler"
  }
 ]
