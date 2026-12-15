@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-15T18:43:55.662084Z",
+ "abgerufen": "2026-12-15T20:56:18.599188Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6KqfufbYzS1cXWzzOWe"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A8RgWeBLQ_dDDflRxapN"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Was",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 65,
+    "reach": 59,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 2567,
+    "ig_reels_video_view_total_time": 148920
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen",
    "insights": {
-    "views": 123,
-    "reach": 104,
+    "views": 124,
+    "reach": 105,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7068,
-    "ig_reels_video_view_total_time": 728026
+    "ig_reels_avg_watch_time": 7012,
+    "ig_reels_video_view_total_time": 729302
    }
   },
   {
