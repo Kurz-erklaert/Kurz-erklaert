@@ -12,5 +12,6 @@
  "k11_spuelmaschine_hand": "2026-12-11T12:43:02.408220+00:00",
  "k12_heizkoerper_freihalten": "2026-12-12T12:07:17.991792+00:00",
  "k13_heizung_weggehen": "2026-12-13T12:23:11.670076+00:00",
- "k14_luftfeuchte_hygrometer": "2026-12-14T11:50:21.462734+00:00"
+ "k14_luftfeuchte_hygrometer": "2026-12-14T11:50:21.462734+00:00",
+ "k15_waschmaschine_beladung": "2026-12-15T11:33:55.846140+00:00"
 }
