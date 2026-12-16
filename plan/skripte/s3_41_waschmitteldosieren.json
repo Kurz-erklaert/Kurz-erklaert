@@ -1,0 +1,98 @@
+{
+ "id": "s3_41_waschmitteldosieren",
+ "thema": "Waschmittel richtig dosieren",
+ "kategorie": "Haushalt",
+ "variante": "A",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler kostet dich Geld:",
+    "zu viel Waschmittel."
+   ],
+   "schluesselwoerter": [
+    "Geld:",
+    "Waschmittel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zu viel bleibt oft",
+    "als Rückstand in der Wäsche."
+   ],
+   "schluesselwoerter": [
+    "Rückstand"
+   ]
+  },
+  {
+   "zeilen": [
+    "Das kostet extra und belastet das Wasser.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "belastet"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Prüfe, wie hart",
+    "dein Leitungswasser ist."
+   ],
+   "schluesselwoerter": [
+    "hart"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Schau, wie schmutzig",
+    "die Wäsche wirklich ist."
+   ],
+   "schluesselwoerter": [
+    "schmutzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Miss nach Packung",
+    "mit dem Messbecher ab."
+   ],
+   "schluesselwoerter": [
+    "Messbecher"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Härte, Schmutz, abmessen."
+   ],
+   "schluesselwoerter": [
+    "Härte,",
+    "Schmutz,",
+    "abmessen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Härte",
+  "Schmutz",
+  "abmessen"
+ ],
+ "bildideen": [
+  "Waschmittelflasche kippt zu viel, Münzen fallen",
+  "Wäschestück mit weißen Waschmittelresten",
+  "Schaum läuft ab, Tropfen Wasser mit Warnzeichen",
+  "Wasserhahn mit Teststreifen für die Wasserhärte",
+  "Zwei Shirts, eines leicht, eines stark verschmutzt",
+  "Messbecher mit Markierung neben der Waschmittelpackung",
+  "Waschmaschine mit Haken, drei Merksymbole"
+ ],
+ "caption": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht sauberer, es bleiben eher Reste in der Wäsche.\nWasserhärte prüfen 💧 Schmutz einschätzen 👕 nach Packung abmessen 🥄\nMisst du ab oder kippst du nach Gefühl? 👇\nStimme: KI 🎙️\n#waschmittel #wäsche #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-16"
+}

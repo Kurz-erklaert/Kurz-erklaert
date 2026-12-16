@@ -1,0 +1,101 @@
+{
+ "id": "s3_40_aussenwasserhahn",
+ "thema": "Außenwasserhahn vor Frost absperren und entleeren",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "flat",
+ "scenes": [
+  {
+   "zeilen": [
+    "Frost in Sicht?",
+    "So schützt du den Außenhahn."
+   ],
+   "schluesselwoerter": [
+    "Frost",
+    "Außenhahn."
+   ]
+  },
+  {
+   "zeilen": [
+    "Im Rohr steht oft auch",
+    "noch Wasser."
+   ],
+   "schluesselwoerter": [
+    "Wasser."
+   ]
+  },
+  {
+   "zeilen": [
+    "Gefriert es, dehnt es sich aus.",
+    "Das kann die Leitung sprengen.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Leitung",
+    "sprengen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schlauch abnehmen",
+    "und leer laufen lassen."
+   ],
+   "schluesselwoerter": [
+    "Schlauch"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Das Ventil",
+    "im Haus zudrehen."
+   ],
+   "schluesselwoerter": [
+    "Ventil",
+    "zudrehen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Außenhahn aufdrehen",
+    "und über Winter offen lassen."
+   ],
+   "schluesselwoerter": [
+    "offen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Schlauch, absperren, öffnen."
+   ],
+   "schluesselwoerter": [
+    "Schlauch",
+    "absperren",
+    "öffnen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Schlauch",
+  "absperren",
+  "öffnen"
+ ],
+ "bildideen": [
+  "Außenwasserhahn an der Hauswand mit Schneeflocken",
+  "Rohr im Querschnitt mit stehendem Wasser",
+  "Wasser wird zu Eis, Riss im Rohr",
+  "Gartenschlauch abgezogen, Restwasser läuft heraus",
+  "Absperrventil im Keller wird zugedreht",
+  "Offener Außenhahn, letzter Tropfen fällt",
+  "Hauswand mit Hahn, drei Merksymbole"
+ ],
+ "caption": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im Rohr, kann Eis die Leitung sprengen.\nSchlauch ab 🪢 innen absperren 🔧 außen öffnen 🚰 (Entleerventil innen, falls vorhanden, auch öffnen. Bei Unsicherheit: Fachbetrieb fragen.)\nIst dein Außenhahn schon winterfest? 👇\nStimme: KI 🎙️\n#außenwasserhahn #frostschutz #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-16"
+}
