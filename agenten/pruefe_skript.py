@@ -25,7 +25,7 @@ def check(path):
     if not re.fullmatch(r's\d+_\d{2}_[a-z0-9_]+', s['id']):
         err.append('id muss wie s3_01_stichwort aussehen')
     if s['variante'] not in ('A', 'B'): err.append('variante muss A oder B sein')
-    if s['stil'] not in ('flat', '3d'): err.append('stil muss flat oder 3d sein')
+    if s['stil'] not in ('flat', '3d', 'text'): err.append('stil muss flat, 3d oder text sein')
     if s['status'] not in STATUS: err.append('ungültiger status')
     if s['faktencheck'].get('ergebnis', '') not in ERG: err.append('ungültiges faktencheck.ergebnis')
     sc = s['scenes']
