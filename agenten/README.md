@@ -91,3 +91,12 @@ Skript-Autor und Faktenprüfer halten diese Grenzen ein, der Manager bewertet de
 
 ## Firecrawl-Guthaben überwachen
 Der Workflow `firecrawl-guthaben.yml` fragt täglich (06:10 UTC) die verbleibenden Firecrawl-Credits ab und schreibt sie nach `plan/firecrawl_guthaben.json`. Unter 20 Prozent oder unter 200 Credits schlägt der Lauf rot fehl (GitHub meldet das per Mail). Voraussetzung: Secret `FIRECRAWL_API_KEY` (legt der Nutzer an). Agenten: Vor Firecrawl-Abfragen diese Datei lesen; bei status niedrig nur WebSearch nutzen. Jeder Firecrawl-Aufruf nennt seine Kosten im Feld creditsUsed.
+
+## Regelprüfung 16.12.2026 (Nutzer: kleine Queue ist kein Warngrund)
+Bei Vorrat für nur 2 Tage (4 offene Videos, Produktion 3 Mal täglich automatisch) gelten neue Meldegrenzen:
+- Wächter: rot nur bei Queue leer, oder weniger als 2 offen UND Produktionslauf fehlgeschlagen/ausgeblieben; gelb nur bei weniger als 3 offen ohne geprüfte Skripte auf Halde. 2 bis 4 offene Videos bei laufender Produktion sind grün.
+- Manager: keine Produktionsaufforderung mehr (läuft automatisch), kein Vorrat von 10 oder 20; skripte_pro_lauf 2, Halde höchstens 4. stil_test „ruht", solange produziere.py nur Stil text rendert.
+- Skript-Autor (täglich): Saisonthemen mit bis_datum ab 2 Tagen in der Zukunft, nichts schreiben bei 4 oder mehr Skripten auf Halde.
+- Karussell-Autor (täglich statt Mo/Mi/Fr): Vorrat höchstens 2.
+- Analyst: Queue-Größe nur informativ, Meldung nur bei leerer Queue oder fehlenden Reels.
+- Excel-Auswertung auf dem PC ist gestoppt (Workflow-Schritt, Datei und PC-Aufgabe entfallen).
