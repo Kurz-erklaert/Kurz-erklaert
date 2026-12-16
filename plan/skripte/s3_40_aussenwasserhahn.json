@@ -46,8 +46,8 @@
   },
   {
    "zeilen": [
-    "Zweitens: Das Ventil",
-    "im Haus zudrehen."
+    "Zweitens: Im Haus das Ventil",
+    "für den Außenhahn zudrehen."
    ],
    "schluesselwoerter": [
     "Ventil",
@@ -89,13 +89,26 @@
   "Offener Außenhahn, letzter Tropfen fällt",
   "Hauswand mit Hahn, drei Merksymbole"
  ],
- "caption": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im Rohr, kann Eis die Leitung sprengen.\nSchlauch ab 🪢 innen absperren 🔧 außen öffnen 🚰 (Entleerventil innen, falls vorhanden, auch öffnen. Bei Unsicherheit: Fachbetrieb fragen.)\nIst dein Außenhahn schon winterfest? 👇\nStimme: KI 🎙️\n#außenwasserhahn #frostschutz #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im Rohr, kann Eis die Leitung sprengen.\nSchlauch ab 🪢 innen absperren 🔧 außen öffnen 🚰 (Entleerventil innen, falls vorhanden, auch öffnen. Kein eigenes Ventil für außen? Bei Unsicherheit: Fachbetrieb fragen.)\nIst dein Außenhahn schon winterfest? 👇\nStimme: KI 🎙️\n#außenwasserhahn #frostschutz #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Wiener Wasser: Frost",
+   "url": "https://www.wien.gv.at/wienwasser/frost.html"
+  },
+  {
+   "titel": "heimwerker.de: Außenarmaturen auf den Winter vorbereiten",
+   "url": "https://www.heimwerker.de/wasserhahn-im-garten-frostsicher-machen/"
+  },
+  {
+   "titel": "familie.de: Gartenwasserhahn, Schlauch vor dem Winter abnehmen",
+   "url": "https://www.familie.de/familienleben/gartenwasserhahn-wer-den-schlauch-dranlaesst-riskiert-im-fruehjahr-eine-boese-ueberraschung--01M7W7CP7H0Q6D3B7PYVH0WX1W"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Belegt: Leitungen können bei Frost bersten, Leitung absperren und entleeren, Hähne entleerter Leitungen offen lassen (Wiener Wasser); Wasser dehnt sich beim Gefrieren aus und kann Rohre platzen lassen (heimwerker.de); Schlauch abnehmen, erst innen zudrehen, dann außen öffnen (familie.de). Geändert: Szene 4 nennt jetzt das Ventil für den Außenhahn (nicht irgendein Ventil, z. B. Haupthahn); Caption um den Fall ohne eigenes Ventil ergänzt.",
+  "geprueft_am": "2026-12-16"
  },
  "erstellt_am": "2026-12-16"
 }

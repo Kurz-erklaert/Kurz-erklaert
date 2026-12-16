@@ -17,8 +17,8 @@
   },
   {
    "zeilen": [
-    "Zu viel bleibt oft",
-    "als Rückstand in der Wäsche."
+    "Zu viel kann als Rückstand",
+    "in der Wäsche bleiben."
    ],
    "schluesselwoerter": [
     "Rückstand"
@@ -86,13 +86,26 @@
   "Messbecher mit Markierung neben der Waschmittelpackung",
   "Waschmaschine mit Haken, drei Merksymbole"
  ],
- "caption": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht sauberer, es bleiben eher Reste in der Wäsche.\nWasserhärte prüfen 💧 Schmutz einschätzen 👕 nach Packung abmessen 🥄\nMisst du ab oder kippst du nach Gefühl? 👇\nStimme: KI 🎙️\n#waschmittel #wäsche #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht sauberer, es können Reste in der Wäsche bleiben.\nWasserhärte prüfen 💧 Schmutz einschätzen 👕 nach Packung abmessen 🥄\nMisst du ab oder kippst du nach Gefühl? 👇\nStimme: KI 🎙️\n#waschmittel #wäsche #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wäsche waschen, Waschmittel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel"
+  },
+  {
+   "titel": "Verbraucherzentrale: Wäsche waschen, bewährte Waschmittel",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/waesche-waschen-bewaehrte-waschmittel-und-ueberfluessige-produkte-13910"
+  },
+  {
+   "titel": "Stuttgarter Zeitung: Waschmittel richtig dosieren",
+   "url": "https://www.stuttgarter-zeitung.de/wissen/waschmittel-richtig-dosieren-mhsd-78875430.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Belegt: Überdosierung wäscht nicht besser, kostet mehr und belastet Gewässer; nach Wasserhärte, Verschmutzung und Packungsangabe dosieren (Umweltbundesamt); Wäschemenge, Härte, Verschmutzung und Dosierhilfe (Verbraucherzentrale, Ökotest); zu viel Waschmittel hinterlässt Rückstände (Stuttgarter Zeitung). Geändert: Rückstände in Szene 1 und Caption von 'oft/eher' auf 'kann' abgeschwächt.",
+  "geprueft_am": "2026-12-16"
  },
  "erstellt_am": "2026-12-16"
 }
