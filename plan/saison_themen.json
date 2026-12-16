@@ -1,59 +1,59 @@
 {
- "stand": "2026-12-14",
- "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat), Verbraucher- und Behördenquellen, Wetterprognose, abgerufen 14.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Die Schimmel- und Lüften-Themen nicht direkt nacheinander veröffentlichen. Laut Prognose vorerst mild, daher aktuell keine Frost-Themen mit Vorrang.",
+ "stand": "2026-12-16",
+ "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat), Verbraucher- und Behördenquellen, Wetterprognose vom 15.12., abgerufen 16.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Lüften- und Schimmel-Themen nicht direkt nacheinander veröffentlichen. Aktuell Tauwetter: das Frost-Thema 'Lüften bei Minusgraden' erst bei Frost vorziehen.",
  "themen": [
   {
-   "thema": "Schlafzimmertür zu: nicht mit warmer Wohnungsluft mitheizen",
-   "anlass": "'schimmel trotz lüften und heizen' und 'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
-   "bis_datum": "2026-12-21",
-   "hook_idee": "Schlafzimmertür auf, damit es warm wird? So holst du dir Feuchte an die Wand.",
-   "faktenkern": "Die Tür zu kühleren Schlafzimmern sollte geschlossen bleiben, weil wärmere, feuchtere Luft aus anderen Räumen dort an kalten Flächen kondensiert und Schimmel fördert.",
-   "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Stromausfall: Kühlschrank zulassen",
-   "anlass": "'stromausfall bernau' 20.000+ Suchen (9.12.2026), weitere Meldungen zu Karlsruhe (10.12.) und Flensburg (12.12.); Prognose vom 11.12.: stürmische Böen 19. bis 21.12. (Google Trends DE, trending now; wetterprognose-wettervorhersage.de)",
-   "bis_datum": "2026-12-18",
-   "hook_idee": "Strom weg? Der Griff zum Kühlschrank ist der Fehler.",
-   "faktenkern": "Bleiben Kühlschrank und Gefrierschrank beim Stromausfall geschlossen, halten sie die Kälte deutlich länger.",
-   "quelle_hinweis": "BBK oder Verbraucherzentrale (Stromausfall); Stundenwerte nur mit Quelle nennen",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Mythos: Essig hilft gegen Schimmel an der Wand",
-   "anlass": "'fruchtsäure gegen schimmel', 'schimmel wand entfernen hausmittel' und 'was hilft gegen schimmel an der wand' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
+   "thema": "Mythos: Im Winter ist der Balkon ein Kühlschrank",
+   "anlass": "Prognose vom 15.12.2026: mancherorts bis +12 Grad und Tauwetter (wetterprognose-wettervorhersage.de); 'weihnachtstauwetter' 2.000+ Suchen am 14.12.2026 (Google Trends DE); vor den Festtagseinkäufen",
    "bis_datum": "2026-12-23",
-   "hook_idee": "Schimmel an der Wand? Nimm bloß keinen Essig.",
-   "faktenkern": "Auf vielen Baustoffen, besonders Kalk, wird Essig neutralisiert und bringt zusätzlich Nährstoffe für Pilze mit; bei Flächen über etwa einem halben Quadratmeter Fachbetrieb fragen.",
-   "quelle_hinweis": "Umweltbundesamt, Ratgeber 'Schimmel im Haus'. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "hook_idee": "Essen auf den Balkon, weil Winter ist? Nicht bei jedem Wetter.",
+   "faktenkern": "Lebensmittel draußen zu lagern geht nur, solange es dort verlässlich kühl ist (bis rund 7 Grad), schattig und in einer Box; frisches Fleisch und Fisch gehören in den Kühlschrank.",
+   "quelle_hinweis": "Verbraucherzentrale Bayern, 'Kann man Lebensmittel draußen lagern?' (verbraucherzentrale.bayern/faq/kann-man-lebensmittel-draussen-lagern-69251)",
    "herkunft": "firecrawl"
   },
   {
    "thema": "Bad nach dem Duschen: Tür zu, Fenster weit auf",
-   "anlass": "'badezimmer richtig lüften' Breakout, 'bad ohne fenster lüften' +4.100 % (Google Trends DE, 1 Monat, Abruf 14.12.2026)",
-   "bis_datum": "2026-12-24",
+   "anlass": "'badezimmer richtig lüften' Breakout mit Wert 47.600 (Google Trends DE, 1 Monat, Abruf 16.12.2026)",
+   "bis_datum": "2026-12-21",
    "hook_idee": "Nach dem Duschen die Badtür auf? Falsche Richtung.",
-   "faktenkern": "Feuchtigkeit nach dem Duschen sollte direkt 5 bis 10 Minuten durch das weit geöffnete Fenster nach draußen, nicht in die Wohnung; Wände und Boden abziehen hilft zusätzlich.",
+   "faktenkern": "Feuchte nach dem Duschen sollte sofort 5 bis 10 Minuten durch das weit geöffnete Fenster nach draußen, bei geschlossener Badtür, damit sie sich nicht in der Wohnung verteilt.",
    "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (Abschnitt Küche/Bad)",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Heizkörper bleibt kalt: Ventilstift klemmt",
-   "anlass": "'heizung thermostat' Index 43 und 'heizung wird nicht warm' Index 19 bei den Top-Suchen zu Heizung (Google Trends DE, 1 Monat, Abruf 14.12.2026); 'heizung' am 13.12. mit 5.000+ Suchen in Trending Deutschland",
-   "bis_datum": "2026-12-27",
-   "hook_idee": "Thermostat auf 5 und alles bleibt kalt? Oft klemmt nur ein kleiner Stift.",
-   "faktenkern": "Nach längerer Ruhe kann der Ventilstift unter dem Thermostatkopf festsitzen, dann kommt trotz aufgedrehtem Thermostat kein Heizwasser in den Heizkörper.",
-   "quelle_hinweis": "co2online zu kaltem Heizkörper bzw. Thermostatventil. Keine Gewalt anwenden, Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "thema": "Schlafzimmertür zu: nicht mit warmer Wohnungsluft mitheizen",
+   "anlass": "'schimmel trotz lüften und heizen' Breakout (Wert 16.050) und 'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' +3.600 % (Google Trends DE, 1 Monat, Abruf 16.12.2026)",
+   "bis_datum": "2026-12-26",
+   "hook_idee": "Schlafzimmertür auf, damit es warm wird? So holst du dir Feuchte an die Wand.",
+   "faktenkern": "Zwischen unterschiedlich warm beheizten Räumen sollte die Tür zu bleiben, weil warme, feuchte Luft in kühleren Räumen das Schimmelrisiko erhöht.",
+   "quelle_hinweis": "Verbraucherzentrale, 'Heizen und Lüften: So geht's richtig' (verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426)",
    "herkunft": "firecrawl"
   },
   {
+   "thema": "Außenwasserhahn vor dem Frost absperren und entleeren",
+   "anlass": "Prognose vom 15.12.2026: an Heiligabend bis -3 Grad möglich, noch unsicher (wetterprognose-wettervorhersage.de, europäisches Modell); 'polarwirbel' 100.000+ Suchen am 14.12.2026 (Google Trends DE)",
+   "bis_datum": "2026-12-23",
+   "hook_idee": "Außenhahn zugedreht und fertig? Das Wasser steht noch drin.",
+   "faktenkern": "Wird die Zuleitung innen abgesperrt und der Außenhahn geöffnet, läuft das Restwasser ab und kann nicht gefrieren und die Leitung sprengen.",
+   "quelle_hinweis": "Verbraucherzentrale oder Versicherer (Frostschäden an Leitungen); Anleitung z. B. mein-schoener-garten.de. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Plätzchen und Braten: Backofentür zu lassen",
+   "anlass": "Back- und Kochzeit vor Heiligabend (24.12.2026); Kalenderthema ohne eigenes Trendsignal",
+   "bis_datum": "2026-12-24",
+   "hook_idee": "Kurz mal in den Ofen schauen? Das kostet jedes Mal Wärme.",
+   "faktenkern": "Bei jedem Öffnen der Backofentür entweicht Wärme, die der Ofen wieder nachheizen muss; der Blick durchs Fenster reicht meist.",
+   "quelle_hinweis": "Verbraucherzentrale 'Backofen' oder co2online 'Herd und Backofen'",
+   "herkunft": "kalender"
+  },
+  {
    "thema": "Lüften bei Minusgraden: wie lange reicht",
-   "anlass": "'lüften bei minusgraden' Breakout (Google Trends DE, 1 Monat, Abruf 14.12.2026); erst bei Frost vorziehen",
+   "anlass": "'lüften bei minusgraden' Breakout (Wert 108.350) und 'wie lange lüften bei 0 grad' (67.900) (Google Trends DE, 1 Monat, Abruf 16.12.2026); erst bei Frost vorziehen",
    "bis_datum": "2026-12-28",
    "hook_idee": "Draußen Frost und du lüftest 15 Minuten? Viel zu lang.",
-   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen wenige Minuten Stoßlüften mit weit geöffnetem Fenster.",
-   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften' oder Umweltbundesamt 'Wie lüfte ich richtig?'; Minutenangabe genau nach Quelle",
+   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften mit weit geöffnetem Fenster.",
+   "quelle_hinweis": "Verbraucherzentrale, 'Heizen und Lüften: So geht's richtig'",
    "herkunft": "firecrawl"
   }
  ]
