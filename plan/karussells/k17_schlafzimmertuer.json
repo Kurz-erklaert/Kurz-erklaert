@@ -1,0 +1,62 @@
+{
+ "id": "k17_schlafzimmertuer",
+ "thema": "Schlafzimmertür beim Heizen schließen",
+ "kategorie": "Wohnen",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-16",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "Verbraucherzentrale: Heizen und Lüften, so geht's richtig",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Schimmel",
+   "titel": "Schlafzimmer durch offene Tür heizen?",
+   "text": "Das kann Schimmel begünstigen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Tür zu",
+   "text": "Ist das Schlafzimmer kühler, rät das Umweltbundesamt: Tür schließen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Der Grund",
+   "text": "Warme, feuchte Luft kann an kühlen Flächen kondensieren."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Nicht auskühlen lassen",
+   "text": "Heize tagsüber auf mindestens 16 bis 18 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Unterschied klein halten",
+   "text": "Mehr als 5 Grad zwischen Räumen können schnell Schimmel bringen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Morgens lüften",
+   "text": "Nach dem Aufstehen gleich das Fenster weit öffnen."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Tür zu, trotzdem etwas heizen.",
+   "text": "Bei sichtbarem Schimmel oder Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Schlafzimmer durch die offene Tür mitheizen? Das kann Schimmel begünstigen, denn warme Luft bringt Feuchte mit. 🚪\nBesser: Tür zu und trotzdem auf mindestens 16 bis 18 Grad heizen. Speichern für die Heizzeit 🔖\nSchläfst du mit offener oder geschlossener Tür? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#schimmel #schlafzimmer #heizen #alltagswissen #kurzwissen"
+}

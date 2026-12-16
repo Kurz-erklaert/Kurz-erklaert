@@ -1,0 +1,56 @@
+{
+ "id": "k16_balkon_kuehlschrank",
+ "thema": "Balkon als Kühlschrank",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-16",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Bayern: Kann man Lebensmittel draußen lagern?",
+   "url": "https://www.verbraucherzentrale.bayern/faq/kann-man-lebensmittel-draussen-lagern-69251"
+  },
+  {
+   "titel": "Ökotest: Lebensmittel im Winter auf Balkon oder in der Garage lagern",
+   "url": "https://www.oekotest.de/essen-trinken/Kuehlschrank-Balkon-Garage-Wie-kann-ich-Lebensmittel-im-Winter-clever-lagern_16015_1.html"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Balkon",
+   "titel": "Winter? Dann ab auf den Balkon?",
+   "text": "Nicht bei jedem Wetter."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Rund 7 Grad reichen",
+   "text": "Schon das ist laut Verbraucherzentrale Bayern kühl genug."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Box in den Schatten",
+   "text": "So sind Vorräte vor Sonne und Tieren geschützt."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Fleisch und Fisch: rein",
+   "text": "Frisches Fleisch, Geflügel und Fisch gehören besser in den Kühlschrank."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Vorsicht bei Frost",
+   "text": "Salat, Tomaten und Gurken können draußen gefrieren."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Erst aufs Thermometer schauen.",
+   "text": "Rund 7 Grad oder kühler, schattig, in einer Box."
+  }
+ ],
+ "caption": "Balkon als Kühlschrank im Winter? Nur wenn es kühl genug ist: Rund 7 Grad reichen laut Verbraucherzentrale Bayern. 🧊\nStell die Sachen in einer Box in den Schatten. Speichern für den Feiertagseinkauf 🔖\nWas lagerst du im Winter draußen? 👇\nQuellen: Verbraucherzentrale Bayern, Ökotest\n#lebensmittellagern #balkon #energiesparen #alltagswissen #kurzwissen"
+}

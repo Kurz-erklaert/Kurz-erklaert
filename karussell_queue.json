@@ -225,5 +225,36 @@
    "karussell/k15_waschmaschine_beladung/06.jpg"
   ],
   "caption": "Waschmaschine richtig beladen: Halb leer waschen lohnt sich kaum. 🧺 Laut Verbraucherzentrale sind große Maschinen nur voll beladen wirklich sparsam. Die Handprobe zeigt dir, ob die Trommel passt.\nSpeichern für den nächsten Waschtag 🔖\nWie voll lädst du deine Maschine? 👇\nQuellen: Verbraucherzentrale, Ökotest\n#waschmaschine #stromsparen #wäsche #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k16_balkon_kuehlschrank",
+  "name": "Balkon als Kühlschrank",
+  "hook": "mythos",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k16_balkon_kuehlschrank/01.jpg",
+   "karussell/k16_balkon_kuehlschrank/02.jpg",
+   "karussell/k16_balkon_kuehlschrank/03.jpg",
+   "karussell/k16_balkon_kuehlschrank/04.jpg",
+   "karussell/k16_balkon_kuehlschrank/05.jpg",
+   "karussell/k16_balkon_kuehlschrank/06.jpg"
+  ],
+  "caption": "Balkon als Kühlschrank im Winter? Nur wenn es kühl genug ist: Rund 7 Grad reichen laut Verbraucherzentrale Bayern. 🧊\nStell die Sachen in einer Box in den Schatten. Speichern für den Feiertagseinkauf 🔖\nWas lagerst du im Winter draußen? 👇\nQuellen: Verbraucherzentrale Bayern, Ökotest\n#lebensmittellagern #balkon #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k17_schlafzimmertuer",
+  "name": "Schlafzimmertür beim Heizen schließen",
+  "hook": "mythos",
+  "kategorie": "Wohnen",
+  "bilder": [
+   "karussell/k17_schlafzimmertuer/01.jpg",
+   "karussell/k17_schlafzimmertuer/02.jpg",
+   "karussell/k17_schlafzimmertuer/03.jpg",
+   "karussell/k17_schlafzimmertuer/04.jpg",
+   "karussell/k17_schlafzimmertuer/05.jpg",
+   "karussell/k17_schlafzimmertuer/06.jpg",
+   "karussell/k17_schlafzimmertuer/07.jpg"
+  ],
+  "caption": "Schlafzimmer durch die offene Tür mitheizen? Das kann Schimmel begünstigen, denn warme Luft bringt Feuchte mit. 🚪\nBesser: Tür zu und trotzdem auf mindestens 16 bis 18 Grad heizen. Speichern für die Heizzeit 🔖\nSchläfst du mit offener oder geschlossener Tür? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#schimmel #schlafzimmer #heizen #alltagswissen #kurzwissen"
  }
 ]
