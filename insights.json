@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-16T04:32:30.601531Z",
+ "abgerufen": "2026-12-16T07:43:35.820190Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 89,
+  "media_count": 90,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2EFRNbPb7s_WxI7-CAf"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbOVeGqoIGKIj9dtWw3n"
  },
  "reels": [
+  {
+   "id": "18136158199773311",
+   "timestamp": "2026-12-16T07:43:06+0000",
+   "permalink": "https://www.instagram.com/reel/DhAF8Z3B9mM/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18096401873705727",
    "timestamp": "2026-12-15T18:43:21+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Was",
    "insights": {
-    "views": 102,
-    "reach": 97,
+    "views": 105,
+    "reach": 100,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2866,
-    "ig_reels_video_view_total_time": 278057
+    "ig_reels_avg_watch_time": 3108,
+    "ig_reels_video_view_total_time": 310804
    }
   },
   {
@@ -659,25 +678,6 @@
     "total_interactions": 19,
     "ig_reels_avg_watch_time": 7397,
     "ig_reels_video_view_total_time": 7982082
-   }
-  },
-  {
-   "id": "18134292916691427",
-   "timestamp": "2026-11-28T17:32:37+0000",
-   "permalink": "https://www.instagram.com/reel/DgSzEI9hOnh/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "Warum weinst du beim Zwiebelschneiden? 🧅😭 Beim Schneiden set",
-   "insights": {
-    "views": 123,
-    "reach": 109,
-    "likes": 3,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4603,
-    "ig_reels_video_view_total_time": 538656
    }
   }
  ]
