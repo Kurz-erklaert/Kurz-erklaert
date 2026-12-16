@@ -437,5 +437,16 @@
   "cover": "covers/s3_39_essigschimmel.jpg",
   "name": "Essig gegen Schimmel an der Wand",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_38_heizkoerperfrei.mp4",
+  "caption": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die Wärme, das Thermostat kann zu früh abregeln.\nAbstand zum Sofa halten 🛋️ Vorhang oberhalb enden lassen 🪟 Thermostat frei lassen 🌡️\nWas steht bei dir direkt vor dem Heizkörper? 👇\nStimme: KI 🎙️\n#heizkörper #heizen #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Heizkörper nicht zustellen",
+  "stil": "text",
+  "cover": "covers/s3_38_heizkoerperfrei.jpg",
+  "name": "Heizkörper nicht zustellen",
+  "hook": "versprechen"
  }
 ]
