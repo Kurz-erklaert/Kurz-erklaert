@@ -27,6 +27,7 @@ jobs:
         env:
           XI: ${{ secrets.XI }}
           VORRAT: ${{ github.event.inputs.vorrat }}
+          LOOK: real
         run: python3 pipeline/produziere.py
       - name: Ablegen
         run: |
