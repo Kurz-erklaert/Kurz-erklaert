@@ -125,7 +125,7 @@ def frame(d, t, scenes, total, kicker, last, im=None, ill=None):
     d.rounded_rectangle([60, 1750, 60 + max(12, int((W - 120) * min(1, t / total))), 1762], radius=6, fill=ACC)
 
 
-import math, fx
+import math, fx, sfx
 SIZE_IL = 1120
 
 
@@ -252,8 +252,19 @@ def render(sid):
     total = min(total, dur)
     kicker = {'A': 'Fehler?', 'M': 'Mythos?'}.get(s.get('variante'), '')
     od = os.environ.get('OUTDIR', 'videos'); out = f'{od}/{sid}.mp4'; tmp = f'{od}/{sid}_tmp.mp4'
+    last = len(scenes) - 1
+    ev = []
+    for n_, sc_ in enumerate(scenes):
+        if n_: ev += [(sc_['t0'], 'whoosh'), (sc_['t0'] + 0.12, 'pop')]
+        if 3 <= n_ <= 5: ev.append((sc_['t0'] + 0.15, 'ding'))
+        if n_ < len(scenes) - 1:
+            ev += [(x, 'tick') for x in segments(sc_)[1:-1]]
+        else:
+            for w_ in s.get('merksatz_woerter', []):
+                ev.append((next((a for (x, a, b) in sc_['words'] if norm(x) == norm(w_)), sc_['t0'] + 0.8), 'pop'))
+    wav = f'{od}/{sid}_sfx.wav'; sfx.build(wav, total, ev)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-i', f'audio/{sid}.mp3', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                          '-i', f'audio/{sid}.mp3', '-i', wav, '-filter_complex', '[1:a]volume=1.0[v];[2:a]volume=0.4[s];[v][s]amix=inputs=2:duration=first:normalize=0[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
                           '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', tmp], stdin=subprocess.PIPE)
     last = len(scenes) - 1
     ill = auto_illu.get(sid) if auto_illu else None
@@ -267,6 +278,7 @@ def render(sid):
             frame(d, fr / FPS, scenes, total, kicker, last, im, None)
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
+    if os.path.exists(wav): os.remove(wav)
     if p.returncode == 0: os.replace(tmp, out); print(sid, 'ok', round(total, 1), 's')
     else: print(sid, 'FEHLER')
 
