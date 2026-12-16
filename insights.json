@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-16T12:35:03.668292Z",
+ "abgerufen": "2026-12-16T17:55:33.587633Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 91,
+  "media_count": 92,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvmXNpM6XauQf7GzYXa8"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABP5m-z7xgO0UHOYG1AH"
  },
  "reels": [
+  {
+   "id": "18116852321240422",
+   "timestamp": "2026-12-16T17:54:59+0000",
+   "permalink": "https://www.instagram.com/reel/DhBL9pPhsH1/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie brau",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18136158199773311",
    "timestamp": "2026-12-16T07:43:06+0000",
@@ -640,25 +659,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5163,
     "ig_reels_video_view_total_time": 934540
-   }
-  },
-  {
-   "id": "18652336210022762",
-   "timestamp": "2026-11-29T17:31:32+0000",
-   "permalink": "https://www.instagram.com/reel/DgVXxReT_Mq/",
-   "like_count": 5,
-   "comments_count": 0,
-   "caption_anfang": "So wird dein Wasserkocher in zehn Minuten kalkfrei ✨ Der wei",
-   "insights": {
-    "views": 221,
-    "reach": 193,
-    "likes": 5,
-    "comments": 0,
-    "shares": 2,
-    "saved": 1,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 8485,
-    "ig_reels_video_view_total_time": 1705504
    }
   }
  ]
