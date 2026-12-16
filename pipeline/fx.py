@@ -97,3 +97,59 @@ def draw_particles(im, ps, t, col):
 def flash(im, p, col=(255, 255, 255)):
     if p <= 0: return im
     return Image.blend(im, Image.new('RGB', im.size, col), min(1, p))
+
+
+# ---------- Realistischer Look: Licht, Tiefe, Boden, Spiegelung, Filmkorn ----------
+from PIL import ImageFilter
+
+_L = np.array([-0.5, -0.62, 0.6]); _L = _L / np.linalg.norm(_L)
+_Hv = _L + np.array([0, 0, 1.0]); _Hv = _Hv / np.linalg.norm(_Hv)
+
+
+def shade(pic, k=11.0):
+    """Gibt dem flachen Icon Volumen: weiche Kanten, Licht von links oben, Glanzpunkt, Randlicht, Verlauf von oben nach unten."""
+    w = pic.width; sm = 360
+    a = pic.getchannel('A')
+    ah = np.asarray(a.resize((sm, sm), Image.BILINEAR).filter(ImageFilter.GaussianBlur(7)), float) / 255
+    gy, gx = np.gradient(ah)
+    nx, ny, nz = -gx * k * 6, -gy * k * 6, np.ones_like(ah)
+    ln = np.sqrt(nx ** 2 + ny ** 2 + nz ** 2); nx, ny, nz = nx / ln, ny / ln, nz / ln
+    diff = np.clip(nx * _L[0] + ny * _L[1] + nz * _L[2], 0, 1)
+    spec = np.clip(nx * _Hv[0] + ny * _Hv[1] + nz * _Hv[2], 0, 1) ** 28
+    yy = np.linspace(0, 1, sm)[:, None]
+    fac = (0.74 + 0.5 * diff) * (1.12 - 0.26 * yy)
+    up = lambda m: np.asarray(Image.fromarray((np.clip(m, 0, 2) * 127.5).astype('uint8')).resize((w, w), Image.BILINEAR), float) / 127.5
+    f = up(fac)[:, :, None]; sp = up(spec * 1.0)[:, :, None]
+    rgb = np.asarray(pic.convert('RGB'), float)
+    out = np.clip(rgb * f + sp * 120, 0, 255).astype('uint8')
+    res = Image.fromarray(out, 'RGB').convert('RGBA'); res.putalpha(a)
+    return res
+
+
+def floor_and_reflection(im, pic, x, y, bob):
+    """Boden unter dem Objekt: weicher Kontaktschatten und verblassende Spiegelung."""
+    bb = pic.getchannel('A').getbbox()
+    if not bb: return
+    l, t, r, b = bb; cx = x + (l + r) // 2; by = y + b
+    sw = int((r - l) * 1.0); sh = 70
+    shd = Image.new('RGBA', (sw + 120, sh + 80), (0, 0, 0, 0))
+    ImageDraw_ = __import__('PIL.ImageDraw', fromlist=['ImageDraw'])
+    ImageDraw_.Draw(shd).ellipse([60, 40, sw + 60, 40 + sh], fill=(0, 0, 0, int(120 - min(60, bob * 1.5))))
+    shd = shd.filter(ImageFilter.GaussianBlur(22))
+    im.paste(shd, (cx - shd.width // 2, by - 28), shd)
+    crop = pic.crop((l, t, r, b)).transpose(Image.FLIP_TOP_BOTTOM)
+    hh = min(crop.height, 170)
+    crop = crop.crop((0, 0, crop.width, hh))
+    fade = np.tile(np.linspace(0.26, 0, hh)[:, None], (1, crop.width))
+    al = (np.asarray(crop.getchannel('A'), float) * fade).astype('uint8')
+    crop.putalpha(Image.fromarray(al, 'L'))
+    crop = crop.filter(ImageFilter.GaussianBlur(2.5))
+    im.paste(crop, (cx - crop.width // 2, by + 18), crop)
+
+
+def grain(im, t, amp=3):
+    rnd = np.random.RandomState(int(t * 30) % 97)
+    g = rnd.randn(H // 4, W // 4) * amp
+    g = np.asarray(Image.fromarray(np.clip(g + 128, 0, 255).astype('uint8'), 'L').resize((W, H), Image.BILINEAR), float) - 128
+    arr = np.asarray(im, float) + g[:, :, None]
+    return Image.fromarray(np.clip(arr, 0, 255).astype('uint8'), 'RGB')

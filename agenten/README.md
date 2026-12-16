@@ -103,3 +103,6 @@ Bei Vorrat für nur 2 Tage (4 offene Videos, Produktion 3 Mal täglich automatis
 
 ## Neuer Look für Stil `text` (16.12.2026, Nutzer: Videos zu langweilig)
 `pipeline/genvid_text.py` rendert Videos mit Illustration jetzt mit `frame2` und `pipeline/fx.py`: Stimmungs-Hintergrund je Thema (kalt blau, heiß rot, Strom gelb, nass türkis, Essen grün, sonst violett) mit Verlauf, Vignette, Glühen, rotierenden Strahlen und Partikeln; Illustration größer mit Einpoppen, Schweben und Zoom; Unterschnitt (Zoom, Blitz) alle ca. 2,3 s; Bildschütteln und Blitz bei jedem Szenenstart; große Untertitel (höchstens 3 Wörter) mit Konturen und orangem Kasten hinter dem Schlüsselwort; animierter „Fehler?“-Aufkleber, Schritt-Plakette 1 bis 3; Schlusskarte mit drei Merkwort-Chips und „Speichern für später“. Rendern dauert ca. 1 Minute je Video. Mit `OUTDIR=<ordner>` lässt sich in einen anderen Ordner rendern (zum Testen).
+
+### Realistischerer Look (16.12.2026, Vorschau, standardmäßig AUS)
+`LOOK=real python3 pipeline/genvid_text.py <id>` schaltet Licht/Volumen, Boden mit Spiegelung und Filmkorn ein (`fx.shade`, `fx.floor_and_reflection`, `fx.grain`); Rendern ca. 3 Min je Video, CRF 24 gegen große Dateien. Ohne die Variable bleibt der bisherige Look. Produktion (`produktion.yml`) nutzt ihn erst, wenn der Nutzer zustimmt und dort `LOOK: real` gesetzt wird.

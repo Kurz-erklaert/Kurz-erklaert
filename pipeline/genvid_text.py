@@ -126,7 +126,8 @@ def frame(d, t, scenes, total, kicker, last, im=None, ill=None):
 
 
 import math, fx, sfx
-SIZE_IL = 1120
+SIZE_IL = 1000
+REAL = os.environ.get('LOOK') == 'real'
 
 
 def eob(x):
@@ -150,7 +151,7 @@ def frame2(t, sid, s, scenes, total, ill, mood, ps):
     age = t - sc['t0']
     tint = fx.lerp(gcol, ACC, 0.45) if n % 2 == 0 and n else gcol
     im = fx.gradient(top, bot).copy()
-    cx0, cy0 = W // 2, 700
+    cx0, cy0 = W // 2, 690
     # Schütteln beim Szenenstart
     amp = 16 * math.exp(-age * 11) * (1.6 if n == 0 else 1)
     ox, oy = int(amp * math.sin(age * 70)), int(amp * math.cos(age * 55))
@@ -174,9 +175,11 @@ def frame2(t, sid, s, scenes, total, ill, mood, ps):
         pic = ill[n](max(0, t - sc['t0']))
         sz = int(SIZE_IL * zoom); pic = pic.resize((sz, sz), Image.BILINEAR).rotate(wob, resample=Image.BILINEAR, expand=False)
         # weicher Schatten
-        sh = Image.new('RGBA', pic.size, (0, 0, 0, 0)); sh.putalpha(pic.getchannel('A').point(lambda v: int(v * 0.35)))
-        im.paste(sh, (cx0 - sz // 2 + ox + 12, cy0 - sz // 2 + int(bob) + oy + 18), sh)
-        im.paste(pic, (cx0 - sz // 2 + ox, cy0 - sz // 2 + int(bob) + oy), pic)
+        px, py = cx0 - sz // 2 + ox, cy0 - sz // 2 + oy
+        if REAL:      # realistischerer Look (Licht, Schatten, Spiegelung, Filmkorn), per Umgebungsvariable LOOK=real
+            pic = fx.shade(pic)
+            fx.floor_and_reflection(im, pic, px, py, bob)
+        im.paste(pic, (px, py + int(bob)), pic)
         d = ImageDraw.Draw(im)
         if n == 0 and s.get('variante') == 'A':    # Aufkleber
             st = 1 + 0.06 * math.sin(t * 7); lab = 'FEHLER?'; f = font('ExtraBold', int(64 * st))
@@ -243,7 +246,8 @@ def frame2(t, sid, s, scenes, total, ill, mood, ps):
     # Blitz bei Szenen- und Schnittstart
     fa = max(0.0, 1 - age / 0.14) * (0.5 if n else 0.0)
     fb = max(0.0, 1 - sage / 0.10) * 0.18 if si else 0.0
-    return fx.flash(im, max(fa, fb), tint)
+    im = fx.flash(im, max(fa, fb), tint)
+    return fx.grain(im, t) if REAL else im
 
 
 def render(sid):
@@ -264,7 +268,7 @@ def render(sid):
                 ev.append((next((a for (x, a, b) in sc_['words'] if norm(x) == norm(w_)), sc_['t0'] + 0.8), 'pop'))
     wav = f'{od}/{sid}_sfx.wav'; sfx.build(wav, total, ev)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-i', f'audio/{sid}.mp3', '-i', wav, '-filter_complex', '[1:a]volume=1.0[v];[2:a]volume=0.4[s];[v][s]amix=inputs=2:duration=first:normalize=0[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                          '-i', f'audio/{sid}.mp3', '-i', wav, '-filter_complex', '[1:a]volume=1.0[v];[2:a]volume=0.4[s];[v][s]amix=inputs=2:duration=first:normalize=0[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24' if REAL else '20', '-pix_fmt', 'yuv420p',
                           '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', tmp], stdin=subprocess.PIPE)
     last = len(scenes) - 1
     ill = auto_illu.get(sid) if auto_illu else None
