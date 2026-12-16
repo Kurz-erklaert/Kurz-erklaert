@@ -132,11 +132,6 @@ def get(sid):
         a = accent(txt, n)
         if a and n > 0: extra.append(a)
         kws = sc.get('schluesselwoerter') or []
-        if kws and n in (1, 2, 3, 4, 5):
-            extra.append(lambda c, t, w=kws[0].strip('.,:?!'): pill(c, 380, 700, max(240, 38 * len(w) + 90), 78, w, 48, NAVY, ORANGE))
-        if n == 0 and s.get('variante') == 'A':
-            extra.append(lambda c, t: pill(c, 380, 90, 400, 84, 'Fehler?', 54, RED, WHITE))
-        if 3 <= n <= 5:
-            extra.append(lambda c, t, k=n - 2: badge(c, k, t))
+        # Schlüsselwort-Plakette, Fehler-Aufkleber und Schrittzahl zeichnet jetzt genvid_text.frame2 selbst (größer, animiert)
         out.append(sh(lambda c, t, fn=fn, extra=tuple(extra): (fn(c, t), [e(c, t) for e in extra])))
     return out

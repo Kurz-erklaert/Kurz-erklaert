@@ -100,3 +100,6 @@ Bei Vorrat für nur 2 Tage (4 offene Videos, Produktion 3 Mal täglich automatis
 - Karussell-Autor (täglich statt Mo/Mi/Fr): Vorrat höchstens 2.
 - Analyst: Queue-Größe nur informativ, Meldung nur bei leerer Queue oder fehlenden Reels.
 - Excel-Auswertung auf dem PC ist gestoppt (Workflow-Schritt, Datei und PC-Aufgabe entfallen).
+
+## Neuer Look für Stil `text` (16.12.2026, Nutzer: Videos zu langweilig)
+`pipeline/genvid_text.py` rendert Videos mit Illustration jetzt mit `frame2` und `pipeline/fx.py`: Stimmungs-Hintergrund je Thema (kalt blau, heiß rot, Strom gelb, nass türkis, Essen grün, sonst violett) mit Verlauf, Vignette, Glühen, rotierenden Strahlen und Partikeln; Illustration größer mit Einpoppen, Schweben und Zoom; Unterschnitt (Zoom, Blitz) alle ca. 2,3 s; Bildschütteln und Blitz bei jedem Szenenstart; große Untertitel (höchstens 3 Wörter) mit Konturen und orangem Kasten hinter dem Schlüsselwort; animierter „Fehler?“-Aufkleber, Schritt-Plakette 1 bis 3; Schlusskarte mit drei Merkwort-Chips und „Speichern für später“. Rendern dauert ca. 1 Minute je Video. Mit `OUTDIR=<ordner>` lässt sich in einen anderen Ordner rendern (zum Testen).

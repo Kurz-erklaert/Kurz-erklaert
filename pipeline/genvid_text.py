@@ -125,19 +125,146 @@ def frame(d, t, scenes, total, kicker, last, im=None, ill=None):
     d.rounded_rectangle([60, 1750, 60 + max(12, int((W - 120) * min(1, t / total))), 1762], radius=6, fill=ACC)
 
 
+import math, fx
+SIZE_IL = 1120
+
+
+def eob(x):
+    x = max(0.0, min(1.0, x)); c1 = 1.70158; c3 = c1 + 1
+    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+
+
+def stext(d, xy, txt, f, fill, anchor='ls', sw=9):
+    d.text(xy, txt, font=f, fill=fill, anchor=anchor, stroke_width=sw, stroke_fill=(0, 0, 0))
+
+
+def segments(sc):
+    """Teilt eine Szene alle ~2,3 s in Unterschnitte (neuer Zoom/Blitz), damit alle 2 bis 3 s etwas passiert."""
+    a, b = sc['t0'], sc['t1']; n = max(1, round((b - a) / 2.3)); step = (b - a) / n
+    return [a + i * step for i in range(n)] + [b]
+
+
+def frame2(t, sid, s, scenes, total, ill, mood, ps):
+    top, bot, gcol = fx.MOODS[mood]
+    n = max(i for i, sc in enumerate(scenes) if t >= sc['t0']); sc = scenes[n]; last = len(scenes) - 1
+    age = t - sc['t0']
+    tint = fx.lerp(gcol, ACC, 0.45) if n % 2 == 0 and n else gcol
+    im = fx.gradient(top, bot).copy()
+    cx0, cy0 = W // 2, 700
+    # Schütteln beim Szenenstart
+    amp = 16 * math.exp(-age * 11) * (1.6 if n == 0 else 1)
+    ox, oy = int(amp * math.sin(age * 70)), int(amp * math.cos(age * 55))
+    g = fx.glow(tint); gs = int(1100 * (1 + 0.05 * math.sin(t * 2.2)))
+    gi = g.resize((gs, gs), Image.BILINEAR); im.paste(gi, (cx0 - gs // 2 + ox, cy0 - gs // 2 + oy), gi)
+    rr = fx.rays(tint).rotate(t * 7, resample=Image.BILINEAR)
+    im.paste(rr, (cx0 - 750 + ox, cy0 - 750 + oy), rr)
+    fx.draw_particles(im, ps, t, tint)
+    d = ImageDraw.Draw(im)
+    # Kopf
+    tw = d.textlength('Kurz erklärt: Alltag', font=font('SemiBold', 34))
+    d.rounded_rectangle([60, 150, 60 + tw + 60, 222], radius=36, fill=(0, 0, 0, 0) if False else (20, 24, 40))
+    d.text((90, 186), 'Kurz erklärt: Alltag', font=font('SemiBold', 34), fill=FG, anchor='lm')
+    # Schnitte im Szeneninneren
+    seg = segments(sc); si = max(i for i in range(len(seg) - 1) if t >= seg[i]); sage = t - seg[si]
+    if n < last and ill:
+        pop = eob(min(1, sage / 0.35)); big = 1.0 if si == 0 else 0.0
+        zoom = (0.55 + 0.45 * pop) * (1.0 + 0.10 * min(1, (t - seg[si]) / 2.3)) * (1.0 + (0.08 if si % 2 else 0.0))
+        wob = math.sin(t * 1.7) * 2.2 + (5 if si % 2 else -5) * (1 - min(1, sage / 0.4))
+        bob = math.sin(t * 2.4) * 14
+        pic = ill[n](max(0, t - sc['t0']))
+        sz = int(SIZE_IL * zoom); pic = pic.resize((sz, sz), Image.BILINEAR).rotate(wob, resample=Image.BILINEAR, expand=False)
+        # weicher Schatten
+        sh = Image.new('RGBA', pic.size, (0, 0, 0, 0)); sh.putalpha(pic.getchannel('A').point(lambda v: int(v * 0.35)))
+        im.paste(sh, (cx0 - sz // 2 + ox + 12, cy0 - sz // 2 + int(bob) + oy + 18), sh)
+        im.paste(pic, (cx0 - sz // 2 + ox, cy0 - sz // 2 + int(bob) + oy), pic)
+        d = ImageDraw.Draw(im)
+        if n == 0 and s.get('variante') == 'A':    # Aufkleber
+            st = 1 + 0.06 * math.sin(t * 7); lab = 'FEHLER?'; f = font('ExtraBold', int(64 * st))
+            w2 = d.textlength(lab, font=f) + 80
+            st_im = Image.new('RGBA', (int(w2) + 20, 130), (0, 0, 0, 0)); sd = ImageDraw.Draw(st_im)
+            sd.rounded_rectangle([10, 10, w2 + 10, 120], radius=30, fill=(222, 50, 44), outline=(255, 255, 255), width=6)
+            sd.text((w2 / 2 + 10, 66), lab, font=f, fill=(255, 255, 255), anchor='mm')
+            st_im = st_im.rotate(-7, resample=Image.BILINEAR, expand=True)
+            sc_in = eob(min(1, age / 0.4)); sw_ = max(1, int(st_im.width * sc_in)); sh_ = max(1, int(st_im.height * sc_in))
+            st_im = st_im.resize((sw_, sh_), Image.BILINEAR)
+            im.paste(st_im, (110, 250), st_im); d = ImageDraw.Draw(im)
+        if 3 <= n <= 5:      # Schritt-Plakette
+            p2 = eob(min(1, age / 0.35)); r = int(78 * p2)
+            if r > 0:
+                cx, cy = 150, 390
+                d.ellipse([cx - r - 8, cy - r - 8, cx + r + 8, cy + r + 8], fill=(255, 255, 255))
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ACC)
+                d.text((cx, cy + 4), str(n - 2), font=font('ExtraBold', int(100 * p2)), fill=BG, anchor='mm')
+                stext(d, (cx + 112, cy + 4), 'von 3', font('ExtraBold', 44), FG, 'lm', 6)
+    # Text im Takt der Stimme
+    if n < last:
+        ws = sc['words']; groups = []; cur = []
+        for i, w in enumerate(ws):
+            if cur and (len(cur) >= 3 or sum(len(ws[j][0]) for j in cur) + len(w[0]) > 18): groups.append(cur); cur = []
+            cur.append(i)
+            if w[0][-1] in '.:,?!': groups.append(cur); cur = []
+        if cur: groups.append(cur)
+        act = [gg for gg in groups if ws[gg[0]][1] <= t + 0.02] or [groups[0]]
+        gg = act[-1]; words = [ws[i][0] for i in gg]
+        a2 = t - ws[gg[0]][1]; pp = eob(min(1, max(0, a2) / 0.22)); scale = 0.78 + 0.22 * pp
+        size = int(150 * scale)
+        while sum(d.textlength(w + ' ', font=font('ExtraBold', size)) for w in words) > 980 and size > 60: size -= 4
+        f = font('ExtraBold', size); spw = d.textlength(' ', font=f)
+        tw = sum(d.textlength(w, font=f) for w in words) + spw * (len(words) - 1)
+        x = (W - tw) / 2 + ox; yb = 1380 + oy
+        for w in words:
+            ww = d.textlength(w, font=f)
+            if norm(w) in sc['key']:
+                d.rounded_rectangle([x - 18, yb - size * 0.86, x + ww + 18, yb + size * 0.2], radius=26, fill=ACC)
+                d.text((x, yb), w, font=f, fill=BG, anchor='ls')
+            else:
+                stext(d, (x, yb), w, f, (255, 255, 255), 'ls', int(size * 0.07))
+            x += ww + spw
+    else:   # Merksatz: drei Schlagwörter als Chips
+        words = s.get('merksatz_woerter', [])
+        stext(d, (W // 2 + ox, 330 + oy), 'Merk dir:', font('ExtraBold', 110), (255, 255, 255), 'mm', 10)
+        times = []
+        for w in words:
+            tt = next((a for (x, a, b) in sc['words'] if norm(x) == norm(w)), sc['t0'] + 0.6 + 0.5 * len(times)); times.append(tt)
+        y = 520
+        for w, tt in zip(words, times):
+            if t < tt - 0.05: y += 270; continue
+            p3 = eob(min(1, (t - tt + 0.05) / 0.3)); f = font('ExtraBold', 96)
+            ww = d.textlength(w.strip('.,'), font=f) + 110; hh = int(190 * p3)
+            cyy = y + 95 + oy
+            d.rounded_rectangle([W / 2 - ww / 2 * p3, cyy - hh / 2, W / 2 + ww / 2 * p3, cyy + hh / 2], radius=50, fill=ACC, outline=(255, 255, 255), width=6)
+            if p3 > 0.6: d.text((W / 2, cyy + 4), w.strip('.,'), font=f, fill=BG, anchor='mm')
+            y += 270
+        pulse = 1 + 0.05 * math.sin(t * 6)
+        stext(d, (W // 2, 1500), 'Speichern für später', font('ExtraBold', int(70 * pulse)), (255, 255, 255), 'mm', 7)
+    # Fortschritt
+    d.rounded_rectangle([60, 1750, W - 60, 1768], radius=9, fill=(20, 24, 40))
+    d.rounded_rectangle([60, 1750, 60 + max(14, int((W - 120) * min(1, t / total))), 1768], radius=9, fill=ACC)
+    # Blitz bei Szenen- und Schnittstart
+    fa = max(0.0, 1 - age / 0.14) * (0.5 if n else 0.0)
+    fb = max(0.0, 1 - sage / 0.10) * 0.18 if si else 0.0
+    return fx.flash(im, max(fa, fb), tint)
+
+
 def render(sid):
     s, scenes, total = load(sid)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/{sid}.mp3'], capture_output=True, text=True).stdout)
     total = min(total, dur)
     kicker = {'A': 'Fehler?', 'M': 'Mythos?'}.get(s.get('variante'), '')
-    out = f'videos/{sid}.mp4'; tmp = f'videos/{sid}_tmp.mp4'
+    od = os.environ.get('OUTDIR', 'videos'); out = f'{od}/{sid}.mp4'; tmp = f'{od}/{sid}_tmp.mp4'
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-i', f'audio/{sid}.mp3', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
                           '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', tmp], stdin=subprocess.PIPE)
     last = len(scenes) - 1
+    ill = auto_illu.get(sid) if auto_illu else None
+    mood = fx.mood_for(s.get('thema', '') + ' ' + ' '.join(' '.join(x['zeilen']) for x in s['scenes'][:3]))
+    ps = fx.particles(sid)
     for fr in range(int(total * FPS)):
-        im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-        frame(d, fr / FPS, scenes, total, kicker, last, im, auto_illu.get(sid) if auto_illu else None)
+        if ill:
+            im = frame2(fr / FPS, sid, s, scenes, total, ill, mood, ps)
+        else:
+            im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
+            frame(d, fr / FPS, scenes, total, kicker, last, im, None)
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
     if p.returncode == 0: os.replace(tmp, out); print(sid, 'ok', round(total, 1), 's')
