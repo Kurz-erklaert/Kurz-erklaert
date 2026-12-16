@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-16T07:43:35.820190Z",
+ "abgerufen": "2026-12-16T12:35:03.668292Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 90,
+  "media_count": 91,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbOVeGqoIGKIj9dtWw3n"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvmXNpM6XauQf7GzYXa8"
  },
  "reels": [
   {
    "id": "18136158199773311",
    "timestamp": "2026-12-16T07:43:06+0000",
    "permalink": "https://www.instagram.com/reel/DhAF8Z3B9mM/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 134,
+    "reach": 116,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "saved": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7870,
+    "ig_reels_video_view_total_time": 912922
    }
   },
   {
@@ -49,8 +49,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3108,
-    "ig_reels_video_view_total_time": 310804
+    "ig_reels_avg_watch_time": 3094,
+    "ig_reels_video_view_total_time": 312507
    }
   },
   {
@@ -87,27 +87,27 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4280,
-    "ig_reels_video_view_total_time": 440921
+    "ig_reels_avg_watch_time": 4244,
+    "ig_reels_video_view_total_time": 441438
    }
   },
   {
    "id": "17912739549329558",
    "timestamp": "2026-12-14T07:43:06+0000",
    "permalink": "https://www.instagram.com/reel/Dg68WHCRpoD/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird",
    "insights": {
     "views": 129,
-    "reach": 104,
-    "likes": 0,
+    "reach": 105,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6619,
-    "ig_reels_video_view_total_time": 701669
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6695,
+    "ig_reels_video_view_total_time": 716462
    }
   },
   {
@@ -659,25 +659,6 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 8485,
     "ig_reels_video_view_total_time": 1705504
-   }
-  },
-  {
-   "id": "18125002262330523",
-   "timestamp": "2026-11-29T07:05:15+0000",
-   "permalink": "https://www.instagram.com/reel/DgUQFtkhLHT/",
-   "like_count": 12,
-   "comments_count": 0,
-   "caption_anfang": "So wird deine kalte Heizung wieder richtig warm 🔥 Meistens s",
-   "insights": {
-    "views": 1215,
-    "reach": 1073,
-    "likes": 12,
-    "comments": 0,
-    "shares": 3,
-    "saved": 4,
-    "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7397,
-    "ig_reels_video_view_total_time": 7982082
    }
   }
  ]
