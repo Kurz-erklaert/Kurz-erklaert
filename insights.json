@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-17T04:32:08.338562Z",
+ "abgerufen": "2026-12-17T07:43:12.905126Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 27,
-  "media_count": 92,
+  "followers_count": 28,
+  "media_count": 93,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVigQau04fYNxDTLQoXM"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5WqFjR9MWr1twmeo1zQ"
  },
  "reels": [
+  {
+   "id": "18121456874015108",
+   "timestamp": "2026-12-17T07:42:41+0000",
+   "permalink": "https://www.instagram.com/reel/DhCqr3vhfu7/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18116852321240422",
    "timestamp": "2026-12-16T17:54:59+0000",
@@ -24,14 +43,14 @@
    "caption_anfang": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie brau",
    "insights": {
     "views": 110,
-    "reach": 97,
+    "reach": 101,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3884,
-    "ig_reels_video_view_total_time": 380689
+    "ig_reels_avg_watch_time": 3853,
+    "ig_reels_video_view_total_time": 393040
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5080,
     "ig_reels_video_view_total_time": 624943
-   }
-  },
-  {
-   "id": "18145091509614325",
-   "timestamp": "2026-11-30T07:32:03+0000",
-   "permalink": "https://www.instagram.com/reel/DgW39LkhPC5/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Deine Waschmaschine riecht muffig? 🧺 Feuchtigkeit + Waschmit",
-   "insights": {
-    "views": 190,
-    "reach": 171,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5163,
-    "ig_reels_video_view_total_time": 934540
    }
   }
  ]
