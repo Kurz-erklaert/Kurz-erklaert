@@ -448,5 +448,49 @@
   "cover": "covers/s3_38_heizkoerperfrei.jpg",
   "name": "Heizkörper nicht zustellen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_42_badlueften.mp4",
+  "caption": "Bad nach dem Duschen richtig lüften 🚿 Zieht die feuchte Luft in kühle Räume, kann dort Schimmel entstehen.\nBadtür zu 🚪 Fenster ganz auf 🪟 Wasser abziehen 💧 (Bad ohne Fenster? Lüfter laufen lassen.)\nMachst du die Badtür nach dem Duschen auf oder zu? 👇\nStimme: KI 🎙️\n#badezimmer #lüften #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Bad nach dem Duschen richtig lüften",
+  "stil": "text",
+  "cover": "covers/s3_42_badlueften.jpg",
+  "name": "Bad nach dem Duschen richtig lüften",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_41_waschmitteldosieren.mp4",
+  "caption": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht sauberer, es können Reste in der Wäsche bleiben.\nWasserhärte prüfen 💧 Schmutz einschätzen 👕 nach Packung abmessen 🥄\nMisst du ab oder kippst du nach Gefühl? 👇\nStimme: KI 🎙️\n#waschmittel #wäsche #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Waschmittel richtig dosieren",
+  "stil": "text",
+  "cover": "covers/s3_41_waschmitteldosieren.jpg",
+  "name": "Waschmittel richtig dosieren",
+  "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_40_aussenwasserhahn.mp4",
+  "caption": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im Rohr, kann Eis die Leitung sprengen.\nSchlauch ab 🪢 innen absperren 🔧 außen öffnen 🚰 (Entleerventil innen, falls vorhanden, auch öffnen. Kein eigenes Ventil für außen? Bei Unsicherheit: Fachbetrieb fragen.)\nIst dein Außenhahn schon winterfest? 👇\nStimme: KI 🎙️\n#außenwasserhahn #frostschutz #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Außenwasserhahn vor Frost absperren und entleeren",
+  "stil": "text",
+  "cover": "covers/s3_40_aussenwasserhahn.jpg",
+  "name": "Außenwasserhahn vor Frost absperren und entleeren",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_26_kuehlschranktemperatur.mp4",
+  "caption": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet unnötig Strom, meist reichen sieben Grad.\nThermometer ins Glas 🥛 einen Tag warten 🕗 Regler anpassen 🎛️ (Fleisch und Fisch brauchen es kälter: ganz unten hinten lagern, Packung beachten.)\nAuf welcher Stufe steht deiner? 👇\nStimme: KI 🎙️\n#kühlschrank #stromsparen #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Kühlschrank Temperatur richtig einstellen",
+  "stil": "text",
+  "cover": "covers/s3_26_kuehlschranktemperatur.jpg",
+  "name": "Kühlschrank Temperatur richtig einstellen",
+  "hook": "versprechen"
  }
 ]
