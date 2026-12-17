@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T17:58:49.409484Z",
+ "abgerufen": "2026-12-17T20:24:19.142281Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aok25M6dnk03SfTaGEEi"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AU4zKWO7QoJwzpLWrTrU"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die W",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 33,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 3322,
+    "ig_reels_video_view_total_time": 93043
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
    "insights": {
-    "views": 144,
-    "reach": 131,
+    "views": 146,
+    "reach": 133,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6760,
-    "ig_reels_video_view_total_time": 878830
+    "ig_reels_avg_watch_time": 6677,
+    "ig_reels_video_view_total_time": 881481
    }
   },
   {
