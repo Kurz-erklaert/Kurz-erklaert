@@ -57,3 +57,5 @@ for sid in ids:
     fertig.append(sid)
 json.dump(q, open('queue.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('produziert:', fertig)
+if ids and not fertig:
+    print('FEHLER: Bedarf vorhanden, aber nichts produziert'); sys.exit(1)
