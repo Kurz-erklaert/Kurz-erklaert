@@ -92,12 +92,25 @@
   "Trockenes Bad mit Tür, Fenster und Abzieher"
  ],
  "caption": "Bad nach dem Duschen richtig lüften 🚿 Zieht die feuchte Luft in kühle Räume, kann dort Schimmel entstehen.\nBadtür zu 🚪 Fenster ganz auf 🪟 Wasser abziehen 💧 (Bad ohne Fenster? Lüfter laufen lassen.)\nMachst du die Badtür nach dem Duschen auf oder zu? 👇\nStimme: KI 🎙️\n#badezimmer #lüften #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig? Tipps und Tricks",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtig lüften, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
+  },
+  {
+   "titel": "Verbraucherzentrale Hamburg: Schimmel in der Wohnung, wie vorbeugen und entfernen",
+   "url": "https://www.vzhh.de/themen/bauen-immobilien-energie/feuchtigkeit-schimmel/schimmel-der-wohnung-wie-vorbeugen-entfernen"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA (Richtig lüften): Feuchtespitzen nach dem Duschen sofort durch weit geöffnetes Fenster (5 bis 10 Minuten) abführen, dabei Badtür schließen, Türen zu kühleren Räumen zu halten; Wasser von Wänden abwischen, Fensterabzieher empfohlen; Abluftventilator als technische Lösung im Bad. Verbraucherzentrale Hamburg: Fliesen nach dem Duschen abziehen, feuchte Luft nicht in kühlere Räume lassen (Schimmel). Texte unverändert.",
+  "geprueft_am": "2026-12-17"
  },
  "erstellt_am": "2026-12-17"
 }
