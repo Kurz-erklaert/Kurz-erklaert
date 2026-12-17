@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-17T12:29:05.825952Z",
+ "abgerufen": "2026-12-17T17:58:49.409484Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 94,
+  "media_count": 95,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ATPNd_uvZKS3sfn0zJ0y"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aok25M6dnk03SfTaGEEi"
  },
  "reels": [
+  {
+   "id": "17984588421137096",
+   "timestamp": "2026-12-17T17:58:16+0000",
+   "permalink": "https://www.instagram.com/reel/DhDxIjBhwQs/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die W",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18121456874015108",
    "timestamp": "2026-12-17T07:42:41+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
    "insights": {
-    "views": 134,
-    "reach": 122,
+    "views": 144,
+    "reach": 131,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6761,
-    "ig_reels_video_view_total_time": 818136
+    "ig_reels_avg_watch_time": 6760,
+    "ig_reels_video_view_total_time": 878830
    }
   },
   {
@@ -621,25 +640,6 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 6849,
     "ig_reels_video_view_total_time": 911038
-   }
-  },
-  {
-   "id": "18122474008952063",
-   "timestamp": "2026-12-01T08:10:44+0000",
-   "permalink": "https://www.instagram.com/reel/DgZhLcUon6t/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Fernseher aus und trotzdem Stromverbrauch? 🔌 Im Standby zieh",
-   "insights": {
-    "views": 122,
-    "reach": 110,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5053,
-    "ig_reels_video_view_total_time": 576125
    }
   }
  ]
