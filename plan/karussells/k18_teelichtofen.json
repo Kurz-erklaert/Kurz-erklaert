@@ -1,0 +1,66 @@
+{
+ "id": "k18_teelichtofen",
+ "thema": "Teelichtofen als Heizung",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-17",
+ "quellen": [
+  {
+   "titel": "Energie- und Umweltagentur NÖ (enu): Teelichtofen als Heizung ungeeignet",
+   "url": "https://www.wir-leben-nachhaltig.at/teelichtofen-als-heizung-ungeeignet/"
+  },
+  {
+   "titel": "Feuerwehr Euskirchen: Gefahr von Teelichtöfen",
+   "url": "https://www.feuerwehr-euskirchen.de/de/aktuelles/details/gefahr-von-teelichtoefen"
+  },
+  {
+   "titel": "GEV Versicherung: Teelichtöfen",
+   "url": "https://www.gev-versicherung.de/ratgeber/teelichtofen-diy-trend-heizt-feuergefahr-an/"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Mythos-Check",
+   "titel": "Teelichtofen als Heizung? Geht nicht auf",
+   "text": "Wenig Wärme, aber echte Brandgefahr."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Ein Teelicht: nur 30 bis 40 Watt",
+   "text": "Und es brennt nur wenige Stunden. Viele Kerzen sind laut der Umweltagentur enu keine Alternative zur Heizung."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Ein Haus braucht weit mehr",
+   "text": "Laut enu sind es beim Einfamilienhaus je nach Alter und Zustand 60 bis 180 Watt pro Quadratmeter."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Wachsbrand in Sekunden",
+   "text": "Unter dem Topf staut sich die Hitze. Laut Feuerwehr Euskirchen kann sich dann in Sekunden eine meterhohe Flamme bilden."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Nie mit Wasser löschen",
+   "text": "Ein Wachsbrand ist wie ein Fettbrand zu behandeln: Löschdecke oder Fettbrandlöscher. Gerät das Feuer außer Kontrolle, ruf die 112."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Auch die Raumluft leidet",
+   "text": "Verbrennen viele Kerzen, entstehen laut einem von der enu zitierten Experten Feinstaub, Stickoxide und Kohlendioxid."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Lass den Teelichtofen aus",
+   "text": "Die Feuerwehr Euskirchen rät ganz davon ab. Bei Fragen zum sparsamen Heizen: Fachbetrieb oder Energieberatung fragen."
+  }
+ ],
+ "caption": "Teelichtofen statt Heizung? Ein Teelicht hat nur 30 bis 40 Watt, dafür droht ein Wachsbrand. 🕯️\nUnter dem Tontopf staut sich die Hitze. Löschen darfst du so einen Brand nie mit Wasser.\nSpeichern und an alle schicken, die so heizen wollen 🔖\nHast du so einen Ofen schon mal gesehen? 👇\nQuellen: enu, Feuerwehr Euskirchen, GEV Versicherung\n#teelichtofen #heizen #brandschutz #alltagswissen #kurzwissen"
+}
