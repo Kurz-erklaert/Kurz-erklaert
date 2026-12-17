@@ -1,0 +1,103 @@
+{
+ "id": "s3_42_badlueften",
+ "thema": "Bad nach dem Duschen richtig lüften",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So kommt der Duschdampf",
+    "schnell aus deinem Bad."
+   ],
+   "schluesselwoerter": [
+    "Duschdampf",
+    "schnell"
+   ]
+  },
+  {
+   "zeilen": [
+    "Beim Duschen wird die Luft",
+    "richtig feucht."
+   ],
+   "schluesselwoerter": [
+    "feucht."
+   ]
+  },
+  {
+   "zeilen": [
+    "Offene Tür? Dann zieht sie in kühle Räume.",
+    "Dort droht Schimmel.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "kühle",
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lass die Badtür",
+    "dabei zu."
+   ],
+   "schluesselwoerter": [
+    "Badtür",
+    "zu."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Öffne das Fenster",
+    "für ein paar Minuten ganz."
+   ],
+   "schluesselwoerter": [
+    "Fenster",
+    "ganz."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Zieh Glas",
+    "und Fliesen ab."
+   ],
+   "schluesselwoerter": [
+    "Glas",
+    "Fliesen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Tür zu, Fenster auf, abziehen."
+   ],
+   "schluesselwoerter": [
+    "Tür",
+    "Fenster",
+    "abziehen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Tür",
+  "Fenster",
+  "abziehen"
+ ],
+ "bildideen": [
+  "Duschkopf mit Dampfwolke, die zum Fenster zieht",
+  "Beschlagenes Bad mit Feuchte-Anzeige",
+  "Offene Badtür, Dampf zieht an eine kalte Wand",
+  "Badtür wird geschlossen",
+  "Fenster ganz offen mit kurzer Uhr",
+  "Abzieher an Duschwand und Fliesen",
+  "Trockenes Bad mit Tür, Fenster und Abzieher"
+ ],
+ "caption": "Bad nach dem Duschen richtig lüften 🚿 Zieht die feuchte Luft in kühle Räume, kann dort Schimmel entstehen.\nBadtür zu 🚪 Fenster ganz auf 🪟 Wasser abziehen 💧 (Bad ohne Fenster? Lüfter laufen lassen.)\nMachst du die Badtür nach dem Duschen auf oder zu? 👇\nStimme: KI 🎙️\n#badezimmer #lüften #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-17"
+}

@@ -534,7 +534,8 @@
   {
    "thema": "Bad nach dem Duschen: Tür zu, Fenster weit auf",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_42_badlueften"
   },
   {
    "thema": "Dachrinne und Abfluss am Balkon vor Frost von Laub befreien",
