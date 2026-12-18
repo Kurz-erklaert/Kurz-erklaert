@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-18T07:44:04.880257Z",
+ "abgerufen": "2026-12-18T12:29:20.616231Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 96,
+  "media_count": 97,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZDcJGK-Y0V56vHy8SaM"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Awk9YnAGAT2yid0dVM0c"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Bad nach dem Duschen richtig lüften 🚿 Zieht die feuchte Luft",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 139,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 7772,
+    "ig_reels_video_view_total_time": 870548
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizkörper nicht zustellen 🔥 Möbel und Vorhänge stauen die W",
    "insights": {
-    "views": 114,
-    "reach": 102,
+    "views": 115,
+    "reach": 103,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5225,
-    "ig_reels_video_view_total_time": 538196
+    "ig_reels_avg_watch_time": 5186,
+    "ig_reels_video_view_total_time": 539426
    }
   },
   {
@@ -61,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
    "insights": {
-    "views": 156,
-    "reach": 144,
+    "views": 158,
+    "reach": 146,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6425,
-    "ig_reels_video_view_total_time": 912404
+    "ig_reels_avg_watch_time": 6369,
+    "ig_reels_video_view_total_time": 917265
    }
   },
   {
@@ -80,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie brau",
    "insights": {
-    "views": 110,
-    "reach": 101,
+    "views": 111,
+    "reach": 102,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3853,
-    "ig_reels_video_view_total_time": 393040
+    "ig_reels_avg_watch_time": 3832,
+    "ig_reels_video_view_total_time": 394781
    }
   },
   {
@@ -640,25 +640,6 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 6258,
     "ig_reels_video_view_total_time": 713497
-   }
-  },
-  {
-   "id": "18103702169435917",
-   "timestamp": "2026-12-01T17:54:45+0000",
-   "permalink": "https://www.instagram.com/reel/DgakBBoS9bg/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Wirf trockene Brötchen nie weg! 🥖 Die Stärke verfestigt sich",
-   "insights": {
-    "views": 151,
-    "reach": 130,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6849,
-    "ig_reels_video_view_total_time": 911038
    }
   }
  ]
