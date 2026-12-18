@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-18T17:53:24.177619Z",
+ "abgerufen": "2026-12-18T20:24:10.832888Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYt8LcW5rhn3YTQcomjU"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7q7N3ZhR2z4uBaT757L"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht saube",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 114,
+    "reach": 103,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 4581,
+    "ig_reels_video_view_total_time": 467308
    }
   },
   {
