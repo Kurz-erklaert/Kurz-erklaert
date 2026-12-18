@@ -1,10 +1,37 @@
 {
- "stand": "2026-12-16",
- "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 7 Tage, aufsteigende Suchanfragen 1 Monat), Verbraucher- und Behördenquellen, Wetterprognose vom 15.12., abgerufen 16.12.2026. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen. Lüften- und Schimmel-Themen nicht direkt nacheinander veröffentlichen. Aktuell Tauwetter: das Frost-Thema 'Lüften bei Minusgraden' erst bei Frost vorziehen.",
+ "stand": "2026-12-18",
+ "herkunft_hinweis": "Firecrawl: Google Trends Deutschland (trending now 168 h, aufsteigende Suchanfragen 1 Monat für Schimmel, Heizung, Lüften, Strom), Verbraucher-/Behördenquellen (Verbraucherzentrale, Umweltbundesamt, BBK) und Wetterprognosen, abgerufen 18.12.2026. Mehr als 4 von 6 Themen aus Energie/Geld sparen, Winter oder Mythos-vs-Fakt. Lüften-Themen (Lüften bei 0 Grad, Keller) nicht direkt nacheinander veröffentlichen. Bad lüften und Außenwasserhahn sind bereits produziert und entfallen. Wetter unsicher (Tauwetter oder Frost zu Heiligabend): Balkon-Mythos nur bei milder Lage, sonst später. Faktenkern ist vom Faktenprüfer mit eigener Quelle zu belegen.",
  "themen": [
   {
+   "thema": "Mythos: Heizung nachts ganz ausmachen spart am meisten",
+   "anlass": "'heizung' +400 % und rund 50.000 Suchen in Google Trends DE (trending now, 7 Tage, ab 15.12.2026); Ratgeber-Artikel zu nächtlichem Heizen erscheinen aktuell (Süddeutsche/Aachener Zeitung, derwesten, 18.12.2026)",
+   "bis_datum": "2026-12-24",
+   "hook_idee": "Wer nachts die Heizung ganz ausmacht, glaubt zu sparen. Aber die Wände kühlen aus.",
+   "faktenkern": "Nachts reicht es, das Thermostat niedriger zu stellen (im Schlafzimmer genügen etwa 17 bis 18 Grad); ganz aus lässt Wände auskühlen, und morgens braucht es mehr Energie zum Aufheizen.",
+   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften: So geht's richtig'; co2online 'Heizung nachts absenken'; Faktenprüfer prüft Zahl 17/18 Grad",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Lüften bei 0 Grad: wie lange reicht es",
+   "anlass": "'wie lange lüften bei 0 grad' Breakout (Wert 59.750) und 'richtig lüften und heizen im winter' Breakout (62.150) (Google Trends DE, 1 Monat, Abruf 18.12.2026); Sturmtief zum 4. Advent, Frost zu Heiligabend möglich (wetterprognose-wettervorhersage.de, Dez. 2026)",
+   "bis_datum": "2026-12-28",
+   "hook_idee": "Draußen 0 Grad und das Fenster 20 Minuten auf? Viel zu lang.",
+   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften bei weit geöffnetem Fenster; kalte Luft trocknet die Räume besser als warme.",
+   "quelle_hinweis": "Verbraucherzentrale, 'Heizen und Lüften: So geht's richtig' (verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426)",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Keller im Winter lüften: kurz und kalt ist trocken",
+   "anlass": "'keller lüften winter' Breakout (Wert 58.900) (Google Trends DE, 1 Monat, Abruf 18.12.2026); 'schimmel trotz lüften und heizen' Breakout (14.350)",
+   "bis_datum": "2026-12-26",
+   "hook_idee": "Keller im Winter nie lüften? Genau dann geht es am besten.",
+   "faktenkern": "Im Winter ist Lüften im Keller sinnvoll, weil kalte Außenluft sich beim Erwärmen im Keller ausdehnt und trockener wird; im Sommer ist es umgekehrt, warme feuchte Luft schlägt sich an kühlen Wänden nieder.",
+   "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (Abschnitt Keller); Verbraucherzentrale Hessen 'Kellerlüftung'",
+   "herkunft": "firecrawl"
+  },
+  {
    "thema": "Mythos: Im Winter ist der Balkon ein Kühlschrank",
-   "anlass": "Prognose vom 15.12.2026: mancherorts bis +12 Grad und Tauwetter (wetterprognose-wettervorhersage.de); 'weihnachtstauwetter' 2.000+ Suchen am 14.12.2026 (Google Trends DE); vor den Festtagseinkäufen",
+   "anlass": "Vor den Festtagseinkäufen (Heiligabend 24.12.2026); Wetter kippt laut Prognose vom 15.12.2026 zwischen Tauwetter bis +12 Grad und Frost, Sturmtief zum 4. Advent (wetterprognose-wettervorhersage.de); 'weihnachtstauwetter' 2.000+ Suchen am 14.12.2026 (Google Trends DE)",
    "bis_datum": "2026-12-23",
    "hook_idee": "Essen auf den Balkon, weil Winter ist? Nicht bei jedem Wetter.",
    "faktenkern": "Lebensmittel draußen zu lagern geht nur, solange es dort verlässlich kühl ist (bis rund 7 Grad), schattig und in einer Box; frisches Fleisch und Fisch gehören in den Kühlschrank.",
@@ -12,48 +39,21 @@
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Bad nach dem Duschen: Tür zu, Fenster weit auf",
-   "anlass": "'badezimmer richtig lüften' Breakout mit Wert 47.600 (Google Trends DE, 1 Monat, Abruf 16.12.2026)",
-   "bis_datum": "2026-12-21",
-   "hook_idee": "Nach dem Duschen die Badtür auf? Falsche Richtung.",
-   "faktenkern": "Feuchte nach dem Duschen sollte sofort 5 bis 10 Minuten durch das weit geöffnete Fenster nach draußen, bei geschlossener Badtür, damit sie sich nicht in der Wohnung verteilt.",
-   "quelle_hinweis": "Umweltbundesamt, 'Wie lüfte ich richtig?' (Abschnitt Küche/Bad)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Schlafzimmertür zu: nicht mit warmer Wohnungsluft mitheizen",
-   "anlass": "'schimmel trotz lüften und heizen' Breakout (Wert 16.050) und 'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' +3.600 % (Google Trends DE, 1 Monat, Abruf 16.12.2026)",
-   "bis_datum": "2026-12-26",
-   "hook_idee": "Schlafzimmertür auf, damit es warm wird? So holst du dir Feuchte an die Wand.",
-   "faktenkern": "Zwischen unterschiedlich warm beheizten Räumen sollte die Tür zu bleiben, weil warme, feuchte Luft in kühleren Räumen das Schimmelrisiko erhöht.",
-   "quelle_hinweis": "Verbraucherzentrale, 'Heizen und Lüften: So geht's richtig' (verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Außenwasserhahn vor dem Frost absperren und entleeren",
-   "anlass": "Prognose vom 15.12.2026: an Heiligabend bis -3 Grad möglich, noch unsicher (wetterprognose-wettervorhersage.de, europäisches Modell); 'polarwirbel' 100.000+ Suchen am 14.12.2026 (Google Trends DE)",
-   "bis_datum": "2026-12-23",
-   "hook_idee": "Außenhahn zugedreht und fertig? Das Wasser steht noch drin.",
-   "faktenkern": "Wird die Zuleitung innen abgesperrt und der Außenhahn geöffnet, läuft das Restwasser ab und kann nicht gefrieren und die Leitung sprengen.",
-   "quelle_hinweis": "Verbraucherzentrale oder Versicherer (Frostschäden an Leitungen); Anleitung z. B. mein-schoener-garten.de. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' aufnehmen",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Plätzchen und Braten: Backofentür zu lassen",
-   "anlass": "Back- und Kochzeit vor Heiligabend (24.12.2026); Kalenderthema ohne eigenes Trendsignal",
+   "thema": "Backofentür beim Backen geschlossen lassen",
+   "anlass": "Plätzchen- und Bratenzeit vor Heiligabend (24.12.2026); Kalenderthema ohne eigenes Trendsignal",
    "bis_datum": "2026-12-24",
    "hook_idee": "Kurz mal in den Ofen schauen? Das kostet jedes Mal Wärme.",
-   "faktenkern": "Bei jedem Öffnen der Backofentür entweicht Wärme, die der Ofen wieder nachheizen muss; der Blick durchs Fenster reicht meist.",
+   "faktenkern": "Bei jedem Öffnen der Backofentür entweicht Wärme, die der Ofen wieder nachheizen muss; der Blick durchs Fenster und die Backofenlampe reichen meist.",
    "quelle_hinweis": "Verbraucherzentrale 'Backofen' oder co2online 'Herd und Backofen'",
    "herkunft": "kalender"
   },
   {
-   "thema": "Lüften bei Minusgraden: wie lange reicht",
-   "anlass": "'lüften bei minusgraden' Breakout (Wert 108.350) und 'wie lange lüften bei 0 grad' (67.900) (Google Trends DE, 1 Monat, Abruf 16.12.2026); erst bei Frost vorziehen",
-   "bis_datum": "2026-12-28",
-   "hook_idee": "Draußen Frost und du lüftest 15 Minuten? Viel zu lang.",
-   "faktenkern": "Bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften mit weit geöffnetem Fenster.",
-   "quelle_hinweis": "Verbraucherzentrale, 'Heizen und Lüften: So geht's richtig'",
+   "thema": "Stromausfall: Taschenlampe statt Kerze",
+   "anlass": "'stromausfall' +900 % (Google Trends DE, trending now, 14.12.2026, u. a. Flensburg); Sturmtief zum 4. Advent (wetterprognose-wettervorhersage.de, Dez. 2026)",
+   "bis_datum": "2026-12-22",
+   "hook_idee": "Licht aus bei Stromausfall? Nimm nicht als Erstes die Kerze.",
+   "faktenkern": "Als Notlicht sind Taschenlampen oder Batterieleuchten mit Ersatzbatterien am sichersten; bei Kerzen besteht Brandgefahr und der Raum muss regelmäßig gelüftet werden. Hinweis 'Bei Unsicherheit: Fachbetrieb fragen' bzw. Notfallinfos des BBK.",
+   "quelle_hinweis": "Bundesamt für Bevölkerungsschutz (BBK), 'Vorsorge und Handeln bei Stromausfall' (bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html); Faktenprüfer prüft Brandschutz-Aussage",
    "herkunft": "firecrawl"
   }
  ]
