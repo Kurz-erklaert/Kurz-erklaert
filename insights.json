@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-18T12:29:20.616231Z",
+ "abgerufen": "2026-12-18T17:53:24.177619Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 97,
+  "media_count": 98,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Awk9YnAGAT2yid0dVM0c"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYt8LcW5rhn3YTQcomjU"
  },
  "reels": [
+  {
+   "id": "17969609106249780",
+   "timestamp": "2026-12-18T17:52:44+0000",
+   "permalink": "https://www.instagram.com/reel/DhGVSvuNOAF/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Waschmittel richtig dosieren 🧺 Mehr wäscht meist nicht saube",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18363123352173862",
    "timestamp": "2026-12-18T07:43:21+0000",
@@ -621,25 +640,6 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 7308,
     "ig_reels_video_view_total_time": 1096330
-   }
-  },
-  {
-   "id": "17887146642629392",
-   "timestamp": "2026-12-02T07:43:32+0000",
-   "permalink": "https://www.instagram.com/reel/DgcC2wXg3Z1/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "Nasse Fenster am Morgen? 🪟 Warme Raumluft schlägt sich an de",
-   "insights": {
-    "views": 129,
-    "reach": 110,
-    "likes": 3,
-    "comments": 0,
-    "shares": 1,
-    "saved": 1,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6258,
-    "ig_reels_video_view_total_time": 713497
    }
   }
  ]
