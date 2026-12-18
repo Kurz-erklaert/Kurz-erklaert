@@ -1,27 +1,27 @@
 {
-  "stand": "2026-12-17T21:41:00+01:00",
-  "ampel": "rot",
+  "stand": "2026-12-18T21:41:00+01:00",
+  "ampel": "gruen",
   "hinweise": [
-    "Warteschlange leer: 0 offene Videos. Die letzten 2 wurden heute 8:00 und 18:30 veröffentlicht.",
-    "Produktion läuft nicht: pipeline/genvid_text.py bricht ab, weil numpy fehlt (ModuleNotFoundError). Betroffen: Läufe heute 09:19 und 16:10 UTC, beide als „success“ gemeldet, produziert: [].",
-    "Handlung: In .github/workflows/produktion.yml vor dem Produzieren numpy installieren (pip install numpy), dann „Produktion (Vorrat auffüllen)“ von Hand starten (Run workflow). Vier geprüfte Skripte warten: s3_26, s3_40, s3_41, s3_42.",
-    "Veröffentlichung in Ordnung: 42 von 42 erwarteten Posts. Geplante Läufe der letzten 24 h vorhanden und erfolgreich.",
-    "Kennzahlen aktuell (Abruf 20:24 UTC, 33 Reels), keine Fehler. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
-    "ElevenLabs: 23,4 Prozent verbraucht (9.375 von 40.000 Zeichen), Reset 23.12.2026.",
-    "Repository aktiv: letzter Commit heute 20:27 UTC."
+    "Veröffentlichung in Ordnung: 44 von 44 erwarteten Posts. Geplante Läufe (Reel, Kennzahlen, Produktion) in den letzten 24 h vorhanden und erfolgreich.",
+    "Produktion läuft wieder: heute 3 neue Videos (s3_40, s3_26, s3_44) eingereiht. Das frühere numpy-Problem ist behoben.",
+    "Queue: 3 offene Videos, das entspricht 1,5 Tagen Reichweite. Im Rahmen der 2-Tage-Regel, kein Handlungsbedarf.",
+    "Halde: 1 geprüftes Skript (s3_41 wartet nicht mehr, 14 Skripte stehen auf reserve).",
+    "Kennzahlen aktuell (Abruf 21:24 Uhr, 33 Reels), keine Fehler. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
+    "ElevenLabs: 24,2 Prozent verbraucht (9.667 von 40.000 Zeichen), Reset 23.12.2026.",
+    "Repository aktiv: letzter Commit heute 20:27 UTC. Videoprüfung der 3 offenen Videos: OK, Ton um -16,5 LUFS."
   ],
-  "queue_offen": 0,
-  "tage_reichweite_queue": 0,
-  "posted_anzahl": 42,
-  "posted_erwartet": 42,
-  "letzter_insights_abruf": "2026-12-17T20:24:19Z",
+  "queue_offen": 3,
+  "tage_reichweite_queue": 1.5,
+  "posted_anzahl": 44,
+  "posted_erwartet": 44,
+  "letzter_insights_abruf": "2026-12-18T20:24:10Z",
   "halde": {
     "skript": 0,
-    "geprueft": 4,
+    "geprueft": 1,
     "ueberarbeiten": 0,
     "abgelehnt": 0,
-    "produziert": 24,
+    "produziert": 29,
     "reserve": 14
   },
-  "elevenlabs_quote": 0.234
+  "elevenlabs_quote": 0.242
 }
