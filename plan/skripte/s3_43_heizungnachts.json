@@ -1,0 +1,98 @@
+{
+ "id": "s3_43_heizungnachts",
+ "thema": "Heizung nachts ganz ausmachen: besser absenken",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Heizung nachts ganz aus?",
+    "Das ist meist ein Fehler."
+   ],
+   "schluesselwoerter": [
+    "ganz",
+    "Fehler."
+   ]
+  },
+  {
+   "zeilen": [
+    "Dann kühlen die Wände aus."
+   ],
+   "schluesselwoerter": [
+    "Wände"
+   ]
+  },
+  {
+   "zeilen": [
+    "Unter sechzehn Grad droht Schimmel.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "sechzehn",
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schlafzimmer",
+    "auf etwa achtzehn Grad."
+   ],
+   "schluesselwoerter": [
+    "achtzehn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Nie unter",
+    "sechzehn Grad heizen."
+   ],
+   "schluesselwoerter": [
+    "sechzehn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nimm ein",
+    "programmierbares Thermostat."
+   ],
+   "schluesselwoerter": [
+    "programmierbares"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "achtzehn, sechzehn, Thermostat."
+   ],
+   "schluesselwoerter": [
+    "achtzehn",
+    "sechzehn",
+    "Thermostat."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "achtzehn",
+  "sechzehn",
+  "Thermostat"
+ ],
+ "bildideen": [
+  "Heizkörper mit Thermostat auf Null, Mond am Fenster",
+  "Kalte blaue Wand mit Eiskristallen",
+  "Wand mit Schimmelfleck, Thermometer unter sechzehn",
+  "Thermostat auf Stufe zweieinhalb im Schlafzimmer",
+  "Thermometer mit roter Linie bei sechzehn Grad",
+  "Programmierbares Thermostat mit Zeitplan",
+  "Thermostat, Thermometer, Uhr"
+ ],
+ "caption": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände kühlen aus und unter sechzehn Grad droht Schimmel.\nSchlafzimmer etwa 18 Grad 🛏️ nie unter 16 Grad 🌡️ programmierbares Thermostat ⏰ (Bei Unsicherheit: Fachbetrieb fragen.)\nWie heizt du nachts? 👇\nStimme: KI 🎙️\n#heizung #energiesparen #alltagswissen #kurzwissen #heizkostensparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-18"
+}

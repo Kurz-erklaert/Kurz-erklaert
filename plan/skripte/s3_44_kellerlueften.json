@@ -1,0 +1,100 @@
+{
+ "id": "s3_44_kellerlueften",
+ "thema": "Keller im Winter lüften",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So bleibt dein Keller",
+    "im Winter trockener."
+   ],
+   "schluesselwoerter": [
+    "Keller",
+    "trockener."
+   ]
+  },
+  {
+   "zeilen": [
+    "Kalte Luft hält wenig Wasser."
+   ],
+   "schluesselwoerter": [
+    "wenig",
+    "Wasser."
+   ]
+  },
+  {
+   "zeilen": [
+    "Im Keller wärmt sie sich auf.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "wärmt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lüfte im Winter",
+    "zu jeder Tageszeit."
+   ],
+   "schluesselwoerter": [
+    "Winter",
+    "Tageszeit."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lüfte im Sommer",
+    "am besten nachts."
+   ],
+   "schluesselwoerter": [
+    "Sommer",
+    "nachts."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nutze ein",
+    "Hygrometer."
+   ],
+   "schluesselwoerter": [
+    "Hygrometer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Winter, nachts, messen."
+   ],
+   "schluesselwoerter": [
+    "Winter",
+    "nachts",
+    "messen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Winter",
+  "nachts",
+  "messen"
+ ],
+ "bildideen": [
+  "Kellerfenster mit Schneelandschaft draußen",
+  "Schneeflocke mit wenigen Wassertropfen",
+  "Kalte Luft strömt in Keller und wird orange-warm",
+  "Offenes Kellerfenster, Sonne und Schnee",
+  "Kellerfenster im Sommer bei Mond und Nacht",
+  "Hygrometer mit Anzeige",
+  "Schneeflocke, Mond, Hygrometer"
+ ],
+ "caption": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält wenig Wasser und wärmt sich im Keller auf, so wird es trockener.\nIm Winter jederzeit lüften 🪟 im Sommer am besten nachts 🌙 Luftfeuchte mit dem Hygrometer messen 💧\nWie lüftest du deinen Keller? 👇\nStimme: KI 🎙️\n#keller #lüften #alltagswissen #kurzwissen #schimmelvermeiden",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-18"
+}

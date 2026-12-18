@@ -494,7 +494,8 @@
   {
    "thema": "Mythos: Heizung nachts ganz ausmachen spart am meisten",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_43_heizungnachts"
   },
   {
    "thema": "Mythos: Offene Zimmertüren verteilen die Wärme gleichmäßig",
@@ -540,6 +541,27 @@
   {
    "thema": "Dachrinne und Abfluss am Balkon vor Frost von Laub befreien",
    "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Keller im Winter lüften",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_44_kellerlueften"
+  },
+  {
+   "thema": "Mythos: Licht kurz ausmachen lohnt sich fast immer",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Router nachts ausschalten spart kaum Strom",
+   "kategorie": "Technik",
+   "status": "idee"
+  },
+  {
+   "thema": "Waschmaschine: Flusensieb reinigen",
+   "kategorie": "Haushalt",
    "status": "idee"
   }
  ],
