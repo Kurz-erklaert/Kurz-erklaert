@@ -1,0 +1,58 @@
+{
+ "id": "k19_backofen_fehler",
+ "thema": "Backofen: Gewohnheiten, die Strom kosten",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-18",
+ "quellen": [
+  {
+   "titel": "co2online: Stromverbrauch von Backofen & Herd, Tipps zum Stromsparen",
+   "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/herd-backofen/"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Backofen",
+   "titel": "5 Backofen-Gewohnheiten, die unnötig Strom kosten",
+   "text": "Kochen und Backen machen laut co2online knapp 10 Prozent des Stromverbrauchs aus."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Vorheizen und Restwärme verschenken",
+   "text": "Ohne Vorheizen und mit Restwärme (ca. 10 Minuten) sparst du laut co2online etwa 26 Euro Strom im Jahr."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Die Ofenklappe öffnen",
+   "text": "Halte die Klappe beim Backen geschlossen, rät co2online."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Aufbackbrötchen im Ofen",
+   "text": "Für Aufbackbrötchen oder Toast ist laut co2online der Toaster besser als der Backofen."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Ein Blech nach dem anderen",
+   "text": "Bei Umluft schiebst du mehrere Bleche gleichzeitig in den Ofen, statt nacheinander. Das empfiehlt co2online."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Tiefkühlkost im Ofen auftauen",
+   "text": "Gefrorenes tauen laut co2online besser im Kühlschrank auf, nicht auf dem Herd oder im Backofen."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Kleine Gewohnheiten, spürbar weniger Strom.",
+   "text": "Mit Stromspartipps für Herd und Backofen lassen sich laut co2online mehr als 40 Euro pro Jahr sparen."
+  }
+ ],
+ "caption": "Backofen Strom sparen: Diese 5 Gewohnheiten kosten unnötig Energie 🔥 Laut co2online sparst du schon ohne Vorheizen etwa 26 Euro im Jahr, wenn du die Restwärme nutzt.\nSpeichern, bevor du das nächste Mal Plätzchen backst 🔖\nWelchen Fehler hast du noch gemacht? 👇\nQuelle: co2online\n#backofen #stromsparen #energiesparen #alltagswissen #kurzwissen"
+}
