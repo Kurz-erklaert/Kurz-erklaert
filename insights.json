@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-18T04:33:58.863617Z",
+ "abgerufen": "2026-12-18T07:44:04.880257Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 95,
+  "media_count": 96,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AFc4fK97ORwFGNxdXFZy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZDcJGK-Y0V56vHy8SaM"
  },
  "reels": [
+  {
+   "id": "18363123352173862",
+   "timestamp": "2026-12-18T07:43:21+0000",
+   "permalink": "https://www.instagram.com/reel/DhFPjiESJwq/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Bad nach dem Duschen richtig lüften 🚿 Zieht die feuchte Luft",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17984588421137096",
    "timestamp": "2026-12-17T17:58:16+0000",
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
    "insights": {
-    "views": 154,
-    "reach": 142,
+    "views": 156,
+    "reach": 144,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6497,
-    "ig_reels_video_view_total_time": 909667
+    "ig_reels_avg_watch_time": 6425,
+    "ig_reels_video_view_total_time": 912404
    }
   },
   {
