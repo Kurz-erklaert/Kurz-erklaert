@@ -17,35 +17,37 @@
   },
   {
    "zeilen": [
-    "Dann kühlen die Wände aus."
+    "Dann kühlen die Wände aus.",
+    "Dort schlägt sich Feuchte nieder."
    ],
    "schluesselwoerter": [
-    "Wände"
+    "Wände",
+    "Feuchte"
    ]
   },
   {
    "zeilen": [
-    "Unter sechzehn Grad droht Schimmel.",
+    "Unter sechzehn Grad steigt die Schimmelgefahr.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
     "sechzehn",
-    "Schimmel."
+    "Schimmelgefahr."
    ]
   },
   {
    "zeilen": [
-    "Erstens: Schlafzimmer",
-    "auf etwa achtzehn Grad."
+    "Erstens: Senke die Heizung",
+    "nachts nur ab, schalte nicht aus."
    ],
    "schluesselwoerter": [
-    "achtzehn"
+    "nicht"
    ]
   },
   {
    "zeilen": [
-    "Zweitens: Nie unter",
-    "sechzehn Grad heizen."
+    "Zweitens: Schlafzimmer",
+    "möglichst nicht unter sechzehn Grad."
    ],
    "schluesselwoerter": [
     "sechzehn"
@@ -53,27 +55,28 @@
   },
   {
    "zeilen": [
-    "Drittens: Nimm ein",
-    "programmierbares Thermostat."
+    "Drittens: Ein programmierbares",
+    "Thermostat senkt automatisch."
    ],
    "schluesselwoerter": [
-    "programmierbares"
+    "programmierbares",
+    "Thermostat"
    ]
   },
   {
    "zeilen": [
     "Merk dir:",
-    "achtzehn, sechzehn, Thermostat."
+    "absenken, sechzehn, Thermostat."
    ],
    "schluesselwoerter": [
-    "achtzehn",
+    "absenken",
     "sechzehn",
     "Thermostat."
    ]
   }
  ],
  "merksatz_woerter": [
-  "achtzehn",
+  "absenken",
   "sechzehn",
   "Thermostat"
  ],
@@ -81,18 +84,23 @@
   "Heizkörper mit Thermostat auf Null, Mond am Fenster",
   "Kalte blaue Wand mit Eiskristallen",
   "Wand mit Schimmelfleck, Thermometer unter sechzehn",
-  "Thermostat auf Stufe zweieinhalb im Schlafzimmer",
+  "Thermostat im Schlafzimmer auf niedrigerer Stufe, nicht auf Null",
   "Thermometer mit roter Linie bei sechzehn Grad",
   "Programmierbares Thermostat mit Zeitplan",
   "Thermostat, Thermometer, Uhr"
  ],
- "caption": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände kühlen aus und unter sechzehn Grad droht Schimmel.\nSchlafzimmer etwa 18 Grad 🛏️ nie unter 16 Grad 🌡️ programmierbares Thermostat ⏰ (Bei Unsicherheit: Fachbetrieb fragen.)\nWie heizt du nachts? 👇\nStimme: KI 🎙️\n#heizung #energiesparen #alltagswissen #kurzwissen #heizkostensparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände kühlen aus und unter sechzehn Grad steigt die Schimmelgefahr.\nNachts absenken statt ausschalten 🛏️ Schlafzimmer möglichst nicht unter 16 Grad 🌡️ programmierbares Thermostat ⏰ (Bei Unsicherheit: Fachbetrieb fragen.)\nWie heizt du nachts? 👇\nStimme: KI 🎙️\n#heizung #energiesparen #alltagswissen #kurzwissen #heizkostensparen",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-heizen-schimmelbildung-vermeiden"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA (Leitfaden Schimmel): Schlafräume möglichst nicht unter 16 °C, Heizung nachts drosseln statt aus, kalte Luft nimmt weniger Wasser auf, programmierbare Thermostate. Geändert: 'droht Schimmel' zu 'steigt die Schimmelgefahr'; 'nie unter 16' zu 'möglichst nicht unter 16'; Tipp '18 Grad im Schlafzimmer' ersetzt durch 'nachts nur absenken' (18 Grad nicht per Behördenquelle belegt). Caption hat Fachbetrieb-Hinweis. Szene 1 ergänzt (Feuchte schlägt sich an kalten Wänden nieder, UBA/VZ) und Tipp 1 und 3 präzisiert, um Wortzahl 55+ zu erreichen.",
+  "geprueft_am": "2026-12-18"
  },
  "erstellt_am": "2026-12-18"
 }

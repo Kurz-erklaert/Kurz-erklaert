@@ -17,11 +17,12 @@
   },
   {
    "zeilen": [
-    "Kalte Luft hält wenig Wasser."
+    "Kalte Luft hält wenig Wasser.",
+    "Warme Luft kann deutlich mehr halten."
    ],
    "schluesselwoerter": [
     "wenig",
-    "Wasser."
+    "mehr"
    ]
   },
   {
@@ -36,7 +37,7 @@
   {
    "zeilen": [
     "Erstens: Lüfte im Winter",
-    "zu jeder Tageszeit."
+    "meist zu jeder Tageszeit."
    ],
    "schluesselwoerter": [
     "Winter",
@@ -46,20 +47,21 @@
   {
    "zeilen": [
     "Zweitens: Lüfte im Sommer",
-    "am besten nachts."
+    "am besten nachts oder morgens."
    ],
    "schluesselwoerter": [
     "Sommer",
-    "nachts."
+    "morgens."
    ]
   },
   {
    "zeilen": [
-    "Drittens: Nutze ein",
-    "Hygrometer."
+    "Drittens: Nutze ein Hygrometer",
+    "und prüfe die Luftfeuchte."
    ],
    "schluesselwoerter": [
-    "Hygrometer."
+    "Hygrometer",
+    "Luftfeuchte."
    ]
   },
   {
@@ -88,13 +90,22 @@
   "Hygrometer mit Anzeige",
   "Schneeflocke, Mond, Hygrometer"
  ],
- "caption": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält wenig Wasser und wärmt sich im Keller auf, so wird es trockener.\nIm Winter jederzeit lüften 🪟 im Sommer am besten nachts 🌙 Luftfeuchte mit dem Hygrometer messen 💧\nWie lüftest du deinen Keller? 👇\nStimme: KI 🎙️\n#keller #lüften #alltagswissen #kurzwissen #schimmelvermeiden",
- "quellen": [],
- "status": "skript",
+ "caption": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält wenig Wasser und wärmt sich im Keller auf, so wird es trockener.\nIm Winter meist jederzeit lüften 🪟 im Sommer am besten nachts 🌙 Luftfeuchte mit dem Hygrometer messen 💧\nWie lüftest du deinen Keller? 👇\nStimme: KI 🎙️\n#keller #lüften #alltagswissen #kurzwissen #schimmelvermeiden",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Thüringen: Vorsicht beim Lüften kühler Räume im Sommer",
+   "url": "https://www.vzth.de/pressemitteilungen/vorsicht-beim-lueften-kuehler-raeume-im-sommer-85770"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-heizen-schimmelbildung-vermeiden"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "VZ Thüringen: im Winter Außenluft trockener, Lüften trocknet Raum über Zeit; im Sommer kalte Räume morgens, abends oder nachts lüften; Hygrometer hilft. UBA: kalte Luft nimmt weniger Wasser auf. Geändert: 'meist' bei Winter-Tipp (Quelle nicht absolut). Szene 1, 4, 5 ergänzt (Sommer: Morgen-, Abend- oder Nachtstunden laut VZ), um Wortzahl 55+ zu erreichen.",
+  "geprueft_am": "2026-12-18"
  },
  "erstellt_am": "2026-12-18"
 }
