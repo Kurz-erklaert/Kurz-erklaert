@@ -492,5 +492,16 @@
   "cover": "covers/s3_26_kuehlschranktemperatur.jpg",
   "name": "Kühlschrank Temperatur richtig einstellen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_44_kellerlueften.mp4",
+  "caption": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält wenig Wasser und wärmt sich im Keller auf, so wird es trockener.\nIm Winter meist jederzeit lüften 🪟 im Sommer am besten nachts 🌙 Luftfeuchte mit dem Hygrometer messen 💧\nWie lüftest du deinen Keller? 👇\nStimme: KI 🎙️\n#keller #lüften #alltagswissen #kurzwissen #schimmelvermeiden",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Keller im Winter lüften",
+  "stil": "text",
+  "cover": "covers/s3_44_kellerlueften.jpg",
+  "name": "Keller im Winter lüften",
+  "hook": "versprechen"
  }
 ]
