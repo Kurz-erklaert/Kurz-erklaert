@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-19T12:24:26.671330Z",
+ "abgerufen": "2026-12-19T17:50:05.275882Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 100,
+  "media_count": 101,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ahh0TwbhypK_mKKfPvGB"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvUYoTAQobTrlQi9jUUK"
  },
  "reels": [
+  {
+   "id": "18081983552750689",
+   "timestamp": "2026-12-19T17:49:20+0000",
+   "permalink": "https://www.instagram.com/reel/DhI5soYzvvR/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18039565637888389",
    "timestamp": "2026-12-19T07:36:15+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im R",
    "insights": {
-    "views": 112,
-    "reach": 106,
+    "views": 113,
+    "reach": 107,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3871,
-    "ig_reels_video_view_total_time": 410376
+    "ig_reels_avg_watch_time": 3839,
+    "ig_reels_video_view_total_time": 410792
    }
   },
   {
@@ -621,25 +640,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5840,
     "ig_reels_video_view_total_time": 671676
-   }
-  },
-  {
-   "id": "18193823476411562",
-   "timestamp": "2026-12-03T07:43:29+0000",
-   "permalink": "https://www.instagram.com/reel/DgenpXCRfJV/",
-   "like_count": 3,
-   "comments_count": 0,
-   "caption_anfang": "Schluckauf und er geht nicht weg? 😅 Dein Zwerchfell zieht si",
-   "insights": {
-    "views": 142,
-    "reach": 127,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4414,
-    "ig_reels_video_view_total_time": 560664
    }
   }
  ]
