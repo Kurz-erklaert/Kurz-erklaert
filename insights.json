@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-19T04:28:28.035753Z",
+ "abgerufen": "2026-12-19T07:36:57.703051Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 98,
+  "media_count": 99,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ak4VTFLU0lmofuNx1Rav"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGoUC_dVTWB8IKSf_vsh"
  },
  "reels": [
+  {
+   "id": "18039565637888389",
+   "timestamp": "2026-12-19T07:36:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhHziXCOtrf/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im R",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17969609106249780",
    "timestamp": "2026-12-18T17:52:44+0000",
