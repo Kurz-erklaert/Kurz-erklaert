@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-19T17:50:05.275882Z",
+ "abgerufen": "2026-12-19T20:17:08.633521Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvUYoTAQobTrlQi9jUUK"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AL89xJLzipwiFxPk9r3j"
  },
  "reels": [
   {
    "id": "18081983552750689",
    "timestamp": "2026-12-19T17:49:20+0000",
    "permalink": "https://www.instagram.com/reel/DhI5soYzvvR/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 129,
+    "reach": 116,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5374,
+    "ig_reels_video_view_total_time": 623430
    }
   },
   {
