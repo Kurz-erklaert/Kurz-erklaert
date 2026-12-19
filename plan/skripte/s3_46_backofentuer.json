@@ -1,0 +1,102 @@
+{
+ "id": "s3_46_backofentuer",
+ "thema": "Backofentür beim Backen geschlossen lassen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So spart dein Backofen",
+    "beim Backen Energie."
+   ],
+   "schluesselwoerter": [
+    "spart",
+    "Energie."
+   ]
+  },
+  {
+   "zeilen": [
+    "Jedes Öffnen der Tür",
+    "lässt Wärme entweichen."
+   ],
+   "schluesselwoerter": [
+    "Öffnen",
+    "Wärme"
+   ]
+  },
+  {
+   "zeilen": [
+    "Der Ofen muss sie wieder nachheizen.",
+    "Das kostet Energie. Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "nachheizen.",
+    "Energie."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schau durch die Scheibe,",
+    "statt die Tür zu öffnen."
+   ],
+   "schluesselwoerter": [
+    "Scheibe,",
+    "Tür"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Schalte die Ofenlampe an,",
+    "wenn dein Ofen eine hat."
+   ],
+   "schluesselwoerter": [
+    "Ofenlampe"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Stell alles bereit,",
+    "bevor du die Tür öffnest."
+   ],
+   "schluesselwoerter": [
+    "bereit,",
+    "öffnest."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Scheibe, Licht, bereitstellen."
+   ],
+   "schluesselwoerter": [
+    "Scheibe",
+    "Licht",
+    "bereitstellen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Scheibe",
+  "Licht",
+  "bereitstellen"
+ ],
+ "bildideen": [
+  "Backofen mit Plätzchen, Glastür",
+  "Offene Backofentür, Wärme strömt heraus",
+  "Ofen heizt nach, Thermometer steigt",
+  "Blick durch die Ofenscheibe",
+  "Ofenlampe leuchtet",
+  "Bleche und Zutaten bereit auf der Arbeitsplatte",
+  "Scheibe, Lampe, Blech"
+ ],
+ "caption": "Backofentür beim Backen geschlossen lassen spart Energie 🔥 Bei jedem Öffnen entweicht Wärme, die der Ofen nachheizen muss.\nDurch die Scheibe schauen 👀 Ofenlampe nutzen 💡 alles vorher bereitstellen 🍪\nWie oft schaust du beim Backen in den Ofen? 👇\nStimme: KI 🎙️\n#backofen #energiesparen #alltagswissen #kurzwissen #backtipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-19"
+}

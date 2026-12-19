@@ -1,0 +1,103 @@
+{
+ "id": "s3_45_balkonessen",
+ "thema": "Essen im Winter auf dem Balkon lagern",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler verdirbt dein Essen",
+    "auf dem Balkon."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "Balkon."
+   ]
+  },
+  {
+   "zeilen": [
+    "Draußen ist es nicht",
+    "immer kalt genug."
+   ],
+   "schluesselwoerter": [
+    "nicht",
+    "kalt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Sonne und Tauwetter wärmen die Box schnell auf.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Sonne",
+    "Tauwetter"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lagere nur draußen,",
+    "wenn es etwa sieben Grad hat."
+   ],
+   "schluesselwoerter": [
+    "sieben",
+    "Grad"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stell die Box",
+    "in den Schatten."
+   ],
+   "schluesselwoerter": [
+    "Box",
+    "Schatten."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Fleisch und Fisch",
+    "gehören in den Kühlschrank."
+   ],
+   "schluesselwoerter": [
+    "Fleisch",
+    "Kühlschrank."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Grad, Schatten, Box."
+   ],
+   "schluesselwoerter": [
+    "Grad",
+    "Schatten",
+    "Box."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Grad",
+  "Schatten",
+  "Box"
+ ],
+ "bildideen": [
+  "Box mit Essen auf Balkon, Warnzeichen",
+  "Thermometer zeigt kalt und mild",
+  "Sonne und Tauwetter auf einer Box",
+  "Thermometer bei sieben Grad",
+  "Box im Schatten des Balkons",
+  "Fleisch und Fisch im Kühlschrank",
+  "Thermometer, Schatten, Box"
+ ],
+ "caption": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei verlässlich kühlem Wetter ❄️ Sonne und Tauwetter wärmen die Box schnell auf.\nBis etwa sieben Grad 🌡️ Box im Schatten 📦 Fleisch und Fisch lieber in den Kühlschrank 🧊\nLagerst du im Winter auch auf dem Balkon? 👇\nStimme: KI 🎙️\n#balkon #lebensmittel #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-19"
+}

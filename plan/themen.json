@@ -523,9 +523,10 @@
    "status": "idee"
   },
   {
-   "thema": "Mythos: Balkon ist im Winter ein Kühlschrank",
+   "thema": "Essen im Winter auf dem Balkon lagern",
    "kategorie": "Küche",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_45_balkonessen"
   },
   {
    "thema": "Schlafzimmertür zu: warme Wohnungsluft bringt Feuchte an kalte Wände",
@@ -562,6 +563,22 @@
   {
    "thema": "Waschmaschine: Flusensieb reinigen",
    "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Backofentür beim Backen geschlossen lassen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_46_backofentuer"
+  },
+  {
+   "thema": "Lüften bei 0 Grad: drei bis fünf Minuten Stoßlüften reichen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Zimmertemperatur um ein Grad senken spart spürbar Heizkosten",
+   "kategorie": "Energie",
    "status": "idee"
   }
  ],
