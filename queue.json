@@ -503,5 +503,16 @@
   "cover": "covers/s3_44_kellerlueften.jpg",
   "name": "Keller im Winter lüften",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_43_heizungnachts.mp4",
+  "caption": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände kühlen aus und unter sechzehn Grad steigt die Schimmelgefahr.\nNachts absenken statt ausschalten 🛏️ Schlafzimmer möglichst nicht unter 16 Grad 🌡️ programmierbares Thermostat ⏰ (Bei Unsicherheit: Fachbetrieb fragen.)\nWie heizt du nachts? 👇\nStimme: KI 🎙️\n#heizung #energiesparen #alltagswissen #kurzwissen #heizkostensparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Heizung nachts ganz ausmachen: besser absenken",
+  "stil": "text",
+  "cover": "covers/s3_43_heizungnachts.jpg",
+  "name": "Heizung nachts ganz ausmachen: besser absenken",
+  "hook": "fehler"
  }
 ]
