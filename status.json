@@ -1,27 +1,28 @@
 {
-  "stand": "2026-12-18T21:41:00+01:00",
+  "stand": "2026-12-19T21:42:00+01:00",
   "ampel": "gruen",
   "hinweise": [
-    "Veröffentlichung in Ordnung: 44 von 44 erwarteten Posts. Geplante Läufe (Reel, Kennzahlen, Produktion) in den letzten 24 h vorhanden und erfolgreich.",
-    "Produktion läuft wieder: heute 3 neue Videos (s3_40, s3_26, s3_44) eingereiht. Das frühere numpy-Problem ist behoben.",
-    "Queue: 3 offene Videos, das entspricht 1,5 Tagen Reichweite. Im Rahmen der 2-Tage-Regel, kein Handlungsbedarf.",
-    "Halde: 1 geprüftes Skript (s3_41 wartet nicht mehr, 14 Skripte stehen auf reserve).",
-    "Kennzahlen aktuell (Abruf 21:24 Uhr, 33 Reels), keine Fehler. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
-    "ElevenLabs: 24,2 Prozent verbraucht (9.667 von 40.000 Zeichen), Reset 23.12.2026.",
-    "Repository aktiv: letzter Commit heute 20:27 UTC. Videoprüfung der 3 offenen Videos: OK, Ton um -16,5 LUFS."
+    "Veröffentlichung in Ordnung: 46 von 46 erwarteten Posts.",
+    "Geplante Läufe der letzten 24 h vorhanden und erfolgreich: Reel veröffentlichen, Kennzahlen abrufen, Produktion (Vorrat auffüllen, 15:58 UTC).",
+    "Queue: 3 offene Videos (s3_44, s3_43, s3_46), das entspricht 1,5 Tagen Reichweite. Im Rahmen der 2-Tage-Regel, kein Handlungsbedarf.",
+    "Halde: 1 geprüftes Skript noch nicht produziert, 14 Skripte auf reserve.",
+    "Kennzahlen aktuell (Abruf 20:17 UTC, 33 Reels), keine Fehler in den Reels. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
+    "ElevenLabs: 25 Prozent verbraucht (10.019 von 40.000 Zeichen), Reset 23.12.2026.",
+    "Videoprüfung der 3 offenen Videos: OK, Ton zwischen -16,2 und -16,5 LUFS.",
+    "Repository aktiv: letzter Commit heute 20:19 UTC."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 44,
-  "posted_erwartet": 44,
-  "letzter_insights_abruf": "2026-12-18T20:24:10Z",
+  "posted_anzahl": 46,
+  "posted_erwartet": 46,
+  "letzter_insights_abruf": "2026-12-19T20:17:08Z",
   "halde": {
     "skript": 0,
     "geprueft": 1,
     "ueberarbeiten": 0,
     "abgelehnt": 0,
-    "produziert": 29,
+    "produziert": 31,
     "reserve": 14
   },
-  "elevenlabs_quote": 0.242
+  "elevenlabs_quote": 0.25
 }
