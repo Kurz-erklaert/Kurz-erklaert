@@ -514,5 +514,16 @@
   "cover": "covers/s3_43_heizungnachts.jpg",
   "name": "Heizung nachts ganz ausmachen: besser absenken",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_46_backofentuer.mp4",
+  "caption": "Backofentür beim Backen geschlossen lassen spart Energie 🔥 Bei jedem Öffnen entweicht Wärme, die der Ofen nachheizen muss.\nDurch die Scheibe schauen 👀 Türdichtung prüfen 🔧 alles vorher bereitstellen 🍪\nWie oft schaust du beim Backen in den Ofen? 👇\nStimme: KI 🎙️\n#backofen #energiesparen #alltagswissen #kurzwissen #backtipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Backofentür beim Backen geschlossen lassen",
+  "stil": "text",
+  "cover": "covers/s3_46_backofentuer.jpg",
+  "name": "Backofentür beim Backen geschlossen lassen",
+  "hook": "versprechen"
  }
 ]
