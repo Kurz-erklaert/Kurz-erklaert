@@ -7,12 +7,12 @@
  "scenes": [
   {
    "zeilen": [
-    "Dieser Fehler verdirbt dein Essen",
-    "auf dem Balkon."
+    "Dieser Fehler kann dein Essen",
+    "auf dem Balkon verderben."
    ],
    "schluesselwoerter": [
     "Fehler",
-    "Balkon."
+    "verderben."
    ]
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "zeilen": [
-    "Sonne und Tauwetter wärmen die Box schnell auf.",
+    "Sonne und Tauwetter können die Box aufwärmen.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
@@ -37,17 +37,17 @@
   },
   {
    "zeilen": [
-    "Erstens: Lagere nur draußen,",
-    "wenn es etwa sieben Grad hat."
+    "Erstens: Draußen nur bei",
+    "höchstens etwa sieben Grad."
    ],
    "schluesselwoerter": [
-    "sieben",
-    "Grad"
+    "höchstens",
+    "sieben"
    ]
   },
   {
    "zeilen": [
-    "Zweitens: Stell die Box",
+    "Zweitens: Stell die Box immer",
     "in den Schatten."
    ],
    "schluesselwoerter": [
@@ -86,18 +86,27 @@
   "Box mit Essen auf Balkon, Warnzeichen",
   "Thermometer zeigt kalt und mild",
   "Sonne und Tauwetter auf einer Box",
-  "Thermometer bei sieben Grad",
+  "Thermometer bei höchstens sieben Grad",
   "Box im Schatten des Balkons",
   "Fleisch und Fisch im Kühlschrank",
   "Thermometer, Schatten, Box"
  ],
- "caption": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei verlässlich kühlem Wetter ❄️ Sonne und Tauwetter wärmen die Box schnell auf.\nBis etwa sieben Grad 🌡️ Box im Schatten 📦 Fleisch und Fisch lieber in den Kühlschrank 🧊\nLagerst du im Winter auch auf dem Balkon? 👇\nStimme: KI 🎙️\n#balkon #lebensmittel #alltagswissen #kurzwissen #küchentipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei verlässlich kühlem Wetter ❄️ Sonne und Tauwetter können die Box aufwärmen.\nHöchstens etwa sieben Grad 🌡️ Box im Schatten 📦 Fleisch und Fisch lieber in den Kühlschrank 🧊 Frostempfindliches wie Tomaten bleibt drinnen.\nLagerst du im Winter auch auf dem Balkon? 👇\nStimme: KI 🎙️\n#balkon #lebensmittel #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Bayern: Kann man Lebensmittel draußen lagern?",
+   "url": "https://www.verbraucherzentrale.bayern/faq/kann-man-lebensmittel-draussen-lagern-69251"
+  },
+  {
+   "titel": "ÖKO-TEST: Kühlschrank, Balkon, Garage - Lebensmittel im Winter clever lagern",
+   "url": "https://www.oekotest.de/essen-trinken/Kuehlschrank-Balkon-Garage-Wie-kann-ich-Lebensmittel-im-Winter-clever-lagern_16015_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale Bayern: Lagerung draußen in Box an schattigem Platz, rund 7 Grad reichen, Temperaturschwankungen beachten, frisches Fleisch/Fisch besser im Kühlschrank. ÖKO-TEST: Temperaturen schwanken stark, Frost nachts und Sonne tagsüber, wasserreiche Lebensmittel wie Tomaten frostempfindlich. Geändert: Hook von 'verdirbt' auf 'kann verderben' (zu absolut); 'schnell aufwärmen' zu 'können aufwärmen'; Tipp 1 von 'wenn es etwa sieben Grad hat' auf 'höchstens etwa sieben Grad' (7 Grad ist Obergrenze, nicht Zielwert); Caption um Frost-Hinweis ergänzt. Hinweis: Quellen uneins bei Milchprodukten/Eiern; das Skript trifft dazu keine Aussage. Wort 'immer' ergänzt (Wortzahl).",
+  "geprueft_am": "2026-12-19"
  },
  "erstellt_am": "2026-12-19"
 }

@@ -47,11 +47,12 @@
   },
   {
    "zeilen": [
-    "Zweitens: Schalte die Ofenlampe an,",
-    "wenn dein Ofen eine hat."
+    "Zweitens: Prüfe die Türdichtung,",
+    "damit keine Wärme entweicht."
    ],
    "schluesselwoerter": [
-    "Ofenlampe"
+    "Türdichtung,",
+    "Wärme"
    ]
   },
   {
@@ -67,18 +68,18 @@
   {
    "zeilen": [
     "Merk dir:",
-    "Scheibe, Licht, bereitstellen."
+    "Scheibe, Dichtung, bereitstellen."
    ],
    "schluesselwoerter": [
     "Scheibe",
-    "Licht",
+    "Dichtung",
     "bereitstellen."
    ]
   }
  ],
  "merksatz_woerter": [
   "Scheibe",
-  "Licht",
+  "Dichtung",
   "bereitstellen"
  ],
  "bildideen": [
@@ -86,17 +87,26 @@
   "Offene Backofentür, Wärme strömt heraus",
   "Ofen heizt nach, Thermometer steigt",
   "Blick durch die Ofenscheibe",
-  "Ofenlampe leuchtet",
+  "Hand prüft die Gummidichtung der Backofentür",
   "Bleche und Zutaten bereit auf der Arbeitsplatte",
-  "Scheibe, Lampe, Blech"
+  "Scheibe, Dichtung, Blech"
  ],
- "caption": "Backofentür beim Backen geschlossen lassen spart Energie 🔥 Bei jedem Öffnen entweicht Wärme, die der Ofen nachheizen muss.\nDurch die Scheibe schauen 👀 Ofenlampe nutzen 💡 alles vorher bereitstellen 🍪\nWie oft schaust du beim Backen in den Ofen? 👇\nStimme: KI 🎙️\n#backofen #energiesparen #alltagswissen #kurzwissen #backtipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Backofentür beim Backen geschlossen lassen spart Energie 🔥 Bei jedem Öffnen entweicht Wärme, die der Ofen nachheizen muss.\nDurch die Scheibe schauen 👀 Türdichtung prüfen 🔧 alles vorher bereitstellen 🍪\nWie oft schaust du beim Backen in den Ofen? 👇\nStimme: KI 🎙️\n#backofen #energiesparen #alltagswissen #kurzwissen #backtipps",
+ "quellen": [
+  {
+   "titel": "Gemeinde Pullach / Energieagentur Ebersberg-München: Energiespartipp Energiesparend backen",
+   "url": "https://www.pullach.de/energiespartipp-energiesparend-backen/"
+  },
+  {
+   "titel": "Umweltbundesamt: Ökosteuer - sparen oder zahlen?",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/2206.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Umweltbundesamt: Tür nicht öfter als nötig öffnen, jedes Öffnen führt zu Wärmeverlust und verlängert die Backzeit. Energieagentur Ebersberg-München: Blick durch die Scheibe statt durch die offene Tür hält die Wärme im Ofen; dichte Türdichtung hilft, Wärmeverlust zu vermeiden. Geändert: Tipp 2 'Ofenlampe einschalten' war nicht belegt und nicht bei jedem Ofen möglich, ersetzt durch 'Türdichtung prüfen' (belegt); Merksatz, Bildidee und Caption angepasst. Tipp 3 (alles vorher bereitstellen) folgt logisch aus dem belegten Wärmeverlust beim Öffnen.",
+  "geprueft_am": "2026-12-19"
  },
  "erstellt_am": "2026-12-19"
 }
