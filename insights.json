@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-18T20:24:10.832888Z",
+ "abgerufen": "2026-12-19T04:28:28.035753Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7q7N3ZhR2z4uBaT757L"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ak4VTFLU0lmofuNx1Rav"
  },
  "reels": [
   {
