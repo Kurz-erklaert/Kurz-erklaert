@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-19T07:36:57.703051Z",
+ "abgerufen": "2026-12-19T12:24:26.671330Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 99,
+  "media_count": 100,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGoUC_dVTWB8IKSf_vsh"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ahh0TwbhypK_mKKfPvGB"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Außenwasserhahn vor Frost schützen ❄️ Steht noch Wasser im R",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 112,
+    "reach": 106,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 3871,
+    "ig_reels_video_view_total_time": 410376
    }
   },
   {
@@ -640,25 +640,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 4414,
     "ig_reels_video_view_total_time": 560664
-   }
-  },
-  {
-   "id": "18125388896109890",
-   "timestamp": "2026-12-02T17:53:18+0000",
-   "permalink": "https://www.instagram.com/reel/DgdIomgBQOL/",
-   "like_count": 5,
-   "comments_count": 0,
-   "caption_anfang": "So hält dein Handy-Akku deutlich länger 🔋 Hitze und ständig ",
-   "insights": {
-    "views": 182,
-    "reach": 144,
-    "likes": 5,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 7308,
-    "ig_reels_video_view_total_time": 1096330
    }
   }
  ]
