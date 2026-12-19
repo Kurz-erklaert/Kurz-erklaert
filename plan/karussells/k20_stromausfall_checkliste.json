@@ -1,0 +1,52 @@
+{
+ "id": "k20_stromausfall_checkliste",
+ "thema": "Stromausfall: Vorsorge-Checkliste",
+ "kategorie": "Energie",
+ "hook": "frage",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-19",
+ "quellen": [
+  {
+   "titel": "BBK: Vorsorge und Handeln bei Stromausfall",
+   "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Stromausfall",
+   "titel": "Stromausfall: Was solltest du zu Hause haben?",
+   "text": "Die Checkliste des Bundesamts für Bevölkerungsschutz (BBK) in 4 Punkten."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Akkus laden, Powerbank bereithalten",
+   "text": "Laptop-, Handy- und Telefonakkus sollten geladen sein. Geladene Ersatzakkus, Powerbank oder Solar-Ladegerät helfen laut BBK."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Batterie- oder Kurbelradio",
+   "text": "Bei langem Stromausfall verfolgst du damit die Mitteilungen der Behörden. Das BBK rät zu einem batteriebetriebenen Radio oder Kurbelradio."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Essen, das kalt geht",
+   "text": "Im Vorteil sind haltbare Lebensmittel, die du kalt essen kannst. Dazu rät das BBK zu etwas Bargeld, denn Geldautomaten fallen aus."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Kerzen nur mit frischer Luft",
+   "text": "Nutzt du Kerzen als Licht, solltest du regelmäßig lüften, damit der Sauerstoff im Raum erhalten bleibt. Bei Unsicherheit: Fachbetrieb fragen."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Meist nur wenige Stunden, aber vorbereitet ist besser",
+   "text": "Laut BBK sind Stromausfälle in der Regel in wenigen Stunden behoben. Bei großen Schäden kann es Tage dauern."
+  }
+ ],
+ "caption": "Stromausfall Vorsorge: Diese 4 Dinge empfiehlt das BBK für zu Hause. 🔦 Akkus laden, Radio, kalt essbare Vorräte und Kerzen nur mit Lüften. Meist ist der Strom in wenigen Stunden zurück.\nSpeichern, bevor das Licht ausgeht 🔖\nWas liegt bei dir für den Notfall bereit? 👇\nQuelle: Bundesamt für Bevölkerungsschutz (BBK)\n#stromausfall #vorsorge #notfallvorsorge #alltagswissen #kurzwissen"
+}
