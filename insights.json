@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-20T12:24:37.665394Z",
+ "abgerufen": "2026-12-20T17:50:41.413098Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 103,
+  "media_count": 104,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZWwrXuE6XSXBdp7VW9z"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9wTXfaTMOAAWAAFe0lQ"
  },
  "reels": [
+  {
+   "id": "17920554588547372",
+   "timestamp": "2026-12-20T17:49:51+0000",
+   "permalink": "https://www.instagram.com/reel/DhLekGVTIgl/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18151020016580492",
    "timestamp": "2026-12-20T07:39:55+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält",
    "insights": {
-    "views": 154,
-    "reach": 132,
+    "views": 178,
+    "reach": 156,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5154,
-    "ig_reels_video_view_total_time": 680423
+    "ig_reels_avg_watch_time": 4510,
+    "ig_reels_video_view_total_time": 703707
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet ",
    "insights": {
-    "views": 159,
-    "reach": 143,
+    "views": 163,
+    "reach": 147,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4944,
-    "ig_reels_video_view_total_time": 711967
+    "ig_reels_avg_watch_time": 4908,
+    "ig_reels_video_view_total_time": 726440
    }
   },
   {
@@ -621,25 +640,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5643,
     "ig_reels_video_view_total_time": 637710
-   }
-  },
-  {
-   "id": "17919264351284585",
-   "timestamp": "2026-12-04T07:15:36+0000",
-   "permalink": "https://www.instagram.com/reel/DghJPv9gige/",
-   "like_count": 11,
-   "comments_count": 0,
-   "caption_anfang": "Bananen werden viel zu schnell braun? 🍌 Sie geben Ethylen ab",
-   "insights": {
-    "views": 425,
-    "reach": 350,
-    "likes": 11,
-    "comments": 0,
-    "shares": 3,
-    "saved": 2,
-    "total_interactions": 16,
-    "ig_reels_avg_watch_time": 9792,
-    "ig_reels_video_view_total_time": 3505753
    }
   }
  ]
