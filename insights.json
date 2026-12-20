@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-20T17:50:41.413098Z",
+ "abgerufen": "2026-12-20T20:31:49.632137Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9wTXfaTMOAAWAAFe0lQ"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6QbNJofpWy0n6ZvvDMS"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizung nachts ganz ausmachen? Meist ein Fehler 🥶 Die Wände ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 131,
+    "reach": 79,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 4276,
+    "ig_reels_video_view_total_time": 337807
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält",
    "insights": {
-    "views": 178,
-    "reach": 156,
+    "views": 187,
+    "reach": 162,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4510,
-    "ig_reels_video_view_total_time": 703707
+    "ig_reels_avg_watch_time": 4377,
+    "ig_reels_video_view_total_time": 709163
    }
   },
   {
