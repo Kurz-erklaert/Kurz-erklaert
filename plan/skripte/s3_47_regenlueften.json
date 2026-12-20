@@ -1,0 +1,102 @@
+{
+ "id": "s3_47_regenlueften",
+ "thema": "Mythos: Bei Regen und Nebel lieber nicht lüften",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Bei Regen nicht lüften?",
+    "Das ist ein Fehler."
+   ],
+   "schluesselwoerter": [
+    "Regen",
+    "Fehler."
+   ]
+  },
+  {
+   "zeilen": [
+    "Kühle Luft von draußen",
+    "ist meist trockener als drinnen."
+   ],
+   "schluesselwoerter": [
+    "trockener"
+   ]
+  },
+  {
+   "zeilen": [
+    "Warme Raumluft trägt mehr Wasser,",
+    "kühle Außenluft weniger.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "mehr",
+    "weniger."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Öffne das Fenster ganz,",
+    "nicht nur gekippt."
+   ],
+   "schluesselwoerter": [
+    "ganz,",
+    "gekippt."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lüfte drei bis vier Mal",
+    "am Tag, jeweils kurz."
+   ],
+   "schluesselwoerter": [
+    "vier",
+    "kurz."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Dreh beim Lüften",
+    "das Heizkörperventil zu."
+   ],
+   "schluesselwoerter": [
+    "Heizkörperventil"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Weit, kurz, Ventil zu."
+   ],
+   "schluesselwoerter": [
+    "Weit",
+    "kurz",
+    "Ventil"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Weit",
+  "kurz",
+  "Ventil"
+ ],
+ "bildideen": [
+  "Fenster mit Regentropfen und grauer Wolke",
+  "Kühle Luft strömt ins Zimmer, wenig Wassertropfen",
+  "Warme Luft mit vielen Tropfen, kühle Luft mit wenigen",
+  "Weit geöffnetes Fenster, Kippfenster durchgestrichen",
+  "Uhr mit Pfeil, drei bis vier Fenster-Symbole",
+  "Heizkörperventil wird zugedreht",
+  "Offenes Fenster, Uhr, Ventil"
+ ],
+ "caption": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft ist meist trockener als warme Raumluft.\nFenster ganz öffnen 🪟 drei- bis viermal am Tag kurz lüften ⏱️ Heizkörperventil beim Lüften zudrehen 🔧\nLüftest du auch bei Regen? 👇\nStimme: KI 🎙️\n#lüften #schimmelvermeiden #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-20"
+}

@@ -1,0 +1,101 @@
+{
+ "id": "s3_48_stromausfallheizung",
+ "thema": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Strom war weg?",
+    "So prüfst du die Heizung."
+   ],
+   "schluesselwoerter": [
+    "Strom",
+    "Heizung."
+   ]
+  },
+  {
+   "zeilen": [
+    "Ohne Strom steht",
+    "die Heizung still."
+   ],
+   "schluesselwoerter": [
+    "still."
+   ]
+  },
+  {
+   "zeilen": [
+    "Bei Frost können Leitungen einfrieren",
+    "und Schäden zeigen sich oft später.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "einfrieren",
+    "später."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Prüfe Rohre und Heizkörper",
+    "auf Tropfen und Nässe."
+   ],
+   "schluesselwoerter": [
+    "Tropfen",
+    "Nässe."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Achte auf ungewöhnliche",
+    "Geräusche an der Anlage."
+   ],
+   "schluesselwoerter": [
+    "Geräusche"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Bei Unsicherheit",
+    "ruf den Fachbetrieb."
+   ],
+   "schluesselwoerter": [
+    "Fachbetrieb."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Nässe, Geräusche, Fachbetrieb."
+   ],
+   "schluesselwoerter": [
+    "Nässe",
+    "Geräusche",
+    "Fachbetrieb"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Nässe",
+  "Geräusche",
+  "Fachbetrieb"
+ ],
+ "bildideen": [
+  "Dunkle Steckdose, Stecker gezogen, Schneeflocke",
+  "Heizung mit durchgestrichenem Blitz",
+  "Eingefrorenes Rohr mit Eiszapfen",
+  "Rohr und Heizkörper mit Wassertropfen",
+  "Heizkörper mit Notenzeichen für Geräusche",
+  "Telefon mit Schraubenschlüssel",
+  "Tropfen, Ohr, Schraubenschlüssel"
+ ],
+ "caption": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 Ohne Strom steht sie still, Leitungen können einfrieren.\nRohre und Heizkörper auf Nässe prüfen 💧 auf ungewöhnliche Geräusche achten 👂 bei Unsicherheit Fachbetrieb fragen 🔧\nHattest du schon mal einen Stromausfall im Winter? 👇\nStimme: KI 🎙️\n#heizung #stromausfall #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-20"
+}

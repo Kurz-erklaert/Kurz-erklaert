@@ -580,6 +580,38 @@
    "thema": "Mythos: Zimmertemperatur um ein Grad senken spart spürbar Heizkosten",
    "kategorie": "Energie",
    "status": "idee"
+  },
+  {
+   "thema": "Mythos: Bei Regen und Nebel lieber nicht lüften",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_47_regenlueften"
+  },
+  {
+   "thema": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_48_stromausfallheizung"
+  },
+  {
+   "thema": "Selten genutzte Zimmer nicht ganz auskühlen lassen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Zeitschaltuhr für Lichterketten und Dekoleuchten",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Spülmaschine: Salz und Klarspüler regelmäßig prüfen",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Tropfender Wasserhahn: Dichtung wechseln",
+   "kategorie": "Haushalt",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."
