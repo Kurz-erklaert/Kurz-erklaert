@@ -536,5 +536,16 @@
   "cover": "covers/s3_45_balkonessen.jpg",
   "name": "Essen im Winter auf dem Balkon lagern",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_48_stromausfallheizung.mp4",
+  "caption": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 Ohne Strom steht sie still, Leitungen können einfrieren.\nRohre und Heizkörper auf Nässe prüfen 💧 auf ungewöhnliche Geräusche achten 👂 bei Unsicherheit Fachbetrieb fragen 🔧 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal einen Stromausfall im Winter? 👇\nStimme: KI 🎙️\n#heizung #stromausfall #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
+  "stil": "text",
+  "cover": "covers/s3_48_stromausfallheizung.jpg",
+  "name": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
+  "hook": "versprechen"
  }
 ]
