@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-20T04:28:15.880827Z",
+ "abgerufen": "2026-12-20T07:40:41.713465Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 101,
+  "media_count": 102,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ax7PABeR-xClO9Wc94Uu"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A09TeEmyBWrYLqs_LEV3"
  },
  "reels": [
+  {
+   "id": "18151020016580492",
+   "timestamp": "2026-12-20T07:39:55+0000",
+   "permalink": "https://www.instagram.com/reel/DhKYvKrvhp2/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18081983552750689",
    "timestamp": "2026-12-19T17:49:20+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet ",
    "insights": {
-    "views": 148,
-    "reach": 134,
+    "views": 152,
+    "reach": 138,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5206,
-    "ig_reels_video_view_total_time": 697707
+    "ig_reels_avg_watch_time": 5094,
+    "ig_reels_video_view_total_time": 703107
    }
   },
   {
