@@ -1,0 +1,22 @@
+{
+ "id": "k21_programmierbares_thermostat",
+ "thema": "Programmierbares Thermostat: Lohnt sich der Tausch?",
+ "kategorie": "Energie",
+ "hook": "frage",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-20",
+ "quellen": [
+  {"titel": "co2online: Thermostate richtig einstellen und smarte Thermostate", "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/thermostate/smarte-thermostate/"},
+  {"titel": "co2online: Heizkosten senken, 10 Prozent weniger durch programmierbare Thermostate", "url": "https://www.co2online.de/presse/heizkosten-senken-10-prozent-weniger-durch-programmierbare-thermostate/"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Heizung", "titel": "Lohnt sich ein programmierbares Thermostat?", "text": "Kosten und Ersparnis laut co2online in 5 Punkten."},
+  {"typ": "punkt", "nr": "1", "titel": "Etwa 10 Prozent weniger Heizkosten", "text": "Laut co2online sind mit programmierbaren Thermostaten rund 10 Prozent Einsparung möglich."},
+  {"typ": "punkt", "nr": "2", "titel": "Einfache Modelle ab 15 bis 30 Euro", "text": "Mit Zusatzfunktionen solltest du laut co2online mindestens 50 bis 60 Euro pro Heizkörper einplanen."},
+  {"typ": "punkt", "nr": "3", "titel": "Beispiel: 70-Quadratmeter-Wohnung", "text": "6 Thermostate für etwa 300 Euro sparen laut co2online rund 150 Euro im Jahr. Nach etwa 2 Jahren ist das Geld drin."},
+  {"typ": "punkt", "nr": "4", "titel": "Wann ist der Tausch fällig?", "text": "Mechanische Thermostate etwa alle 15 Jahre. Auch, wenn bei Stufe 0 weiter heißes Wasser durch den Heizkörper fließt."},
+  {"typ": "punkt", "nr": "5", "titel": "Mieter: alte Thermostate aufheben", "text": "Laut co2online brauchst du keine Genehmigung, bringst die alten Teile aber vor dem Auszug wieder an. Im Zweifel Vermieter fragen."},
+  {"typ": "schluss", "titel": "Etwa 10 Prozent sparen, nach etwa 2 Jahren drin.", "text": "Im Bad tagsüber auf 16 bis 19 Grad absenken. Bei Unsicherheit beim Einbau: Fachbetrieb fragen."}
+ ],
+ "caption": "Programmierbares Thermostat: lohnt sich der Tausch? 🌡️ Laut co2online sparst du damit rund 10 Prozent Heizkosten, einfache Modelle gibt es ab 15 bis 30 Euro.\nIm Beispiel mit 6 Thermostaten sind die etwa 300 Euro nach rund 2 Jahren wieder drin.\nSpeichern, bevor du neue kaufst 🔖\nWie alt sind deine Thermostate? 👇\nQuelle: co2online\n#thermostat #heizkostensparen #heizung #alltagswissen #kurzwissen"
+}
