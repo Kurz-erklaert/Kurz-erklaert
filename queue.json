@@ -525,5 +525,16 @@
   "cover": "covers/s3_46_backofentuer.jpg",
   "name": "Backofentür beim Backen geschlossen lassen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_45_balkonessen.mp4",
+  "caption": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei verlässlich kühlem Wetter ❄️ Sonne und Tauwetter können die Box aufwärmen.\nHöchstens etwa sieben Grad 🌡️ Box im Schatten 📦 Fleisch und Fisch lieber in den Kühlschrank 🧊 Frostempfindliches wie Tomaten bleibt drinnen.\nLagerst du im Winter auch auf dem Balkon? 👇\nStimme: KI 🎙️\n#balkon #lebensmittel #alltagswissen #kurzwissen #küchentipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Essen im Winter auf dem Balkon lagern",
+  "stil": "text",
+  "cover": "covers/s3_45_balkonessen.jpg",
+  "name": "Essen im Winter auf dem Balkon lagern",
+  "hook": "fehler"
  }
 ]
