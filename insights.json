@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-20T07:40:41.713465Z",
+ "abgerufen": "2026-12-20T12:24:37.665394Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 102,
+  "media_count": 103,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A09TeEmyBWrYLqs_LEV3"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZWwrXuE6XSXBdp7VW9z"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Keller im Winter lüften? Das ist sinnvoll ❄️ Kalte Luft hält",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 154,
+    "reach": 132,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5154,
+    "ig_reels_video_view_total_time": 680423
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Kühlschrank Temperatur richtig einstellen 🌡️ Zu kalt kostet ",
    "insights": {
-    "views": 152,
-    "reach": 138,
+    "views": 159,
+    "reach": 143,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5094,
-    "ig_reels_video_view_total_time": 703107
+    "ig_reels_avg_watch_time": 4944,
+    "ig_reels_video_view_total_time": 711967
    }
   },
   {
@@ -640,25 +640,6 @@
     "total_interactions": 16,
     "ig_reels_avg_watch_time": 9792,
     "ig_reels_video_view_total_time": 3505753
-   }
-  },
-  {
-   "id": "18104874185397380",
-   "timestamp": "2026-12-03T17:59:03+0000",
-   "permalink": "https://www.instagram.com/reel/DgfuGH7ilc0/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Brille beschlägt, sobald du reinkommst? 👓 Warme, feuchte Luf",
-   "insights": {
-    "views": 124,
-    "reach": 113,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5840,
-    "ig_reels_video_view_total_time": 671676
    }
   }
  ]
