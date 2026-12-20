@@ -47,11 +47,11 @@
   },
   {
    "zeilen": [
-    "Zweitens: Lüfte drei bis vier Mal",
-    "am Tag, jeweils kurz."
+    "Zweitens: Lüfte mehrmals am Tag,",
+    "jeweils kurz."
    ],
    "schluesselwoerter": [
-    "vier",
+    "mehrmals",
     "kurz."
    ]
   },
@@ -86,17 +86,26 @@
   "Kühle Luft strömt ins Zimmer, wenig Wassertropfen",
   "Warme Luft mit vielen Tropfen, kühle Luft mit wenigen",
   "Weit geöffnetes Fenster, Kippfenster durchgestrichen",
-  "Uhr mit Pfeil, drei bis vier Fenster-Symbole",
+  "Uhr mit Pfeil, mehrere Fenster-Symbole",
   "Heizkörperventil wird zugedreht",
   "Offenes Fenster, Uhr, Ventil"
  ],
- "caption": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft ist meist trockener als warme Raumluft.\nFenster ganz öffnen 🪟 drei- bis viermal am Tag kurz lüften ⏱️ Heizkörperventil beim Lüften zudrehen 🔧\nLüftest du auch bei Regen? 👇\nStimme: KI 🎙️\n#lüften #schimmelvermeiden #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft ist meist trockener als warme Raumluft.\nFenster ganz öffnen 🪟 mehrmals täglich kurz lüften ⏱️ Heizkörperventil beim Lüften zudrehen 🔧\nLüftest du auch bei Regen? 👇\nStimme: KI 🎙️\n#lüften #schimmelvermeiden #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "BMUKN: Richtiges Lüften und Heizen",
+   "url": "https://www.bundesumweltministerium.de/themen/gesundheit/innenraumluft/richtiges-lueften-und-heizen"
+  },
+  {
+   "titel": "ÖKO-TEST: Lüften bei Regen: Ja oder Nein?",
+   "url": "https://www.oekotest.de/freizeit-technik/Lueften-bei-Regen-Ja-oder-Nein-Das-raten-Energie-Experten_15158_1.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "BMUKN: mehrmals täglich Stoßlüften mit weit geöffnetem Fenster, Heizkörper bei geöffnetem Fenster abdrehen. ÖKO-TEST: Lüften bei Regen sinnvoll, kältere Luft meist trockener als warme Raumluft (Winter). Geändert: 'drei bis vier Mal am Tag' durch 'mehrmals am Tag' ersetzt (Quelle nennt keine feste Zahl), Schlüsselwort und Caption angepasst.",
+  "geprueft_am": "2026-12-20"
  },
  "erstellt_am": "2026-12-20"
 }

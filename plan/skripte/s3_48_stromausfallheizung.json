@@ -89,13 +89,18 @@
   "Telefon mit Schraubenschlüssel",
   "Tropfen, Ohr, Schraubenschlüssel"
  ],
- "caption": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 Ohne Strom steht sie still, Leitungen können einfrieren.\nRohre und Heizkörper auf Nässe prüfen 💧 auf ungewöhnliche Geräusche achten 👂 bei Unsicherheit Fachbetrieb fragen 🔧\nHattest du schon mal einen Stromausfall im Winter? 👇\nStimme: KI 🎙️\n#heizung #stromausfall #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 Ohne Strom steht sie still, Leitungen können einfrieren.\nRohre und Heizkörper auf Nässe prüfen 💧 auf ungewöhnliche Geräusche achten 👂 bei Unsicherheit Fachbetrieb fragen 🔧 (Bei Unsicherheit: Fachbetrieb fragen.)\nHattest du schon mal einen Stromausfall im Winter? 👇\nStimme: KI 🎙️\n#heizung #stromausfall #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Was tun bei Stromausfall? Gut vorbereitet und richtig handeln",
+   "url": "https://www.verbraucherzentrale.de/energie/was-tun-bei-stromausfall-gut-vorbereitet-und-richtig-handeln-116320"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale: Heizungen funktionieren ohne Strom nicht; bei Frost können Wasserleitungen einfrieren; nach Wiederanlauf Leitungen und Heizung auf Undichtigkeiten und ungewöhnliche Geräusche beobachten; Schäden zeigen sich oft zeitverzögert. Tipp Fachbetrieb ist sicher (kein Eingriff in die Anlage). Geändert: Pflichtzusatz '(Bei Unsicherheit: Fachbetrieb fragen.)' in Caption ergänzt.",
+  "geprueft_am": "2026-12-20"
  },
  "erstellt_am": "2026-12-20"
 }
