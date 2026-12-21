@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-21T18:12:38.670601Z",
+ "abgerufen": "2026-12-21T20:28:06.194074Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aa0opkaNgcSkPUvHVRKB"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqZ5yGVLWmKFOHNK_oZw"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei ve",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 33,
+    "reach": 27,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 7719,
+    "ig_reels_video_view_total_time": 208433
    }
   },
   {
