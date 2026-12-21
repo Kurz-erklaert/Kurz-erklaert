@@ -1,0 +1,22 @@
+{
+ "id": "k22_sturm_checkliste",
+ "thema": "Sturm: Checkliste für Haus und Balkon",
+ "kategorie": "Wohnen",
+ "hook": "versprechen",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-21",
+ "quellen": [
+  {"titel": "BBK: Sturm (Schutz vor Naturgefahren)", "url": "https://www.bbk.bund.de/DE/Themen/Risikomanagement/Baulicher-Bevoelkerungsschutz/Schutz-vor-Naturgefahren/Sturm/sturm_node.html"},
+  {"titel": "Stadt Nürnberg: Sturm und Unwetter", "url": "https://www.nuernberg.de/internet/notfallvorsorge_katastrophenschutz/sturm_unwetter.html"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Sturm", "titel": "Sturm kommt: Deine Checkliste in 5 Punkten", "text": "Vorher, währenddessen und danach laut BBK."},
+  {"typ": "punkt", "nr": "1", "titel": "Fenster und Türen schließen", "text": "Alle Fenster und Türen zu. Die Stadt Nürnberg nennt zusätzlich die Rollläden."},
+  {"typ": "punkt", "nr": "2", "titel": "Lose Gegenstände sichern", "text": "Mülltonnen, Gartenmöbel, Blumenkästen und Lichterketten rund ums Haus sichern, rät das BBK."},
+  {"typ": "punkt", "nr": "3", "titel": "Auto in die Garage", "text": "Nicht in der Nähe von Häusern oder hohen Bäumen parken, sondern in die Garage stellen."},
+  {"typ": "punkt", "nr": "4", "titel": "Für einen Ausfall vorsorgen", "text": "Taschenlampe und Ersatzbatterien bereitlegen, Handy laden. Strom oder Telefon können ausfallen."},
+  {"typ": "punkt", "nr": "5", "titel": "Während des Sturms drinnen bleiben", "text": "Abstand zu Fenstern halten, Räume direkt unter dem Dachstuhl meiden. Im Notfall: 112."},
+  {"typ": "schluss", "titel": "Vorher sichern, drinnen bleiben.", "text": "Danach Haus auf Schäden prüfen, Schäden fotografieren und die Versicherung informieren."}
+ ],
+ "caption": "Sturm: Was du vorher tun solltest 🌬️ Fenster und Türen schließen, lose Dinge sichern, Auto in die Garage, so rät es das BBK.\nWährend des Sturms bleibst du drinnen und hältst Abstand zu Fenstern.\nSpeichern, bevor das nächste Sturmtief kommt 🔖\nWas steht bei dir auf dem Balkon, das wegfliegen könnte? 👇\nQuellen: BBK, Stadt Nürnberg\n#sturm #unwetter #sturmvorbereitung #alltagswissen #kurzwissen"
+}
