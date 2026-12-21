@@ -547,5 +547,16 @@
   "cover": "covers/s3_48_stromausfallheizung.jpg",
   "name": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_47_regenlueften.mp4",
+  "caption": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft ist meist trockener als warme Raumluft.\nFenster ganz öffnen 🪟 mehrmals täglich kurz lüften ⏱️ Heizkörperventil beim Lüften zudrehen 🔧\nLüftest du auch bei Regen? 👇\nStimme: KI 🎙️\n#lüften #schimmelvermeiden #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Mythos: Bei Regen und Nebel lieber nicht lüften",
+  "stil": "text",
+  "cover": "covers/s3_47_regenlueften.jpg",
+  "name": "Mythos: Bei Regen und Nebel lieber nicht lüften",
+  "hook": "fehler"
  }
 ]
