@@ -27,13 +27,13 @@
   },
   {
    "zeilen": [
-    "Böen können auf ein Gebäude viermal",
-    "so stark wirken wie der Sturm.",
+    "Schon starke Böen können",
+    "Schäden am Haus anrichten.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
     "Böen",
-    "viermal"
+    "Schäden"
    ]
   },
   {
@@ -86,19 +86,32 @@
  "bildideen": [
   "Gekipptes Fenster, Windböe als Pfeile, Wolken",
   "Fenster auf Kipp mit rotem Kreuz",
-  "Gebäude, Pfeile von der Seite, Zahl 4",
+  "Gebäude, Windpfeile von der Seite, Risse",
   "Fenster und Tür geschlossen mit Haken",
   "Balkon mit Stuhl und Blumenkasten, Schnur",
   "Fenster, Person-Symbol mit Abstandspfeil, Wind",
   "Fenster zu, Blumenkasten, Abstandspfeil"
  ],
- "caption": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist es nicht geschlossen, und Böen können viermal so stark wirken wie der Sturm.\nFenster und Türen schließen 🪟 Stühle und Blumenkästen sichern 🪴 im Sturm Abstand von Fenstern halten 🚪 (Bei Schäden: Fachbetrieb fragen.)\nWelche Sturmtipps kennst du? 👇\nStimme: KI 🎙️\n#sturm #fenster #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist es nicht geschlossen, und schon starke Böen können Schäden anrichten.\nFenster und Türen schließen 🪟 Stühle und Blumenkästen sichern 🪴 im Sturm Abstand von Fenstern halten 🚪 (Bei Schäden: Fachbetrieb fragen.)\nWelche Sturmtipps kennst du? 👇\nStimme: KI 🎙️\n#sturm #fenster #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Stadt Nürnberg: Verhalten bei Sturm, Unwetter und Gewitter",
+   "url": "https://www.nuernberg.de/internet/notfallvorsorge_katastrophenschutz/sturm_unwetter.html"
+  },
+  {
+   "titel": "Bezirksamt Pankow Berlin, Katastrophenschutz: Vorsorgen und Handeln bei Stürmen",
+   "url": "https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640373.php"
+  },
+  {
+   "titel": "HLNUG: Factsheet Fenster und Sturm",
+   "url": "https://www.hlnug.de/fileadmin/dokumente/klima/Factsheets_Bauliche_Anpassung/Factsheet_Fenster_Sturm.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Geändert: Behauptung 'Böen wirken viermal so stark wie der Sturm' entfernt (nicht belegt und als Aussage so falsch; Windlast steigt mit dem Quadrat der Geschwindigkeit, nicht pauschal 4-fach). Ersetzt durch 'Schon starke Böen können Schäden anrichten' (HLNUG: Schäden schon bei geringeren Windgeschwindigkeiten). Belegt: Pankow (alle Fenster und Türen schließen, auch Kippfenster; Gegenstände auf Balkonen/Terrassen hereinholen oder sichern; Abstand zu Fenstern), Nürnberg (Türen, Fenster schließen, lose Dinge im Freien sichern, von ungeschützten Fenstern fernhalten), HLNUG (Fenster und Türen müssen geschlossen werden).",
+  "geprueft_am": "2026-12-21"
  },
  "erstellt_am": "2026-12-21"
 }

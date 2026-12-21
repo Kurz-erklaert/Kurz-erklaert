@@ -17,12 +17,12 @@
   },
   {
    "zeilen": [
-    "Nur etwa dreißig bis vierzig Watt.",
+    "Nur wenige Dutzend Watt je Teelicht.",
     "Dein Zimmer braucht viel mehr."
    ],
    "schluesselwoerter": [
-    "dreißig",
-    "vierzig"
+    "Dutzend",
+    "Watt."
    ]
   },
   {
@@ -84,20 +84,33 @@
  ],
  "bildideen": [
   "Einzelnes Teelicht mit kleiner Flamme",
-  "Teelicht, Zahl 30 bis 40 Watt, kleine Wärmewelle",
+  "Teelicht, kleine Wärmewelle, Wort Watt",
   "Kleines Teelicht neben großem Heizkörper",
   "Kerze mit Auge-Symbol",
   "Teelichter unter umgedrehtem Tontopf mit rotem Kreuz",
   "Wassereimer mit durchgestrichenem Symbol",
   "Auge, Topf, Wassertropfen durchgestrichen"
  ],
- "caption": "So viel Wärme gibt ein Teelicht wirklich ab 🕯️ Nur etwa 30 bis 40 Watt, ein Zimmer braucht ein Vielfaches davon.\nKerzen nie allein lassen 👀 nicht dicht unter einen Topf stellen 🫕 Wachsbrand nie mit Wasser löschen 🚫 (Bei Brand: Notruf 112.)\nHast du bei Stromausfall schon mal Kerzen angezündet? 👇\nStimme: KI 🎙️\n#teelicht #stromausfall #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "So viel Wärme gibt ein Teelicht wirklich ab 🕯️ Nur wenige Dutzend Watt, ein Zimmer braucht ein Vielfaches davon.\nKerzen nie allein lassen 👀 nicht dicht unter einen Topf stellen 🫕 Wachsbrand nie mit Wasser löschen 🚫 (Bei Brand: Notruf 112.)\nHast du bei Stromausfall schon mal Kerzen angezündet? 👇\nStimme: KI 🎙️\n#teelicht #stromausfall #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Feuerwehr Nürnberg: Kerzen und Teelichter",
+   "url": "https://www.nuernberg.de/internet/feuerwehr/kerzen_teelichter.html"
+  },
+  {
+   "titel": "Ganter Energie: Teelichtofen, Heizleistung, Kosten und Brandgefahr (zitiert Feuerwehr Nürnberg, Landesfeuerwehrverband Bayern)",
+   "url": "https://ganter-energie.de/teelichtofen/"
+  },
+  {
+   "titel": "Mimikama: Feuerwehr warnt, Teelichtöfen sind brandgefährlich (Feuerwehren Eschborn, Braunschweig u. a.)",
+   "url": "https://www.mimikama.org/feuerwehr-warnt-vor-teelichtoefen/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Geändert: exakte Angabe '30 bis 40 Watt' durch 'wenige Dutzend Watt' ersetzt, da nur Blog-/Ratgeberquellen (rund 30 bis 40 W) und keine Behörde den Wert belegen; Aussage bleibt richtig (Zimmer braucht Hundert- bis Tausende Watt). Belegt: Feuerwehr Nürnberg (Kerzen nie unbeaufsichtigt; größere Mengen brennender Teelichter nie mit Wasser löschen, Paraffin ersticken); Teelichter dicht unter Haube/Topf erhöhen Wachsbrandgefahr, Teelichtöfen laut Feuerwehren brandgefährlich und heizen Raum nicht ausreichend.",
+  "geprueft_am": "2026-12-21"
  },
  "erstellt_am": "2026-12-21"
 }
