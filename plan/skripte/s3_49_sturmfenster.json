@@ -1,0 +1,104 @@
+{
+ "id": "s3_49_sturmfenster",
+ "thema": "Sturm: Fenster schließen und Balkon sichern",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler gefährdet dein",
+    "Fenster bei Sturm."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "Sturm."
+   ]
+  },
+  {
+   "zeilen": [
+    "Es steht auf Kipp.",
+    "Dabei soll es geschlossen sein."
+   ],
+   "schluesselwoerter": [
+    "Kipp.",
+    "geschlossen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Böen können auf ein Gebäude viermal",
+    "so stark wirken wie der Sturm.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Böen",
+    "viermal"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schließ alle Fenster",
+    "und Türen ganz."
+   ],
+   "schluesselwoerter": [
+    "Fenster",
+    "Türen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Sichere Stühle und",
+    "Blumenkästen auf dem Balkon."
+   ],
+   "schluesselwoerter": [
+    "Stühle",
+    "Blumenkästen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Bleib im Sturm",
+    "weg von den Fenstern."
+   ],
+   "schluesselwoerter": [
+    "weg",
+    "Fenstern."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Schließen, sichern, Abstand."
+   ],
+   "schluesselwoerter": [
+    "Schließen",
+    "sichern",
+    "Abstand"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Schließen",
+  "sichern",
+  "Abstand"
+ ],
+ "bildideen": [
+  "Gekipptes Fenster, Windböe als Pfeile, Wolken",
+  "Fenster auf Kipp mit rotem Kreuz",
+  "Gebäude, Pfeile von der Seite, Zahl 4",
+  "Fenster und Tür geschlossen mit Haken",
+  "Balkon mit Stuhl und Blumenkasten, Schnur",
+  "Fenster, Person-Symbol mit Abstandspfeil, Wind",
+  "Fenster zu, Blumenkasten, Abstandspfeil"
+ ],
+ "caption": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist es nicht geschlossen, und Böen können viermal so stark wirken wie der Sturm.\nFenster und Türen schließen 🪟 Stühle und Blumenkästen sichern 🪴 im Sturm Abstand von Fenstern halten 🚪 (Bei Schäden: Fachbetrieb fragen.)\nWelche Sturmtipps kennst du? 👇\nStimme: KI 🎙️\n#sturm #fenster #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-21"
+}

@@ -612,6 +612,38 @@
    "thema": "Tropfender Wasserhahn: Dichtung wechseln",
    "kategorie": "Haushalt",
    "status": "idee"
+  },
+  {
+   "thema": "Sturm: Fenster schließen und Balkon sichern",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_49_sturmfenster"
+  },
+  {
+   "thema": "Teelichter heizen kein Zimmer",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_50_teelichter"
+  },
+  {
+   "thema": "Mythos: Das Kurzprogramm der Spülmaschine spart Energie",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Fernseher: Energiesparmodus senkt den Stromverbrauch",
+   "kategorie": "Technik",
+   "status": "idee"
+  },
+  {
+   "thema": "Reste aufwärmen: Mikrowelle oder Herd",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Duschen statt Baden: Energie und Wasser im Vergleich",
+   "kategorie": "Energie",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."

@@ -1,0 +1,103 @@
+{
+ "id": "s3_50_teelichter",
+ "thema": "Teelichter heizen kein Zimmer",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So viel Wärme gibt ein",
+    "Teelicht wirklich ab."
+   ],
+   "schluesselwoerter": [
+    "Wärme",
+    "Teelicht"
+   ]
+  },
+  {
+   "zeilen": [
+    "Nur etwa dreißig bis vierzig Watt.",
+    "Dein Zimmer braucht viel mehr."
+   ],
+   "schluesselwoerter": [
+    "dreißig",
+    "vierzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Ein Zimmer braucht ein Vielfaches davon.",
+    "Dazu kommt Brandgefahr.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Vielfaches",
+    "Brandgefahr."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lass Kerzen nie",
+    "unbeaufsichtigt brennen."
+   ],
+   "schluesselwoerter": [
+    "unbeaufsichtigt"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stell Teelichter nie",
+    "dicht unter einen Topf."
+   ],
+   "schluesselwoerter": [
+    "Teelichter",
+    "Topf."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Wachsbrand nie",
+    "mit Wasser löschen."
+   ],
+   "schluesselwoerter": [
+    "Wachsbrand",
+    "Wasser"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Aufsicht, Topf, Wasser."
+   ],
+   "schluesselwoerter": [
+    "Aufsicht",
+    "Topf",
+    "Wasser"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Aufsicht",
+  "Topf",
+  "Wasser"
+ ],
+ "bildideen": [
+  "Einzelnes Teelicht mit kleiner Flamme",
+  "Teelicht, Zahl 30 bis 40 Watt, kleine Wärmewelle",
+  "Kleines Teelicht neben großem Heizkörper",
+  "Kerze mit Auge-Symbol",
+  "Teelichter unter umgedrehtem Tontopf mit rotem Kreuz",
+  "Wassereimer mit durchgestrichenem Symbol",
+  "Auge, Topf, Wassertropfen durchgestrichen"
+ ],
+ "caption": "So viel Wärme gibt ein Teelicht wirklich ab 🕯️ Nur etwa 30 bis 40 Watt, ein Zimmer braucht ein Vielfaches davon.\nKerzen nie allein lassen 👀 nicht dicht unter einen Topf stellen 🫕 Wachsbrand nie mit Wasser löschen 🚫 (Bei Brand: Notruf 112.)\nHast du bei Stromausfall schon mal Kerzen angezündet? 👇\nStimme: KI 🎙️\n#teelicht #stromausfall #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-21"
+}
