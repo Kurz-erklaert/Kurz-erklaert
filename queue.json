@@ -558,5 +558,16 @@
   "cover": "covers/s3_47_regenlueften.jpg",
   "name": "Mythos: Bei Regen und Nebel lieber nicht lüften",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_50_teelichter.mp4",
+  "caption": "So viel Wärme gibt ein Teelicht wirklich ab 🕯️ Nur wenige Dutzend Watt, ein Zimmer braucht ein Vielfaches davon.\nKerzen nie allein lassen 👀 nicht dicht unter einen Topf stellen 🫕 Wachsbrand nie mit Wasser löschen 🚫 (Bei Brand: Notruf 112.)\nHast du bei Stromausfall schon mal Kerzen angezündet? 👇\nStimme: KI 🎙️\n#teelicht #stromausfall #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Teelichter heizen kein Zimmer",
+  "stil": "text",
+  "cover": "covers/s3_50_teelichter.jpg",
+  "name": "Teelichter heizen kein Zimmer",
+  "hook": "versprechen"
  }
 ]
