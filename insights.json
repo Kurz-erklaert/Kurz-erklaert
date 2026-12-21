@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-21T12:40:30.085829Z",
+ "abgerufen": "2026-12-21T18:12:38.670601Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 106,
+  "media_count": 107,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4l6pvN0eK_FhdjQ29HJ"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aa0opkaNgcSkPUvHVRKB"
  },
  "reels": [
+  {
+   "id": "18465346678123469",
+   "timestamp": "2026-12-21T18:11:36+0000",
+   "permalink": "https://www.instagram.com/reel/DhOFzfthOdH/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Essen auf dem Balkon lagern? Im Winter klappt das nur bei ve",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17928764130216729",
    "timestamp": "2026-12-21T07:16:17+0000",
@@ -621,25 +640,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 5688,
     "ig_reels_video_view_total_time": 597248
-   }
-  },
-  {
-   "id": "18152403343537395",
-   "timestamp": "2026-12-05T07:06:10+0000",
-   "permalink": "https://www.instagram.com/reel/Dgjs98XNjRu/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Kaffee getrunken und trotzdem nicht wach? ☕ Koffein braucht ",
-   "insights": {
-    "views": 125,
-    "reach": 113,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5756,
-    "ig_reels_video_view_total_time": 661961
    }
   }
  ]
