@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-22T04:38:57.847909Z",
+ "abgerufen": "2026-12-22T07:44:50.437290Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 107,
+  "media_count": 108,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF3oDIclcPKVV5Lerk-B"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOJ1gzPknh8mMU-xW79c"
  },
  "reels": [
+  {
+   "id": "18151489222582913",
+   "timestamp": "2026-12-22T07:43:55+0000",
+   "permalink": "https://www.instagram.com/reel/DhPiyddxlg9/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18465346678123469",
    "timestamp": "2026-12-21T18:11:36+0000",
