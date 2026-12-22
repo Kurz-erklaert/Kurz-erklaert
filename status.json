@@ -1,28 +1,28 @@
 {
-  "stand": "2026-12-21T21:42:00+01:00",
+  "stand": "2026-12-22T21:41:00+01:00",
   "ampel": "gruen",
   "hinweise": [
-    "Veröffentlichung in Ordnung: 50 von 50 erwarteten Posts (Folge 1 plus 49 Slots seit 27.11.).",
-    "Geplante Läufe der letzten 24 h vorhanden und erfolgreich: Reel veröffentlichen (9), Kennzahlen abrufen (3), Produktion (Vorrat auffüllen, 3). Keine fehlgeschlagenen Läufe in den letzten 60.",
-    "Queue: 3 offene Videos (s3_47, s3_48, s3_50), das entspricht 1,5 Tagen Reichweite. Im Rahmen der 2-Tage-Regel, kein Handlungsbedarf.",
-    "Halde: 1 geprüftes Skript noch nicht produziert, 35 produziert, 14 auf reserve.",
-    "Kennzahlen aktuell (Abruf 20:28 UTC, 33 Reels), keine Fehler in den Reels. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
-    "ElevenLabs: 27 Prozent verbraucht (10.679 von 40.000 Zeichen), Reset 23.12.2026.",
-    "Videoprüfung der 3 offenen Videos: OK, Ton zwischen -16,2 und -16,4 LUFS.",
-    "Repository aktiv: letzter Commit heute 20:30 UTC. Hinweis: add_repo war in dieser Sitzung nicht verfügbar, das lokale Repo wurde genutzt."
+    "Veröffentlichung in Ordnung: 52 von 52 erwarteten Posts (Folge 1 plus 51 Slots seit 27.11.).",
+    "Geplante Läufe der letzten 24 h vorhanden und erfolgreich: Reel veröffentlichen (6), Kennzahlen abrufen (2), Produktion (Vorrat auffüllen, 1), Karussell veröffentlichen (5). Keine fehlgeschlagenen Läufe in der Liste der letzten 15.",
+    "Queue: 3 offene Videos (s3_49, s3_50, s3_52), das entspricht 1,5 Tagen Reichweite. Im Rahmen der 2-Tage-Regel, kein Handlungsbedarf.",
+    "Halde: 1 geprüftes Skript noch nicht produziert, 37 produziert, 14 auf reserve.",
+    "Kennzahlen aktuell (Abruf 20:30 UTC, 33 Reels), keine Fehler in den Reels. Meta-Token: Warnung ab 3.1.2027, Ablauf ca. 10.1.2027.",
+    "ElevenLabs: 27 Prozent verbraucht (11.008 von 40.000 Zeichen), Reset 23.12.2026.",
+    "Videoprüfung der 3 offenen Videos: OK, Ton zwischen -16,1 und -16,3 LUFS.",
+    "Hinweis: add_repo war in dieser Sitzung nicht verfügbar, das Repo wurde lokal geklont bzw. aktualisiert."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 50,
-  "posted_erwartet": 50,
-  "letzter_insights_abruf": "2026-12-21T20:28:06Z",
+  "posted_anzahl": 52,
+  "posted_erwartet": 52,
+  "letzter_insights_abruf": "2026-12-22T20:30:21Z",
   "halde": {
     "skript": 0,
     "geprueft": 1,
     "ueberarbeiten": 0,
     "abgelehnt": 0,
-    "produziert": 35,
+    "produziert": 37,
     "reserve": 14
   },
-  "elevenlabs_quote": 0.27
+  "elevenlabs_quote": 0.28
 }
