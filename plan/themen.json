@@ -531,7 +531,8 @@
   {
    "thema": "Schlafzimmertür zu: warme Wohnungsluft bringt Feuchte an kalte Wände",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_52_offenetueren"
   },
   {
    "thema": "Bad nach dem Duschen: Tür zu, Fenster weit auf",
@@ -574,7 +575,8 @@
   {
    "thema": "Lüften bei 0 Grad: drei bis fünf Minuten Stoßlüften reichen",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_51_lueften0grad"
   },
   {
    "thema": "Mythos: Zimmertemperatur um ein Grad senken spart spürbar Heizkosten",
@@ -642,6 +644,16 @@
   },
   {
    "thema": "Duschen statt Baden: Energie und Wasser im Vergleich",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Schimmel in Silikonfugen: Fuge erneuern statt schrubben",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Weihnachtsreste: Heißes Essen kurz abkühlen, dann in den Kühlschrank",
    "kategorie": "Energie",
    "status": "idee"
   }

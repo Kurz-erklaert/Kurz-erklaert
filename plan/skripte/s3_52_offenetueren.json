@@ -1,0 +1,103 @@
+{
+ "id": "s3_52_offenetueren",
+ "thema": "Offene Zimmertüren verteilen Wärme und Feuchte",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So sinkt das Schimmelrisiko im",
+    "kühlen Schlafzimmer."
+   ],
+   "schluesselwoerter": [
+    "Schimmelrisiko",
+    "Schlafzimmer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Offene Türen verteilen Wärme",
+    "und auch Feuchte."
+   ],
+   "schluesselwoerter": [
+    "Wärme",
+    "Feuchte."
+   ]
+  },
+  {
+   "zeilen": [
+    "An kalten Wänden kann sie sich niederschlagen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "kalten",
+    "Wänden"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Halte die Tür zum",
+    "kühlen Raum geschlossen."
+   ],
+   "schluesselwoerter": [
+    "Tür",
+    "geschlossen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Heize jeden Raum",
+    "ein wenig selbst."
+   ],
+   "schluesselwoerter": [
+    "Heize",
+    "selbst."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lüfte morgens fünf",
+    "bis zehn Minuten weit auf."
+   ],
+   "schluesselwoerter": [
+    "morgens",
+    "weit"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Tür zu, selbst heizen, lüften."
+   ],
+   "schluesselwoerter": [
+    "Tür",
+    "heizen",
+    "lüften"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Tür",
+  "heizen",
+  "lüften"
+ ],
+ "bildideen": [
+  "Schlafzimmer mit blauem Rand, Schimmelfleck an der Wand",
+  "Offene Tür, orange Wärmewellen und Wassertropfen strömen in einen kühlen Raum",
+  "Kalte Wand, Tropfen schlagen sich nieder",
+  "Geschlossene Tür mit Haken",
+  "Heizkörper im Raum, Thermometer",
+  "Offenes Fenster, Sonne am Morgen, Uhr",
+  "Tür zu, Heizkörper, Fenster"
+ ],
+ "caption": "So sinkt das Schimmelrisiko im kühlen Schlafzimmer 🛏️ Offene Zimmertüren verteilen Wärme und auch Feuchte.\nTür zum kühlen Raum zu 🚪 jeden Raum selbst heizen 🔥 morgens weit lüften 🪟\nBleibt bei dir die Schlafzimmertür offen oder zu? 👇\nStimme: KI 🎙️\n#schimmel #schlafzimmer #alltagswissen #kurzwissen #wohnen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-22"
+}
