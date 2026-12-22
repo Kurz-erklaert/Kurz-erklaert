@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-22T07:44:50.437290Z",
+ "abgerufen": "2026-12-22T12:35:42.743746Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 108,
+  "media_count": 109,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOJ1gzPknh8mMU-xW79c"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AxAGmrWGInhA8aFbA2A2"
  },
  "reels": [
   {
    "id": "18151489222582913",
    "timestamp": "2026-12-22T07:43:55+0000",
    "permalink": "https://www.instagram.com/reel/DhPiyddxlg9/",
-   "like_count": 0,
+   "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 ",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 116,
+    "reach": 106,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5786,
+    "ig_reels_video_view_total_time": 613358
    }
   },
   {
@@ -640,25 +640,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 4226,
     "ig_reels_video_view_total_time": 460718
-   }
-  },
-  {
-   "id": "17984309154122768",
-   "timestamp": "2026-12-05T17:35:35+0000",
-   "permalink": "https://www.instagram.com/reel/Dgk0_n9pwWh/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Dieser Fehler lässt deinen Badspiegel beschlagen 🚿 Warmer Wa",
-   "insights": {
-    "views": 115,
-    "reach": 103,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5688,
-    "ig_reels_video_view_total_time": 597248
    }
   }
  ]
