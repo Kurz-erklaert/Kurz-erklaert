@@ -1,0 +1,24 @@
+{
+ "id": "k23_heizung_einstellen",
+ "thema": "Heizung richtig einstellen statt Werkseinstellung",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-22",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizung, 10 einfache Tipps zum Heizkosten sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+  }
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Heizung", "titel": "Deine Heizung läuft vielleicht noch auf Werkseinstellung", "text": "Richtig eingestellt spart sie laut Verbraucherzentrale 10 bis 15 Prozent Energie."},
+  {"typ": "punkt", "nr": "1", "titel": "Einstellungen bleiben oft liegen", "text": "Laut Verbraucherzentrale werden sie meist nicht mehr verändert. Im Extremfall läuft die Steuerung noch in der Werkseinstellung."},
+  {"typ": "punkt", "nr": "2", "titel": "Absenkzeiten programmieren", "text": "Nachts oder tagsüber, wenn du arbeitest, kann die Heizung kühler laufen. Die Zeitsteuerung spart laut Verbraucherzentrale am meisten."},
+  {"typ": "punkt", "nr": "3", "titel": "Absenken, nicht ausschalten", "text": "Wer gar nicht heizt, lässt die Innenwände zu stark abkühlen. Dann steigt das Schimmelrisiko."},
+  {"typ": "punkt", "nr": "4", "titel": "Vorlauf so niedrig wie möglich", "text": "Die Heizkurve sollte die Vorlauftemperatur möglichst niedrig halten, sodass der Raum noch warm wird. Das ist knifflig: Fachbetrieb fragen."},
+  {"typ": "punkt", "nr": "5", "titel": "Ausnahme Wärmepumpe", "text": "Wärmepumpen arbeiten ohne Absenkungen in der Regel effizienter. Im Sommer lässt sich die Anlage auf Warmwasserbetrieb stellen."},
+  {"typ": "schluss", "titel": "Einmal einstellen lassen spart 10 bis 15 Prozent", "text": "Zeiten absenken, nicht ausschalten, Vorlauf prüfen lassen. Bei Unsicherheit: Fachbetrieb fragen."}
+ ],
+ "caption": "Heizung richtig einstellen: Laut Verbraucherzentrale spart das 10 bis 15 Prozent Energie. 🔥 Viele Anlagen laufen noch auf Werkseinstellung. Absenken ja, ganz ausschalten nein.\nSpeichern, bevor du die Heizung wieder nur hochdrehst 🔖\nWann hast du zuletzt die Zeiten an deiner Heizung geprüft? 👇\nQuelle: Verbraucherzentrale\n#heizung #heizkostensparen #energiesparen #alltagswissen #kurzwissen"
+}
