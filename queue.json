@@ -580,5 +580,16 @@
   "cover": "covers/s3_49_sturmfenster.jpg",
   "name": "Sturm: Fenster schließen und Balkon sichern",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_52_offenetueren.mp4",
+  "caption": "So sinkt das Schimmelrisiko im kühlen Schlafzimmer 🛏️ Offene Zimmertüren verteilen Wärme und auch Feuchte.\nTür zum kühlen Raum zu 🚪 jeden Raum ausreichend heizen 🔥 morgens weit lüften 🪟\nBleibt bei dir die Schlafzimmertür offen oder zu? 👇\nStimme: KI 🎙️\n#schimmel #schlafzimmer #alltagswissen #kurzwissen #wohnen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Offene Zimmertüren verteilen Wärme und Feuchte",
+  "stil": "text",
+  "cover": "covers/s3_52_offenetueren.jpg",
+  "name": "Offene Zimmertüren verteilen Wärme und Feuchte",
+  "hook": "versprechen"
  }
 ]
