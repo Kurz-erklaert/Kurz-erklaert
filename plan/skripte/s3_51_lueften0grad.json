@@ -7,21 +7,21 @@
  "scenes": [
   {
    "zeilen": [
-    "Dieser Fehler kühlt im Winter",
-    "deine Wände aus: Fenster kippen."
+    "Dieser Fehler kann im Winter",
+    "deine Wand auskühlen: Dauerkippen."
    ],
    "schluesselwoerter": [
-    "kühlt",
-    "kippen."
+    "auskühlen:",
+    "Dauerkippen."
    ]
   },
   {
    "zeilen": [
-    "Gekippt gibt es kaum Luftwechsel,",
-    "aber die Wand kühlt aus."
+    "Dauerhaft gekippt kühlt die Wand",
+    "am Fenster schnell aus."
    ],
    "schluesselwoerter": [
-    "Luftwechsel,",
+    "gekippt",
     "Wand"
    ]
   },
@@ -89,13 +89,22 @@
   "Kalender mit drei Haken am Tag, offenes Fenster",
   "Weit offenes Fenster, Uhr fünf, drei Haken"
  ],
- "caption": "Fenster kippen im Winter? Besser Stoßlüften 🪟 Gekippt gibt es kaum Luftwechsel, aber die Wand kühlt aus.\nFenster weit öffnen 🪟 etwa fünf Minuten lüften ⏱️ mehrmals am Tag wiederholen 🔁\nKippst du im Winter noch dein Fenster? 👇\nStimme: KI 🎙️\n#lüften #stoßlüften #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Gekippt kann die Wand am Fenster auskühlen.\nFenster weit öffnen 🪟 etwa fünf Minuten lüften ⏱️ mehrmals am Tag wiederholen 🔁\nKippst du im Winter noch dein Fenster? 👇\nStimme: KI 🎙️\n#lüften #stoßlüften #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig? Tipps und Tricks zur Schimmelvermeidung",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "Land Brandenburg (MASGF): Richtig lüften und heizen",
+   "url": "https://masgz.brandenburg.de/masgz/de/themen/gesundheit/umweltbezogener-gesundheitsschutz/richtig-lueften-und-heizen/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: Wand entlang gekippter Fenster kann rasch auskühlen (Kondenswasser/Schimmel), Dauerkippen erhöht Heizkosten; Stoßlüften 2-3 mal täglich ca. 5 Minuten bei weit geöffneten Fenstern. Brandenburg MASGF: im Winter 5 bis 10 Minuten weit geöffnet. Geändert: Hook und Ursache von absolut (kühlt aus, kaum Luftwechsel) auf Dauerkippen / kann auskühlen abgeschwächt, da UBA 'kaum Luftwechsel' nicht nennt; Tipp 3 'mehrmals' deckt UBA (2-3 mal täglich).",
+  "geprueft_am": "2026-12-22"
  },
  "erstellt_am": "2026-12-22"
 }

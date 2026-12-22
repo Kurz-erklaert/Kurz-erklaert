@@ -48,11 +48,11 @@
   {
    "zeilen": [
     "Zweitens: Heize jeden Raum",
-    "ein wenig selbst."
+    "ausreichend, ab etwa 17 Grad."
    ],
    "schluesselwoerter": [
     "Heize",
-    "selbst."
+    "17"
    ]
   },
   {
@@ -91,13 +91,22 @@
   "Offenes Fenster, Sonne am Morgen, Uhr",
   "Tür zu, Heizkörper, Fenster"
  ],
- "caption": "So sinkt das Schimmelrisiko im kühlen Schlafzimmer 🛏️ Offene Zimmertüren verteilen Wärme und auch Feuchte.\nTür zum kühlen Raum zu 🚪 jeden Raum selbst heizen 🔥 morgens weit lüften 🪟\nBleibt bei dir die Schlafzimmertür offen oder zu? 👇\nStimme: KI 🎙️\n#schimmel #schlafzimmer #alltagswissen #kurzwissen #wohnen",
- "quellen": [],
- "status": "skript",
+ "caption": "So sinkt das Schimmelrisiko im kühlen Schlafzimmer 🛏️ Offene Zimmertüren verteilen Wärme und auch Feuchte.\nTür zum kühlen Raum zu 🚪 jeden Raum ausreichend heizen 🔥 morgens weit lüften 🪟\nBleibt bei dir die Schlafzimmertür offen oder zu? 👇\nStimme: KI 🎙️\n#schimmel #schlafzimmer #alltagswissen #kurzwissen #wohnen",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig? Tipps und Tricks zur Schimmelvermeidung",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  },
+  {
+   "titel": "Land Brandenburg (MASGF): Richtig lüften und heizen",
+   "url": "https://masgz.brandenburg.de/masgz/de/themen/gesundheit/umweltbezogener-gesundheitsschutz/richtig-lueften-und-heizen/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: kühlere Räume durch geschlossene Türen von wärmeren trennen, Tür zu kühleren Schlafzimmern geschlossen halten (Kondensfeuchte an kühlen Oberflächen); Schlafzimmer morgens 5-10 Minuten lüften. Brandenburg MASGF: alle Räume ausreichend heizen, mind. 17 Grad, Türen zu weniger beheizten Räumen schließen. Geändert: Tipp 2 'ein wenig selbst heizen' (vage) durch belegte Angabe 'ausreichend, ab etwa 17 Grad' ersetzt, Caption angepasst.",
+  "geprueft_am": "2026-12-22"
  },
  "erstellt_am": "2026-12-22"
 }
