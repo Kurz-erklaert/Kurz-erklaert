@@ -569,5 +569,16 @@
   "cover": "covers/s3_50_teelichter.jpg",
   "name": "Teelichter heizen kein Zimmer",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_49_sturmfenster.mp4",
+  "caption": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist es nicht geschlossen, und schon starke Böen können Schäden anrichten.\nFenster und Türen schließen 🪟 Stühle und Blumenkästen sichern 🪴 im Sturm Abstand von Fenstern halten 🚪 (Bei Schäden: Fachbetrieb fragen.)\nWelche Sturmtipps kennst du? 👇\nStimme: KI 🎙️\n#sturm #fenster #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Sturm: Fenster schließen und Balkon sichern",
+  "stil": "text",
+  "cover": "covers/s3_49_sturmfenster.jpg",
+  "name": "Sturm: Fenster schließen und Balkon sichern",
+  "hook": "fehler"
  }
 ]
