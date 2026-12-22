@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-22T12:35:42.743746Z",
+ "abgerufen": "2026-12-22T18:17:59.857753Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 109,
+  "media_count": 110,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AxAGmrWGInhA8aFbA2A2"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXKFOtYhex0EdTi4jJDu"
  },
  "reels": [
+  {
+   "id": "18133883275855180",
+   "timestamp": "2026-12-22T18:17:00+0000",
+   "permalink": "https://www.instagram.com/reel/DhQrOQNB-Sb/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft is",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18151489222582913",
    "timestamp": "2026-12-22T07:43:55+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Stromausfall bei Frost: So prüfst du danach deine Heizung 🔥 ",
    "insights": {
-    "views": 116,
+    "views": 117,
     "reach": 106,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5786,
-    "ig_reels_video_view_total_time": 613358
+    "ig_reels_avg_watch_time": 5690,
+    "ig_reels_video_view_total_time": 614609
    }
   },
   {
@@ -621,25 +640,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4275,
     "ig_reels_video_view_total_time": 448902
-   }
-  },
-  {
-   "id": "18019795415994753",
-   "timestamp": "2026-12-06T07:42:49+0000",
-   "permalink": "https://www.instagram.com/reel/DgmV9IjIdKZ/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "LED-Lichterkette statt Glühlampen: So wird deine Weihnachtsb",
-   "insights": {
-    "views": 113,
-    "reach": 107,
-    "likes": 1,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4226,
-    "ig_reels_video_view_total_time": 460718
    }
   }
  ]
