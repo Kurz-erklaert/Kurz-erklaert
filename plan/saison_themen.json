@@ -1,60 +1,60 @@
 {
- "stand": "2026-12-20",
- "herkunft_hinweis": "Firecrawl: Google Trends DE (trending now 168 h; aufsteigende Suchanfragen 1 Monat für Schimmel, Heizung, Lüften, Strom), firecrawl_search zu Verbraucherzentrale, Umweltbundesamt, co2online und Wetter-/DWD-Prognosen, abgerufen 20.12.2026. Alle sechs Themen aus Energie/Haushalt/Winter oder Mythos-vs-Fakt (mindestens 4 von 6 Energie, Haushalt oder Winter). Alle Themen der Runde vom 18.12. sind inzwischen produziert und entfallen. Lüften und Schimmel nicht direkt nacheinander veröffentlichen. Schimmel-Thema: Spiritus nicht empfehlen, ab 0,5 m² Fachbetrieb. Faktenkern jeweils vom Faktenprüfer mit eigener Quelle zu belegen.",
+ "stand": "2026-12-22",
+ "herkunft_hinweis": "Firecrawl (Credits ok): Google Trends DE Trending Now 168 h (Abruf 22.12.2026; u. a. 'kältewelle' 20.000+ Suchen +700 % ab 21.12., 'heizung' 50.000 +400 %, 'kamin' +1.000 %, 'stromausfall' +800 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom, firecrawl_search (Verbraucherzentrale Heizkosten-Tipps, DWD-Winterausblick: eher milder Winter, Kälte im Spätwinter möglich). Stromausfall-, Sturm-, Regenlüften- und Teelicht-Themen der Runde vom 20.12. sind produziert und entfallen. Fünf von sechs Themen Energie/Haushalt/Winter, zwei davon Mythos-vs-Fakt. Lüften und Schimmel nicht direkt nacheinander veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen. Kamin/Feuerwerk bewusst nicht aufgenommen (sicherheitskritisch, schwer zu zeichnen).",
  "themen": [
   {
-   "thema": "Mythos: Bei Regen und Nebel lieber nicht lüften",
-   "anlass": "'richtig lüften und heizen im winter' und 'wie oft im winter lüften' (+130 %) steigen in Google Trends DE (1 Monat, Abruf 20.12.2026); 'schimmel trotz lüften und heizen' Breakout; bis zum 4. Advent mild und nass (DWD-Prognosen, Dez. 2026)",
-   "bis_datum": "2026-12-24",
-   "hook_idee": "Draußen nass und neblig? Dann bleibt das Fenster zu. Falsch gedacht.",
-   "faktenkern": "Auch bei Regen oder Nebel senkt Stoßlüften die Feuchte in der Wohnung, weil kühlere Außenluft absolut weniger Wasser enthält als warme Raumluft; drei- bis viermal täglich etwa fünf bis zehn Minuten weit öffnen, nicht kippen.",
-   "quelle_hinweis": "Verbraucherzentrale 'Heizen und Lüften: So geht's richtig'; Umweltbundesamt 'Richtig lüften'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Mythos: Hausmittel töten Schimmel an der Wand dauerhaft",
-   "anlass": "Schimmel-Suchen steigen: 'fruchtsäure gegen schimmel', 'brennspiritus gegen schimmel' Breakout, 'hausmittel gegen schimmel an der Wand' +2.050 %, 'was tun bei schimmel an der wand' +4.100 % (Google Trends DE, 1 Monat, Abruf 20.12.2026)",
-   "bis_datum": "2026-12-27",
-   "hook_idee": "Schimmel weggewischt und nach zwei Wochen ist er wieder da? Das ist der Grund.",
-   "faktenkern": "Hausmittel beseitigen nur den sichtbaren Belag; ohne Beseitigung der Feuchtigkeitsursache kommt Schimmel wieder. Laut Umweltbundesamt kann kleiner, oberflächlicher Befall (unter etwa 0,5 m²) selbst entfernt werden, bei größeren Flächen Fachbetrieb. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "Umweltbundesamt 'Was tun bei Schimmel in meiner Wohnung?' und Schimmelleitfaden; Faktenprüfer prüft Flächengrenze und Mittelwahl (Brandgefahr bei Spiritus nicht empfehlen)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Nach Stromausfall bei Frost: Wasserleitungen und Heizung prüfen",
-   "anlass": "'stromausfall' +700 % (Würzburg 18.12., Schwerin 19.12.2026), 'energiearmut' und 'bundesnetzagentur 50 kraftwerke' in Trending Now DE (7 Tage, Abruf 20.12.2026); Verbraucherzentrale-Ratgeber zum Stromausfall; Frostrisiko möglich (Polarwirbel-Meldungen, 'schneesturm' 100.000 Suchen ab 14.12.2026)",
+   "thema": "Lüften bei 0 Grad: Wie lange reicht Stoßlüften?",
+   "anlass": "'wie lange lüften bei 0 grad' Breakout (Google Trends DE, related_queries Lüften, 1 Monat, Abruf 22.12.2026); 'wie oft sollte man lüften' +500 %; 'schimmel trotz lüften und heizen' Breakout",
    "bis_datum": "2026-12-26",
-   "hook_idee": "Strom war weg und wieder da? Dann schau jetzt auf die Heizung.",
-   "faktenkern": "Heizungen laufen ohne Strom nicht; bei Frost können Wasserleitungen einfrieren. Nach dem Wiederanlaufen Leitungen und Heizung auf Undichtigkeiten und ungewöhnliche Geräusche prüfen, Schäden zeigen sich oft verzögert. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "Verbraucherzentrale 'Was tun bei Stromausfall? Gut vorbereitet und richtig handeln' (verbraucherzentrale.de/energie/was-tun-bei-stromausfall-gut-vorbereitet-und-richtig-handeln-116320)",
+   "hook_idee": "Draußen null Grad. Wie lange darf das Fenster auf sein? Nicht so lange wie du denkst.",
+   "faktenkern": "Im Winter genügen etwa fünf Minuten Stoßlüften mit weit geöffnetem Fenster, mehrmals täglich; kippen kühlt Wände aus und lüftet kaum.",
+   "quelle_hinweis": "Umweltbundesamt 'Richtig lüften' (Lüftungszeiten je Jahreszeit); Verbraucherzentrale Heizen und Lüften",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Wintersonnenwende: kürzester Tag, aber nicht der früheste Sonnenuntergang",
-   "anlass": "'wintersonnenwende' 10.000+ Suchen, +100 % (Google Trends DE, Trending Now 7 Tage, ab 16.12.2026); Sonnenwende am Montag, 21.12.2026 (Abendstunden MEZ)",
-   "bis_datum": "2026-12-23",
-   "hook_idee": "Kürzester Tag des Jahres. Aber die Sonne ging schon früher unter.",
-   "faktenkern": "Zur Wintersonnenwende ist der Tag am kürzesten, doch der früheste Sonnenuntergang liegt schon einige Tage davor und der späteste Sonnenaufgang erst Anfang Januar; ab dann werden die Tage wieder länger.",
-   "quelle_hinweis": "timeanddate.com Sonnenzeiten für einen deutschen Ort (z. B. Berlin, Dezember 2026); Faktenprüfer nennt konkrete Daten für Berlin",
+   "thema": "Mythos: Offene Zimmertüren verteilen die Wärme gleichmäßig",
+   "anlass": "'kältewelle' 20.000+ Suchen, +700 % ab 21.12.2026 und 'heizung' 50.000 +400 % (Trending Now DE, Abruf 22.12.2026); Mythos-vs-Fakt-Muster aus plan/konkurrenz_ergebnis.json",
+   "bis_datum": "2026-12-27",
+   "hook_idee": "Alle Türen auf, dann wird es überall warm? Genau das macht es kälter.",
+   "faktenkern": "Warme Luft strömt in kühlere Räume und bringt ihre Feuchte mit; an kalten Wänden kann sie kondensieren und Schimmel fördern. Besser Türen zu kühleren Räumen geschlossen halten und jeden Raum eigens temperieren.",
+   "quelle_hinweis": "Umweltbundesamt Schimmelleitfaden / 'Schimmel in der Wohnung'; Verbraucherzentrale Heizen und Lüften",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Sturm: Kippfenster und Balkon vorher sichern",
-   "anlass": "'atlantik orkan' 20.000+ Suchen, +1.000 % (Trending Now DE, ab 19.12.2026), 'unwetter' +1.000 %, 'schneesturm' 100.000 Suchen (ab 14.12.2026); Sturmtief zum 4. Advent",
-   "bis_datum": "2026-12-24",
-   "hook_idee": "Sturm kommt. Dein Kippfenster ist ein Risiko. Warum?",
-   "faktenkern": "Bei Sturm Fenster und Türen schließen statt kippen, damit Böen keine Scheiben oder Rahmen beschädigen; lose Gegenstände auf Balkon und Terrasse (Töpfe, Deko, Stühle) sichern oder hereinholen. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "Deutscher Wetterdienst Warnhinweise; BBK 'Sturm: Verhaltenstipps'; Faktenprüfer belegt mit BBK-Seite",
+   "thema": "Ein Grad weniger heizen spart rund sechs Prozent",
+   "anlass": "'heizung auf 2 wieviel grad' +100 %, 'heizung' 50.000 Suchen +400 % (Google Trends DE, Abruf 22.12.2026); Verbraucherzentrale 'Heizung: 10 einfache Tipps zum Heizkosten sparen' (Abruf 22.12.2026) nennt Einsparung pro Grad",
+   "bis_datum": "2026-12-29",
+   "hook_idee": "Ein einziges Grad weniger. Wie viel Geld das im Winter bringt?",
+   "faktenkern": "Ein Grad weniger Raumtemperatur senkt die Heizkosten um etwa sechs Prozent; Faktenprüfer belegt den Prozentwert mit der Verbraucherzentrale-Seite.",
+   "quelle_hinweis": "verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Mythos: Mit Teelichtern lässt sich ein Zimmer beheizen",
-   "anlass": "Stromausfall- und Blackout-Suchen (Stromausfall +700 %, 'bundesnetzagentur 50 kraftwerke' Trending Now DE, 7 Tage, Abruf 20.12.2026); Ratgeber 'Heizen ohne Strom' erscheinen aktuell (Websuche 20.12.2026); Verbraucherzentrale warnt: Kerzen nie unbeaufsichtigt, regelmäßig lüften",
-   "bis_datum": "2026-12-28",
-   "hook_idee": "Strom weg, Heizung aus. Ein paar Teelichter reichen? Nein.",
-   "faktenkern": "Teelichter geben nur sehr wenig Wärme ab und heizen ein Zimmer nicht spürbar; Kerzen verbrauchen Sauerstoff und sind ein Brandrisiko, deshalb nie unbeaufsichtigt brennen lassen und regelmäßig lüften. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "Verbraucherzentrale Stromausfall-Ratgeber (Hinweis zu Kerzen); Faktenprüfer prüft Heizleistung eines Teelichts (Größenordnung) und Quelle",
+   "thema": "Schimmel in Silikonfugen: Fuge erneuern statt schrubben",
+   "anlass": "'schimmel von silikonfugen entfernen' +1.300 %, 'weißer schimmel wand' Breakout, 'schimmel schock' +600 % (Google Trends DE, related_queries Schimmel, Abruf 22.12.2026)",
+   "bis_datum": "2026-12-30",
+   "hook_idee": "Schwarze Fugen im Bad. Du schrubbst und sie kommen wieder. Darum.",
+   "faktenkern": "Schimmel dringt in Silikon ein und lässt sich oft nicht vollständig entfernen; dann hilft meist nur die Fuge neu zu ziehen, danach das Bad nach dem Duschen gut lüften. Bei großflächigem Befall: Fachbetrieb fragen.",
+   "quelle_hinweis": "Umweltbundesamt Schimmelleitfaden; Verbraucherzentrale Schimmel im Bad; Faktenprüfer prüft Aussage zu Silikon",
    "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Weihnachtsreste: Heißes Essen erst kurz abkühlen, dann in den Kühlschrank",
+   "anlass": "Weihnachtsfeiertage 24. bis 26.12.2026 (Kalender); 'weihnachtsgeschäft' und Festessen-Suchen in Trending Now DE (Abruf 22.12.2026); Themenidee noch offen in plan/themen.json",
+   "bis_datum": "2026-12-27",
+   "hook_idee": "Reste vom Festessen noch dampfend in den Kühlschrank? Das kostet Strom.",
+   "faktenkern": "Heiße Speisen heizen den Kühlschrank auf und erhöhen den Stromverbrauch; kurz abkühlen lassen (etwa eine bis zwei Stunden bei Raumtemperatur) und dann kühlen. Faktenprüfer belegt Zeitrahmen und Hygienehinweis.",
+   "quelle_hinweis": "Verbraucherzentrale Kühlschrank/Lebensmittelhygiene; co2online Kühlschrank-Tipps",
+   "herkunft": "kalender"
+  },
+  {
+   "thema": "Zeitschaltuhr für Lichterketten: Nachts kein Strom für Deko",
+   "anlass": "Lichterketten laufen bis Anfang Januar (Kalender, Weihnachtszeit 2026); Strom-Suchen steigen (related_queries Strom, Abruf 22.12.2026); Themenidee noch offen in plan/themen.json",
+   "bis_datum": "2026-12-29",
+   "hook_idee": "Lichterkette läuft die ganze Nacht? Das merkst du auf der Rechnung.",
+   "faktenkern": "Auch sparsame LED-Lichterketten summieren sich bei Dauerbetrieb; eine Zeitschaltuhr schaltet sie nachts ab und spart Strom. Faktenprüfer nennt eine belegte Rechnung (Watt mal Stunden).",
+   "quelle_hinweis": "co2online Weihnachtsbeleuchtung; Verbraucherzentrale Strom sparen",
+   "herkunft": "kalender"
   }
  ]
 }
