@@ -1,0 +1,99 @@
+{
+ "id": "s3_54_einsgradweniger",
+ "thema": "Heizkosten sparen: ein Grad weniger",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So sparst du Heizkosten:",
+    "ein Grad weniger."
+   ],
+   "schluesselwoerter": [
+    "Heizkosten:",
+    "Grad"
+   ]
+  },
+  {
+   "zeilen": [
+    "Ein Grad weniger senkt",
+    "die Kosten um etwa sechs Prozent."
+   ],
+   "schluesselwoerter": [
+    "Grad",
+    "sechs"
+   ]
+  },
+  {
+   "zeilen": [
+    "Das gilt für jeden Raum, den du heizt.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "jeden"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Stell das Thermometer",
+    "auf zwanzig Grad."
+   ],
+   "schluesselwoerter": [
+    "zwanzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Dreh das Thermostat",
+    "nur ein kleines Stück zurück."
+   ],
+   "schluesselwoerter": [
+    "Thermostat"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Zieh dir",
+    "einfach einen Pullover an."
+   ],
+   "schluesselwoerter": [
+    "Pullover"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Zwanzig, Thermostat, Pullover."
+   ],
+   "schluesselwoerter": [
+    "Zwanzig",
+    "Thermostat",
+    "Pullover"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Zwanzig",
+  "Thermostat",
+  "Pullover"
+ ],
+ "bildideen": [
+  "Heizkörper-Thermostat, Zahl minus eins Grad, Münzen fallen",
+  "Thermometer fällt um ein Grad, Sechs-Prozent-Schild",
+  "Mehrere Räume im Grundriss mit Thermometern",
+  "Raumthermometer zeigt zwanzig Grad",
+  "Thermostat-Drehknopf wird ein Stück zurückgedreht",
+  "Pullover neben Heizkörper",
+  "Thermometer zwanzig, Thermostat, Pullover"
+ ],
+ "caption": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt die Kosten um etwa sechs Prozent.\nZwanzig Grad im Wohnraum 🛋️ Thermostat ein Stück zurückdrehen 🔧 Pullover statt Heizen 🧶\nWie warm heizt du? 👇\nStimme: KI 🎙️\n#heizkostensparen #heizung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-23"
+}

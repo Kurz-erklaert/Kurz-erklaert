@@ -1,0 +1,100 @@
+{
+ "id": "s3_53_weihnachtsreste",
+ "thema": "Weihnachtsreste abkühlen lassen",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler heizt deinen",
+    "Kühlschrank auf: Dampfende Reste."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "Reste."
+   ]
+  },
+  {
+   "zeilen": [
+    "Heißes Essen wärmt den Kühlschrank",
+    "von innen auf und kostet Strom."
+   ],
+   "schluesselwoerter": [
+    "wärmt",
+    "Strom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Auch Milch und Käse im Fach werden wärmer.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "wärmer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lass die Reste",
+    "kurz abkühlen."
+   ],
+   "schluesselwoerter": [
+    "abkühlen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stell sie flach",
+    "in eine Schale."
+   ],
+   "schluesselwoerter": [
+    "flach"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Höchstens zwei Stunden",
+    "draußen, dann kühlen."
+   ],
+   "schluesselwoerter": [
+    "zwei",
+    "Stunden"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abkühlen, flach, zwei Stunden."
+   ],
+   "schluesselwoerter": [
+    "Abkühlen",
+    "flach",
+    "zwei"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abkühlen",
+  "flach",
+  "zwei"
+ ],
+ "bildideen": [
+  "Dampfende Schüssel mit Resten vor offenem Kühlschrank, Thermometer steigt",
+  "Kühlschrank mit heißer Schüssel, rotes Thermometer und Stromblitz",
+  "Heiße Schüssel neben Milch und Käse im Fach, Wärmepfeile",
+  "Schüssel auf Tisch, Dampf lässt nach",
+  "Flache breite Schale mit Resten",
+  "Uhr mit Zeiger auf zwei Stunden, Schale daneben",
+  "Schale, Uhr zwei, Kühlschrank mit Haken"
+ ],
+ "caption": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kurz abkühlen lassen 🍽️ Heißes Essen wärmt das Gerät und kostet Strom.\nReste kurz abkühlen lassen 🌡️ in flache Schale füllen 🥣 höchstens zwei Stunden draußen, dann kühlen ⏱️\nWas gibt es bei dir an Resten? 👇\nStimme: KI 🎙️\n#weihnachtsreste #kühlschrank #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-23"
+}

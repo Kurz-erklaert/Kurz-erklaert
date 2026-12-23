@@ -581,7 +581,8 @@
   {
    "thema": "Mythos: Zimmertemperatur um ein Grad senken spart spürbar Heizkosten",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_54_einsgradweniger"
   },
   {
    "thema": "Mythos: Bei Regen und Nebel lieber nicht lüften",
@@ -655,6 +656,17 @@
   {
    "thema": "Weihnachtsreste: Heißes Essen kurz abkühlen, dann in den Kühlschrank",
    "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_53_weihnachtsreste"
+  },
+  {
+   "thema": "Mythos: Thermostat auf Stufe fünf heizt den Raum nicht schneller",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Zugluft am Fenster: Dichtband erneuern",
+   "kategorie": "Wohnen",
    "status": "idee"
   }
  ],
