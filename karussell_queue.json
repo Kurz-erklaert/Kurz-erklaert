@@ -351,5 +351,21 @@
    "karussell/k23_heizung_einstellen/07.jpg"
   ],
   "caption": "Heizung richtig einstellen: Laut Verbraucherzentrale spart das 10 bis 15 Prozent Energie. 🔥 Viele Anlagen laufen noch auf Werkseinstellung. Absenken ja, ganz ausschalten nein.\nSpeichern, bevor du die Heizung wieder nur hochdrehst 🔖\nWann hast du zuletzt die Zeiten an deiner Heizung geprüft? 👇\nQuelle: Verbraucherzentrale\n#heizung #heizkostensparen #energiesparen #alltagswissen #kurzwissen"
+ },
+ {
+  "id": "k24_weihnachtsreste",
+  "name": "Weihnachtsreste: Fehler im Kühlschrank",
+  "hook": "fehler",
+  "kategorie": "Energie",
+  "bilder": [
+   "karussell/k24_weihnachtsreste/01.jpg",
+   "karussell/k24_weihnachtsreste/02.jpg",
+   "karussell/k24_weihnachtsreste/03.jpg",
+   "karussell/k24_weihnachtsreste/04.jpg",
+   "karussell/k24_weihnachtsreste/05.jpg",
+   "karussell/k24_weihnachtsreste/06.jpg",
+   "karussell/k24_weihnachtsreste/07.jpg"
+  ],
+  "caption": "Weihnachtsreste direkt heiß in den Kühlschrank? 🎄 Besser erst abkühlen lassen: Das vermeidet Vereisung, und schon 5 Millimeter Eis erhöhen den Verbrauch um rund 30 Prozent.\nSpeichern, bevor die Reste-Tage losgehen 🔖\nWas landet bei dir als Erstes im Kühlschrank? 👇\nQuellen: co2online, Verbraucherzentrale\n#kühlschrank #weihnachtsreste #stromsparen #alltagswissen #kurzwissen"
  }
 ]

@@ -1,0 +1,23 @@
+{
+ "id": "k24_weihnachtsreste",
+ "thema": "Weihnachtsreste: Fehler im Kühlschrank",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-23",
+ "quellen": [
+  {"titel": "co2online: Stromverbrauch Kühlschrank", "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/kuehlschrank/"},
+  {"titel": "Verbraucherzentrale: Hygiene in der Küche", "url": "https://www.verbraucherzentrale.de/node/8338"},
+  {"titel": "Verbraucherzentrale: Lebensmittel sicher einkaufen und lagern", "url": "https://www.verbraucherzentrale.de/lebensmittelproduktion/lebensmittel-sicher-einkaufen-und-lagern-8336"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Weihnachtsreste", "titel": "5 Fehler bei Weihnachtsresten", "text": "Vom Abkühlen bis zum Aufwärmen."},
+  {"typ": "punkt", "nr": "1", "titel": "Nicht heiß hineinstellen", "text": "Speisen kommen nur abgekühlt in den Kühlschrank. Warmes Essen fördert Kondenswasser und Vereisung."},
+  {"typ": "punkt", "nr": "2", "titel": "Eis kostet Strom", "text": "Fünf Millimeter Eis im Gefrierfach erhöhen den Verbrauch um rund 30 Prozent."},
+  {"typ": "punkt", "nr": "3", "titel": "Tür nicht lange offen lassen", "text": "Jedes Öffnen lässt Kälte entweichen. Das kostet im Schnitt bis zu 7 Euro und etwa 12 Kilogramm CO2 pro Jahr."},
+  {"typ": "punkt", "nr": "4", "titel": "Abdecken und bald essen", "text": "Reste gehören in geschlossene Behälter. Gegarte Reste im Kühlschrank innerhalb von zwei bis drei Tagen essen."},
+  {"typ": "punkt", "nr": "5", "titel": "Gut durcherhitzen", "text": "Vor dem Essen erneut durcherhitzen. In der Mikrowelle gleichmäßig erwärmen und zwischendurch umrühren."},
+  {"typ": "schluss", "titel": "Abkühlen, abdecken, durcherhitzen", "text": "Und der Kühlschrank bleibt bei höchstens 7 Grad. Das ist laut co2online der optimale Wert."}
+ ],
+ "caption": "Weihnachtsreste direkt heiß in den Kühlschrank? 🎄 Besser erst abkühlen lassen: Das vermeidet Vereisung, und schon 5 Millimeter Eis erhöhen den Verbrauch um rund 30 Prozent.\nSpeichern, bevor die Reste-Tage losgehen 🔖\nWas landet bei dir als Erstes im Kühlschrank? 👇\nQuellen: co2online, Verbraucherzentrale\n#kühlschrank #weihnachtsreste #stromsparen #alltagswissen #kurzwissen"
+}
