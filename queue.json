@@ -591,5 +591,16 @@
   "cover": "covers/s3_52_offenetueren.jpg",
   "name": "Offene Zimmertüren verteilen Wärme und Feuchte",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_51_lueften0grad.mp4",
+  "caption": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Gekippt kann die Wand am Fenster auskühlen.\nFenster weit öffnen 🪟 etwa fünf Minuten lüften ⏱️ mehrmals am Tag wiederholen 🔁\nKippst du im Winter noch dein Fenster? 👇\nStimme: KI 🎙️\n#lüften #stoßlüften #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Lüften im Winter: Stoßlüften statt Kippen",
+  "stil": "text",
+  "cover": "covers/s3_51_lueften0grad.jpg",
+  "name": "Lüften im Winter: Stoßlüften statt Kippen",
+  "hook": "fehler"
  }
 ]
