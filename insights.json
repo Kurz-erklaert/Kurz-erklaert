@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-23T12:35:34.990903Z",
+ "abgerufen": "2026-12-23T17:32:41.608556Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 112,
+  "media_count": 113,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ab_VW60-EBticZC15Dvo"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Au3knUtpIQCRZcmvQxIP"
  },
  "reels": [
+  {
+   "id": "18405155926162134",
+   "timestamp": "2026-12-23T17:31:38+0000",
+   "permalink": "https://www.instagram.com/reel/DhTK2j2g5V5/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist e",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18607880830067928",
    "timestamp": "2026-12-23T07:43:08+0000",
@@ -621,25 +640,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 6816,
     "ig_reels_video_view_total_time": 852037
-   }
-  },
-  {
-   "id": "18057194927820261",
-   "timestamp": "2026-12-07T07:34:25+0000",
-   "permalink": "https://www.instagram.com/reel/Dgo5yirhsNH/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Dieser Fehler macht dein Heizen oft unnötig teuer 🔥 Das Ther",
-   "insights": {
-    "views": 141,
-    "reach": 132,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5434,
-    "ig_reels_video_view_total_time": 711856
    }
   }
  ]
