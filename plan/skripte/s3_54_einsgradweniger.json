@@ -17,8 +17,8 @@
   },
   {
    "zeilen": [
-    "Ein Grad weniger senkt",
-    "die Kosten um etwa sechs Prozent."
+    "Ein Grad weniger senkt den Verbrauch",
+    "um etwa sechs Prozent."
    ],
    "schluesselwoerter": [
     "Grad",
@@ -27,7 +27,7 @@
   },
   {
    "zeilen": [
-    "Das gilt für jeden Raum, den du heizt.",
+    "Das gilt meist für jeden Raum, den du heizt.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
@@ -36,8 +36,8 @@
   },
   {
    "zeilen": [
-    "Erstens: Stell das Thermometer",
-    "auf zwanzig Grad."
+    "Erstens: Heiz das Wohnzimmer",
+    "auf etwa zwanzig Grad."
    ],
    "schluesselwoerter": [
     "zwanzig"
@@ -82,18 +82,27 @@
   "Heizkörper-Thermostat, Zahl minus eins Grad, Münzen fallen",
   "Thermometer fällt um ein Grad, Sechs-Prozent-Schild",
   "Mehrere Räume im Grundriss mit Thermometern",
-  "Raumthermometer zeigt zwanzig Grad",
+  "Wohnzimmer mit Raumthermometer, Anzeige zwanzig Grad",
   "Thermostat-Drehknopf wird ein Stück zurückgedreht",
   "Pullover neben Heizkörper",
   "Thermometer zwanzig, Thermostat, Pullover"
  ],
- "caption": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt die Kosten um etwa sechs Prozent.\nZwanzig Grad im Wohnraum 🛋️ Thermostat ein Stück zurückdrehen 🔧 Pullover statt Heizen 🧶\nWie warm heizt du? 👇\nStimme: KI 🎙️\n#heizkostensparen #heizung #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt den Verbrauch um etwa sechs Prozent.\nWohnzimmer etwa zwanzig Grad 🛋️ Thermostat ein Stück zurückdrehen 🔧 Pullover statt Heizen 🧶\nWie warm heizt du? 👇\nStimme: KI 🎙️\n#heizkostensparen #heizung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizung: 10 einfache Tipps zum Heizkosten sparen",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale: ein Grad weniger Raumtemperatur reduziert den Verbrauch um rund 6 Prozent; Richtwert Wohnzimmer 20 Grad. UBA: jedes Grad weniger spart Heizenergie. Geändert: 'Kosten' zu 'Verbrauch' (Quelle nennt Verbrauch), 'meist' bei 'jeden Raum', Tipp 1 von 'Thermometer auf zwanzig Grad stellen' (fachlich unscharf) zu 'Wohnzimmer auf etwa zwanzig Grad heizen', Caption angepasst.",
+  "geprueft_am": "2026-12-23"
  },
  "erstellt_am": "2026-12-23"
 }

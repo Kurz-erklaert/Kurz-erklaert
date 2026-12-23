@@ -27,7 +27,7 @@
   },
   {
    "zeilen": [
-    "Auch Milch und Käse im Fach werden wärmer.",
+    "Auch Milch und Käse daneben werden etwas wärmer.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
@@ -54,7 +54,7 @@
   },
   {
    "zeilen": [
-    "Drittens: Höchstens zwei Stunden",
+    "Meist höchstens zwei Stunden",
     "draußen, dann kühlen."
    ],
    "schluesselwoerter": [
@@ -88,13 +88,22 @@
   "Uhr mit Zeiger auf zwei Stunden, Schale daneben",
   "Schale, Uhr zwei, Kühlschrank mit Haken"
  ],
- "caption": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kurz abkühlen lassen 🍽️ Heißes Essen wärmt das Gerät und kostet Strom.\nReste kurz abkühlen lassen 🌡️ in flache Schale füllen 🥣 höchstens zwei Stunden draußen, dann kühlen ⏱️\nWas gibt es bei dir an Resten? 👇\nStimme: KI 🎙️\n#weihnachtsreste #kühlschrank #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kurz abkühlen lassen 🍽️ Heißes Essen wärmt das Gerät und kostet Strom.\nReste kurz abkühlen lassen 🌡️ in flache Schale füllen 🥣 meist höchstens zwei Stunden draußen, dann kühlen ⏱️ Reis, Fisch und Milchprodukte lieber zügig kühlen.\nWas gibt es bei dir an Resten? 👇\nStimme: KI 🎙️\n#weihnachtsreste #kühlschrank #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "ÖKO-TEST: Warme Lebensmittel in den Kühlschrank? Warum das keine gute Idee ist",
+   "url": "https://www.oekotest.de/essen-trinken/Warme-Lebensmittel-in-den-Kuehlschrank-Warum-das-keine-gute-Idee-ist_13298_1.html"
+  },
+  {
+   "titel": "EURONICS Trendblog: Dürfen warme Speisen in den Kühlschrank?",
+   "url": "https://trendblog.euronics.de/haushalt/duerfen-warme-speisen-in-den-kuehlschrank-129892/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ÖKO-TEST belegt: warme Speisen erhöhen Kühlleistung und Stromverbrauch, benachbarte Lebensmittel erwärmen sich leicht, Reste nach ein bis zwei Stunden kühl stellen, Reis/Fisch zügig. Euronics: Zwei Stunden nur Richtwert, mehr Oberfläche (kleine/flache Behälter) kühlt schneller, Reis, Spinat, Fisch, Eier, Milchprodukte schneller in den Kühlschrank. Geändert: Szene 3 abgeschwächt (daneben, etwas wärmer), Szene 6 'Meist höchstens zwei Stunden' statt absolut, Caption um Hinweis zu Reis, Fisch, Milchprodukten ergänzt.",
+  "geprueft_am": "2026-12-23"
  },
  "erstellt_am": "2026-12-23"
 }
