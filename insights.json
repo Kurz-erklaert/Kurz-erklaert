@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-23T07:44:07.163627Z",
+ "abgerufen": "2026-12-23T12:35:34.990903Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 111,
+  "media_count": 112,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOCqcM4eZqw7mdgKGmer"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ab_VW60-EBticZC15Dvo"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "So viel Wärme gibt ein Teelicht wirklich ab 🕯️ Nur wenige Du",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 116,
+    "reach": 102,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 7075,
+    "ig_reels_video_view_total_time": 728766
    }
   },
   {
@@ -43,7 +43,7 @@
    "caption_anfang": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft is",
    "insights": {
     "views": 126,
-    "reach": 109,
+    "reach": 110,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -640,25 +640,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5434,
     "ig_reels_video_view_total_time": 711856
-   }
-  },
-  {
-   "id": "18425101222158485",
-   "timestamp": "2026-12-06T17:32:32+0000",
-   "permalink": "https://www.instagram.com/reel/DgnZcZnglbr/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Autoscheibe enteisen ohne heißes Wasser ❄️ Der schnelle Temp",
-   "insights": {
-    "views": 115,
-    "reach": 101,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4275,
-    "ig_reels_video_view_total_time": 448902
    }
   }
  ]
