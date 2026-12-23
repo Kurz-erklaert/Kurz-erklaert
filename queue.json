@@ -602,5 +602,16 @@
   "cover": "covers/s3_51_lueften0grad.jpg",
   "name": "Lüften im Winter: Stoßlüften statt Kippen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_54_einsgradweniger.mp4",
+  "caption": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt den Verbrauch um etwa sechs Prozent.\nWohnzimmer etwa zwanzig Grad 🛋️ Thermostat ein Stück zurückdrehen 🔧 Pullover statt Heizen 🧶\nWie warm heizt du? 👇\nStimme: KI 🎙️\n#heizkostensparen #heizung #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Heizkosten sparen: ein Grad weniger",
+  "stil": "text",
+  "cover": "covers/s3_54_einsgradweniger.jpg",
+  "name": "Heizkosten sparen: ein Grad weniger",
+  "hook": "versprechen"
  }
 ]
