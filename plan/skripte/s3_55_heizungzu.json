@@ -1,0 +1,103 @@
+{
+ "id": "s3_55_heizungzu",
+ "thema": "Heizung beim Lüften abdrehen",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler heizt",
+    "nach draußen."
+   ],
+   "schluesselwoerter": [
+    "Fehler",
+    "draußen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Beim Lüften läuft die Heizung weiter.",
+    "Das Thermostat spürt die Kälte."
+   ],
+   "schluesselwoerter": [
+    "Heizung",
+    "Kälte."
+   ]
+  },
+  {
+   "zeilen": [
+    "Dann heizt sie meist voll los,",
+    "die Wärme geht aus dem Fenster.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "voll",
+    "Fenster."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Dreh das Thermostat zu,",
+    "bevor du das Fenster öffnest."
+   ],
+   "schluesselwoerter": [
+    "zu,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lüfte weit geöffnet",
+    "für drei bis fünf Minuten."
+   ],
+   "schluesselwoerter": [
+    "weit",
+    "Minuten."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Schließ das Fenster",
+    "und dreh wieder auf."
+   ],
+   "schluesselwoerter": [
+    "Fenster",
+    "auf."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Zudrehen, lüften, aufdrehen."
+   ],
+   "schluesselwoerter": [
+    "Zudrehen",
+    "lüften",
+    "aufdrehen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Zudrehen",
+  "lüften",
+  "aufdrehen."
+ ],
+ "bildideen": [
+  "Offenes Fenster, orange Wärmepfeile ziehen nach draußen",
+  "Heizkörper-Thermostat mit Schneeflocke",
+  "Heizkörper heiß, Wärme strömt aus dem Fenster",
+  "Hand dreht Thermostat auf null",
+  "Offenes Fenster mit Uhr, fünf Minuten",
+  "Geschlossenes Fenster, Thermostat wird aufgedreht",
+  "Thermostat, Fenster, Uhr"
+ ],
+ "caption": "Heizung beim Lüften abdrehen: Sonst heizt das Thermostat oft gegen die kalte Luft an 🪟\nThermostat zu 🔧 drei bis fünf Minuten weit lüften 🪟 danach wieder aufdrehen 🔥\nDrehst du die Heizung beim Lüften zu? 👇\nStimme: KI 🎙️\n#heizungabdrehen #lüften #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-24"
+}

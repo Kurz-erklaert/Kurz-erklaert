@@ -1,0 +1,101 @@
+{
+ "id": "s3_56_hygrometer",
+ "thema": "Schimmel vorbeugen: Luftfeuchte messen",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So erkennst du Schimmelgefahr",
+    "bevor er wächst."
+   ],
+   "schluesselwoerter": [
+    "Schimmelgefahr"
+   ]
+  },
+  {
+   "zeilen": [
+    "Schimmel braucht vor allem Feuchte.",
+    "Die misst du mit einem Hygrometer."
+   ],
+   "schluesselwoerter": [
+    "Feuchte.",
+    "Hygrometer."
+   ]
+  },
+  {
+   "zeilen": [
+    "Bleibt die Feuchte tagelang über sechzig Prozent,",
+    "kann Schimmel wachsen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "sechzig",
+    "wachsen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Stell ein Hygrometer",
+    "in deinem Wohnraum auf."
+   ],
+   "schluesselwoerter": [
+    "Hygrometer"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Im Winter sind",
+    "unter fünfzig Prozent gut."
+   ],
+   "schluesselwoerter": [
+    "fünfzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Ist es höher, lüfte",
+    "kurz weit und heize ausreichend."
+   ],
+   "schluesselwoerter": [
+    "lüfte",
+    "heize"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Messen, fünfzig, lüften."
+   ],
+   "schluesselwoerter": [
+    "Messen",
+    "fünfzig",
+    "lüften."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Messen",
+  "fünfzig",
+  "lüften."
+ ],
+ "bildideen": [
+  "Wohnung mit Schimmelfleck, Warnsymbol",
+  "Hygrometer mit Wassertropfen",
+  "Anzeige springt über sechzig Prozent, Schimmelfleck wächst",
+  "Hygrometer steht im Wohnzimmer",
+  "Anzeige unter fünfzig Prozent, grüner Haken",
+  "Offenes Fenster und warmer Heizkörper",
+  "Hygrometer, Prozent, Fenster"
+ ],
+ "caption": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die Luftfeuchte, bevor Schimmel auf der Wand sichtbar wird.\nHygrometer aufstellen 📟 im Winter unter fünfzig Prozent bleiben 🎯 sonst kurz weit lüften und ausreichend heizen 🪟\nBei großflächigem Befall: Fachbetrieb fragen.\nWelche Luftfeuchte zeigt dein Raum gerade? 👇\nStimme: KI 🎙️\n#schimmelvorbeugen #luftfeuchte #alltagswissen #kurzwissen #wohnen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-24"
+}

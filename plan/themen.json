@@ -325,7 +325,8 @@
   {
    "thema": "Hygrometer: Luftfeuchte im Winter prüfen",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_56_hygrometer"
   },
   {
    "thema": "Ladegerät in der Steckdose ohne Handy",
@@ -667,6 +668,27 @@
   {
    "thema": "Zugluft am Fenster: Dichtband erneuern",
    "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizung beim Lüften abdrehen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_55_heizungzu"
+  },
+  {
+   "thema": "Einhebelmischer: Mittelstellung zieht warmes Wasser",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Vorhänge tagsüber öffnen: Sonne heizt mit",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Nudelwasser im Wasserkocher vorheizen spart Energie",
+   "kategorie": "Energie",
    "status": "idee"
   }
  ],
