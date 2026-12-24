@@ -26,13 +26,13 @@
   },
   {
    "zeilen": [
-    "Bleibt die Feuchte tagelang über sechzig Prozent,",
-    "kann Schimmel wachsen.",
+    "Bleibt die Feuchte im Winter oft über 50 Prozent,",
+    "steigt die Schimmelgefahr.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
-    "sechzig",
-    "wachsen."
+    "50",
+    "Schimmelgefahr."
    ]
   },
   {
@@ -89,13 +89,22 @@
   "Offenes Fenster und warmer Heizkörper",
   "Hygrometer, Prozent, Fenster"
  ],
- "caption": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die Luftfeuchte, bevor Schimmel auf der Wand sichtbar wird.\nHygrometer aufstellen 📟 im Winter unter fünfzig Prozent bleiben 🎯 sonst kurz weit lüften und ausreichend heizen 🪟\nBei großflächigem Befall: Fachbetrieb fragen.\nWelche Luftfeuchte zeigt dein Raum gerade? 👇\nStimme: KI 🎙️\n#schimmelvorbeugen #luftfeuchte #alltagswissen #kurzwissen #wohnen",
- "quellen": [],
- "status": "skript",
+ "caption": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die Luftfeuchte, damit du Schimmelgefahr früh erkennst.\nHygrometer aufstellen 📟 im Winter unter fünfzig Prozent bleiben 🎯 sonst kurz weit lüften und ausreichend heizen 🪟\nBei großflächigem Befall: Fachbetrieb fragen.\nWelche Luftfeuchte zeigt dein Raum gerade? 👇\nStimme: KI 🎙️\n#schimmelvorbeugen #luftfeuchte #alltagswissen #kurzwissen #wohnen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizen und Lüften – So geht's richtig",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig? – Tipps und Tricks zur Schimmelvermeidung",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Geändert: Szene 2 behauptete, Schimmel könne bei tagelang über 60 Prozent wachsen; das belegt keine Quelle so. Verbraucherzentrale: im Winter regelmäßig über 50 Prozent steigt die Schimmelgefahr, Schimmel wächst direkt an der Wand ab etwa 70 bis 80 Prozent. Neu: über 50 Prozent im Winter, Schimmelgefahr steigt. Caption: Formulierung \"bevor Schimmel sichtbar wird\" entschärft. UBA: Raumluftfeuchte 40 bis 60 Prozent, einfache Hygrometer helfen; Stoßlüften weit geöffnet ca. 5 Minuten. Tipps sonst belegt.",
+  "geprueft_am": "2026-12-24"
  },
  "erstellt_am": "2026-12-24"
 }

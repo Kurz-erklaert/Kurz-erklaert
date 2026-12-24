@@ -92,12 +92,21 @@
   "Thermostat, Fenster, Uhr"
  ],
  "caption": "Heizung beim Lüften abdrehen: Sonst heizt das Thermostat oft gegen die kalte Luft an 🪟\nThermostat zu 🔧 drei bis fünf Minuten weit lüften 🪟 danach wieder aufdrehen 🔥\nDrehst du die Heizung beim Lüften zu? 👇\nStimme: KI 🎙️\n#heizungabdrehen #lüften #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Heizen und Lüften – So geht's richtig",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig? – Tipps und Tricks zur Schimmelvermeidung",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale: Heizkörperthermostat beim Lüften unbedingt herunterregeln und danach wieder hochstellen; im Winter bei niedrigen Außentemperaturen oder Wind reichen drei bis fünf Minuten Stoßlüften. UBA: Stoßlüften mit weit geöffneten Fenstern, in der kalten Jahreszeit ca. 5 Minuten; ständig gekippte Fenster vermeiden. Aussagen im Skript nicht stärker als die Quellen (meist/oft). Keine Änderung nötig.",
+  "geprueft_am": "2026-12-24"
  },
  "erstellt_am": "2026-12-24"
 }
