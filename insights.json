@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-24T12:36:24.512243Z",
+ "abgerufen": "2026-12-24T18:12:37.702062Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 115,
+  "media_count": 116,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AnJIJMn6nlkBEw0Yb-_6"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIgvgsJsvc3SP6uX38Z3"
  },
  "reels": [
+  {
+   "id": "18122788850019382",
+   "timestamp": "2026-12-24T18:11:44+0000",
+   "permalink": "https://www.instagram.com/reel/DhV0PIXhJxR/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Geki",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18123769159955196",
    "timestamp": "2026-12-24T07:44:19+0000",
@@ -43,7 +62,7 @@
    "caption_anfang": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist e",
    "insights": {
     "views": 111,
-    "reach": 103,
+    "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -81,7 +100,7 @@
    "caption_anfang": "Bei Regen lüften? Ja, das ist sinnvoll 🌧️ Kühle Außenluft is",
    "insights": {
     "views": 126,
-    "reach": 110,
+    "reach": 111,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -621,25 +640,6 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 7988,
     "ig_reels_video_view_total_time": 1733505
-   }
-  },
-  {
-   "id": "18169641868493061",
-   "timestamp": "2026-12-08T07:15:36+0000",
-   "permalink": "https://www.instagram.com/reel/DgrcbxLoBYz/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "So bleibt die Wärme im Winter oft besser in deinem Zimmer 🪟 ",
-   "insights": {
-    "views": 148,
-    "reach": 130,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7336,
-    "ig_reels_video_view_total_time": 953756
    }
   }
  ]
