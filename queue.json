@@ -624,5 +624,16 @@
   "cover": "covers/s3_53_weihnachtsreste.jpg",
   "name": "Weihnachtsreste abkühlen lassen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_56_hygrometer.mp4",
+  "caption": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die Luftfeuchte, damit du Schimmelgefahr früh erkennst.\nHygrometer aufstellen 📟 im Winter unter fünfzig Prozent bleiben 🎯 sonst kurz weit lüften und ausreichend heizen 🪟\nBei großflächigem Befall: Fachbetrieb fragen.\nWelche Luftfeuchte zeigt dein Raum gerade? 👇\nStimme: KI 🎙️\n#schimmelvorbeugen #luftfeuchte #alltagswissen #kurzwissen #wohnen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Schimmel vorbeugen: Luftfeuchte messen",
+  "stil": "text",
+  "cover": "covers/s3_56_hygrometer.jpg",
+  "name": "Schimmel vorbeugen: Luftfeuchte messen",
+  "hook": "versprechen"
  }
 ]
