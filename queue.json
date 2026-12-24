@@ -613,5 +613,16 @@
   "cover": "covers/s3_54_einsgradweniger.jpg",
   "name": "Heizkosten sparen: ein Grad weniger",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_53_weihnachtsreste.mp4",
+  "caption": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kurz abkühlen lassen 🍽️ Heißes Essen wärmt das Gerät und kostet Strom.\nReste kurz abkühlen lassen 🌡️ in flache Schale füllen 🥣 meist höchstens zwei Stunden draußen, dann kühlen ⏱️ Reis, Fisch und Milchprodukte lieber zügig kühlen.\nWas gibt es bei dir an Resten? 👇\nStimme: KI 🎙️\n#weihnachtsreste #kühlschrank #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Weihnachtsreste abkühlen lassen",
+  "stil": "text",
+  "cover": "covers/s3_53_weihnachtsreste.jpg",
+  "name": "Weihnachtsreste abkühlen lassen",
+  "hook": "fehler"
  }
 ]
