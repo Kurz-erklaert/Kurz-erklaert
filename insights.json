@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-24T18:12:37.702062Z",
+ "abgerufen": "2026-12-24T20:27:42.539007Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIgvgsJsvc3SP6uX38Z3"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGh8rIFmk4rXo5Tz3H7O"
  },
  "reels": [
   {
    "id": "18122788850019382",
    "timestamp": "2026-12-24T18:11:44+0000",
    "permalink": "https://www.instagram.com/reel/DhV0PIXhJxR/",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption_anfang": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Geki",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 119,
+    "reach": 106,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6081,
+    "ig_reels_video_view_total_time": 644613
    }
   },
   {
