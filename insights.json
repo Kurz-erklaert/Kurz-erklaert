@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-23T20:26:57.383783Z",
+ "abgerufen": "2026-12-24T04:40:49.221298Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIAHFsf6XomT2qELaP23"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvVjdkbIJH2NtmlHVNyB"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Sturm: Dieser Fehler gefährdet dein Fenster 🌬️ Gekippt ist e",
    "insights": {
-    "views": 13,
-    "reach": 11,
+    "views": 55,
+    "reach": 49,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3486,
-    "ig_reels_video_view_total_time": 38349
+    "ig_reels_avg_watch_time": 5613,
+    "ig_reels_video_view_total_time": 275062
    }
   },
   {
