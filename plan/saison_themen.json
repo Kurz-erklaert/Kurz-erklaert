@@ -1,60 +1,60 @@
 {
- "stand": "2026-12-22",
- "herkunft_hinweis": "Firecrawl (Credits ok): Google Trends DE Trending Now 168 h (Abruf 22.12.2026; u. a. 'kältewelle' 20.000+ Suchen +700 % ab 21.12., 'heizung' 50.000 +400 %, 'kamin' +1.000 %, 'stromausfall' +800 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom, firecrawl_search (Verbraucherzentrale Heizkosten-Tipps, DWD-Winterausblick: eher milder Winter, Kälte im Spätwinter möglich). Stromausfall-, Sturm-, Regenlüften- und Teelicht-Themen der Runde vom 20.12. sind produziert und entfallen. Fünf von sechs Themen Energie/Haushalt/Winter, zwei davon Mythos-vs-Fakt. Lüften und Schimmel nicht direkt nacheinander veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen. Kamin/Feuerwerk bewusst nicht aufgenommen (sicherheitskritisch, schwer zu zeichnen).",
+ "stand": "2026-12-24",
+ "herkunft_hinweis": "Firecrawl (Credits ok, 1027 verbleibend): Google Trends DE Trending Now 168 h (Abruf 24.12.2026; im Feed fast nur Weihnachten/Silvester, Haushalt: 'energie' +400 %, 'solarstrom' +1.000 %, kein Heiz-/Schimmel-Eintrag aktiv), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom (Breakouts: 'richtig lüften und heizen im Winter', 'schimmel trotz lüften und heizen', 'schimmel schock 4.0', 'was tun bei schimmel an der wand' +3.700 %), firecrawl_search (Umweltbundesamt: Lüften/Heizen/Raumtemperatur-FAQ, BMUV 'Richtiges Lüften und Heizen', co2online). Produziert und entfallen: Lüften bei 0 Grad, offene Türen, ein Grad weniger, Weihnachtsreste. Alle sechs Themen Energie/Haushalt/Winter, drei davon Mythos-vs-Fakt. Schimmel-Themen nicht direkt nacheinander veröffentlichen. Kamin, Feuerwerk und Schimmelsprays bewusst nicht aufgenommen (sicherheitskritisch bzw. Produktwerbung). Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
  "themen": [
   {
-   "thema": "Lüften bei 0 Grad: Wie lange reicht Stoßlüften?",
-   "anlass": "'wie lange lüften bei 0 grad' Breakout (Google Trends DE, related_queries Lüften, 1 Monat, Abruf 22.12.2026); 'wie oft sollte man lüften' +500 %; 'schimmel trotz lüften und heizen' Breakout",
-   "bis_datum": "2026-12-26",
-   "hook_idee": "Draußen null Grad. Wie lange darf das Fenster auf sein? Nicht so lange wie du denkst.",
-   "faktenkern": "Im Winter genügen etwa fünf Minuten Stoßlüften mit weit geöffnetem Fenster, mehrmals täglich; kippen kühlt Wände aus und lüftet kaum.",
-   "quelle_hinweis": "Umweltbundesamt 'Richtig lüften' (Lüftungszeiten je Jahreszeit); Verbraucherzentrale Heizen und Lüften",
+   "thema": "Mythos: Heizkörper beim Lüften auf lassen spart Wärme",
+   "anlass": "'richtig lüften und heizen im Winter' Breakout (+53.000 %), 'wie oft lüften im winter' +180 % (Google Trends DE, related_queries Lüften, 1 Monat, Abruf 24.12.2026); BMUV nennt 'Heizkörper bei geöffnetem Fenster abdrehen'",
+   "bis_datum": "2026-12-28",
+   "hook_idee": "Fenster auf, Heizung läuft weiter? Dann heizt du nach draußen.",
+   "faktenkern": "Beim Stoßlüften das Thermostat zudrehen: Der Fühler misst die kalte Luft und lässt den Heizkörper sonst voll heizen, die Wärme geht aus dem offenen Fenster.",
+   "quelle_hinweis": "bundesumweltministerium.de 'Richtiges Lüften und Heizen' (Lüftung bei abgedrehter Heizung); Umweltbundesamt 'Richtig lüften'",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Mythos: Offene Zimmertüren verteilen die Wärme gleichmäßig",
-   "anlass": "'kältewelle' 20.000+ Suchen, +700 % ab 21.12.2026 und 'heizung' 50.000 +400 % (Trending Now DE, Abruf 22.12.2026); Mythos-vs-Fakt-Muster aus plan/konkurrenz_ergebnis.json",
-   "bis_datum": "2026-12-27",
-   "hook_idee": "Alle Türen auf, dann wird es überall warm? Genau das macht es kälter.",
-   "faktenkern": "Warme Luft strömt in kühlere Räume und bringt ihre Feuchte mit; an kalten Wänden kann sie kondensieren und Schimmel fördern. Besser Türen zu kühleren Räumen geschlossen halten und jeden Raum eigens temperieren.",
-   "quelle_hinweis": "Umweltbundesamt Schimmelleitfaden / 'Schimmel in der Wohnung'; Verbraucherzentrale Heizen und Lüften",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Ein Grad weniger heizen spart rund sechs Prozent",
-   "anlass": "'heizung auf 2 wieviel grad' +100 %, 'heizung' 50.000 Suchen +400 % (Google Trends DE, Abruf 22.12.2026); Verbraucherzentrale 'Heizung: 10 einfache Tipps zum Heizkosten sparen' (Abruf 22.12.2026) nennt Einsparung pro Grad",
-   "bis_datum": "2026-12-29",
-   "hook_idee": "Ein einziges Grad weniger. Wie viel Geld das im Winter bringt?",
-   "faktenkern": "Ein Grad weniger Raumtemperatur senkt die Heizkosten um etwa sechs Prozent; Faktenprüfer belegt den Prozentwert mit der Verbraucherzentrale-Seite.",
-   "quelle_hinweis": "verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892",
+   "thema": "Schimmel trotz Lüften und Heizen: Luftfeuchte messen",
+   "anlass": "'schimmel trotz lüften und heizen' Breakout (+12.400 %), 'was tun bei schimmel an der wand' +3.700 % (Google Trends DE, Abruf 24.12.2026)",
+   "bis_datum": "2026-12-31",
+   "hook_idee": "Du lüftest und heizt und hast trotzdem Schimmel? Dieses Gerät zeigt warum.",
+   "faktenkern": "Liegt die relative Luftfeuchte über Tage über etwa 60 Prozent, kann Schimmel binnen weniger Tage wachsen; im Winter sollte sie in schlecht gedämmten Wohnungen unter 50 Prozent liegen. Ein Hygrometer zeigt es. Bei großflächigem Befall: Fachbetrieb fragen.",
+   "quelle_hinweis": "Umweltbundesamt 'Richtiges Heizen schützt das Klima und den Geldbeutel' und FAQ Absenkung der Raumtemperatur (60 Prozent, 50 Prozent)",
    "herkunft": "firecrawl"
   },
   {
    "thema": "Schimmel in Silikonfugen: Fuge erneuern statt schrubben",
-   "anlass": "'schimmel von silikonfugen entfernen' +1.300 %, 'weißer schimmel wand' Breakout, 'schimmel schock' +600 % (Google Trends DE, related_queries Schimmel, Abruf 22.12.2026)",
-   "bis_datum": "2026-12-30",
+   "anlass": "'schimmel von silikonfugen entfernen' +1.300 % (related_queries Schimmel, Abruf 22.12.2026), 'schimmel schock 4.0' Breakout und 'schimmel spray dm' Breakout (Abruf 24.12.2026): hohes Schimmel-Interesse im Dezember",
+   "bis_datum": "2027-01-01",
    "hook_idee": "Schwarze Fugen im Bad. Du schrubbst und sie kommen wieder. Darum.",
-   "faktenkern": "Schimmel dringt in Silikon ein und lässt sich oft nicht vollständig entfernen; dann hilft meist nur die Fuge neu zu ziehen, danach das Bad nach dem Duschen gut lüften. Bei großflächigem Befall: Fachbetrieb fragen.",
+   "faktenkern": "Schimmel wächst in das Silikon hinein und lässt sich oft nicht ganz entfernen; dann hilft meist nur, die Fuge neu zu ziehen und das Bad nach dem Duschen gut zu lüften. Bei großflächigem Befall: Fachbetrieb fragen.",
    "quelle_hinweis": "Umweltbundesamt Schimmelleitfaden; Verbraucherzentrale Schimmel im Bad; Faktenprüfer prüft Aussage zu Silikon",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Weihnachtsreste: Heißes Essen erst kurz abkühlen, dann in den Kühlschrank",
-   "anlass": "Weihnachtsfeiertage 24. bis 26.12.2026 (Kalender); 'weihnachtsgeschäft' und Festessen-Suchen in Trending Now DE (Abruf 22.12.2026); Themenidee noch offen in plan/themen.json",
-   "bis_datum": "2026-12-27",
-   "hook_idee": "Reste vom Festessen noch dampfend in den Kühlschrank? Das kostet Strom.",
-   "faktenkern": "Heiße Speisen heizen den Kühlschrank auf und erhöhen den Stromverbrauch; kurz abkühlen lassen (etwa eine bis zwei Stunden bei Raumtemperatur) und dann kühlen. Faktenprüfer belegt Zeitrahmen und Hygienehinweis.",
-   "quelle_hinweis": "Verbraucherzentrale Kühlschrank/Lebensmittelhygiene; co2online Kühlschrank-Tipps",
+   "thema": "Zeitschaltuhr für Lichterketten: Nachts kein Strom für Deko",
+   "anlass": "Lichterketten laufen bis Dreikönig 6.1.2027 (Kalender); Weihnachts-Suchen in Trending Now DE aktiv (Abruf 24.12.2026); co2online: rund 14 Prozent des Haushaltsenergieverbrauchs sind Strom",
+   "bis_datum": "2027-01-02",
+   "hook_idee": "Lichterkette läuft die ganze Nacht? Das merkst du auf der Rechnung.",
+   "faktenkern": "Auch sparsame LED-Lichterketten summieren sich bei Dauerbetrieb; eine Zeitschaltuhr schaltet sie nachts ab. Faktenprüfer nennt eine belegte Rechnung (Watt mal Stunden mal Strompreis).",
+   "quelle_hinweis": "co2online Weihnachtsbeleuchtung; Verbraucherzentrale Strom sparen",
    "herkunft": "kalender"
   },
   {
-   "thema": "Zeitschaltuhr für Lichterketten: Nachts kein Strom für Deko",
-   "anlass": "Lichterketten laufen bis Anfang Januar (Kalender, Weihnachtszeit 2026); Strom-Suchen steigen (related_queries Strom, Abruf 22.12.2026); Themenidee noch offen in plan/themen.json",
-   "bis_datum": "2026-12-29",
-   "hook_idee": "Lichterkette läuft die ganze Nacht? Das merkst du auf der Rechnung.",
-   "faktenkern": "Auch sparsame LED-Lichterketten summieren sich bei Dauerbetrieb; eine Zeitschaltuhr schaltet sie nachts ab und spart Strom. Faktenprüfer nennt eine belegte Rechnung (Watt mal Stunden).",
-   "quelle_hinweis": "co2online Weihnachtsbeleuchtung; Verbraucherzentrale Strom sparen",
-   "herkunft": "kalender"
+   "thema": "Mythos: Wäsche auf dem Heizkörper trocknet am besten",
+   "anlass": "'wie oft lüften im winter' +180 %, 'wie oft am tag lüften' +100 % (related_queries Lüften, Abruf 24.12.2026); UBA: Vierpersonenhaushalt gibt täglich etwa zwölf Liter Feuchte an die Luft ab",
+   "bis_datum": "2027-01-03",
+   "hook_idee": "Nasse Wäsche auf der Heizung? Zwölf Liter Wasser landen in deiner Luft.",
+   "faktenkern": "Nasse Wäsche in der Wohnung gibt ihr Wasser an die Raumluft ab, die Luftfeuchte steigt und Schimmel an kalten Wänden wird wahrscheinlicher; dabei gründlich stoßlüften. Ein Vierpersonenhaushalt setzt ohnehin etwa zwölf Liter Wasser am Tag frei.",
+   "quelle_hinweis": "Umweltbundesamt 'Richtiges Heizen schützt das Klima und den Geldbeutel' (zwölf Liter, Feuchtequelle Wäsche); Verbraucherzentrale Heizen und Lüften",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Selten genutzte Zimmer: Nicht unter 17 Grad auskühlen lassen",
+   "anlass": "'heizung' und 'energie' +400 % Trending DE (Abruf 22. und 24.12.2026), 'schimmel schock' +200 %; Heizkosten-Spartrend nach den Feiertagen (Kalender)",
+   "bis_datum": "2027-01-05",
+   "hook_idee": "Gästezimmer ganz aus? Genau so kommt der Schimmel.",
+   "faktenkern": "Alle Räume mindestens auf etwa 17 Grad halten, Flure 15 Grad, Türen zu kühleren Räumen schließen; dauerhaft unter 18 Grad steigt das Schimmelrisiko, weil Wände auskühlen.",
+   "quelle_hinweis": "bundesumweltministerium.de 'Richtiges Lüften und Heizen' (17 Grad, Flur 15 Grad); Umweltbundesamt FAQ Absenkung der Raumtemperatur (unter 18 Grad)",
+   "herkunft": "firecrawl"
   }
  ]
 }
