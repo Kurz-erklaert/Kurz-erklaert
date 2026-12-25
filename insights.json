@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-25T04:42:59.175201Z",
+ "abgerufen": "2026-12-25T07:44:46.019725Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 116,
+  "media_count": 117,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6BGVXv2X_MpJE1rKlgx"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9yKJ9UILVV225T6cSlA"
  },
  "reels": [
+  {
+   "id": "17974554711228415",
+   "timestamp": "2026-12-25T07:43:44+0000",
+   "permalink": "https://www.instagram.com/reel/DhXRKjyiuXu/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt den Ve",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18122788850019382",
    "timestamp": "2026-12-24T18:11:44+0000",
