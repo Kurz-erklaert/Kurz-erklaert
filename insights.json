@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-25T07:44:46.019725Z",
+ "abgerufen": "2026-12-25T12:29:23.873276Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 117,
+  "media_count": 118,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9yKJ9UILVV225T6cSlA"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4yOQK04ykFwxd0bU4-j"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizkosten sparen mit einem Grad weniger 🌡️ Das senkt den Ve",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 134,
+    "reach": 113,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 8463,
+    "ig_reels_video_view_total_time": 956348
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Geki",
    "insights": {
-    "views": 121,
-    "reach": 107,
+    "views": 122,
+    "reach": 108,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6263,
-    "ig_reels_video_view_total_time": 670238
+    "ig_reels_avg_watch_time": 6256,
+    "ig_reels_video_view_total_time": 675710
    }
   },
   {
@@ -640,25 +640,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 6622,
     "ig_reels_video_view_total_time": 688771
-   }
-  },
-  {
-   "id": "18117893096130129",
-   "timestamp": "2026-12-08T18:03:19+0000",
-   "permalink": "https://www.instagram.com/reel/DgsmjJeslAP/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Dieser Fehler macht deine Wand hinter dem Schrank oft feucht",
-   "insights": {
-    "views": 244,
-    "reach": 220,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 3,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 7988,
-    "ig_reels_video_view_total_time": 1733505
    }
   }
  ]
