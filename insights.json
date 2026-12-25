@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-24T20:27:42.539007Z",
+ "abgerufen": "2026-12-25T04:42:59.175201Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGh8rIFmk4rXo5Tz3H7O"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6BGVXv2X_MpJE1rKlgx"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Fenster dauerhaft kippen im Winter? Besser Stoßlüften 🪟 Geki",
    "insights": {
-    "views": 119,
-    "reach": 106,
+    "views": 121,
+    "reach": 107,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6081,
-    "ig_reels_video_view_total_time": 644613
+    "ig_reels_avg_watch_time": 6263,
+    "ig_reels_video_view_total_time": 670238
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "So sinkt das Schimmelrisiko im kühlen Schlafzimmer 🛏️ Offene",
    "insights": {
-    "views": 128,
-    "reach": 113,
+    "views": 129,
+    "reach": 114,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7912,
-    "ig_reels_video_view_total_time": 902016
+    "ig_reels_avg_watch_time": 7860,
+    "ig_reels_video_view_total_time": 904006
    }
   },
   {
