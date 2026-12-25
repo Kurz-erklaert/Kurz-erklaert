@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-25T18:05:09.432890Z",
+ "abgerufen": "2026-12-25T20:25:15.317749Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfDqoixDuzEKVHwwD93f"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3v2Hk8LDwwhrRvsx1CH"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kur",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 67,
+    "reach": 59,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 4979,
+    "ig_reels_video_view_total_time": 283821
    }
   },
   {
