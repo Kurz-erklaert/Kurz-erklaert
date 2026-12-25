@@ -1,0 +1,52 @@
+{
+ "id": "k26_reflexionsfolie_heizkoerper",
+ "thema": "Reflexionsfolie hinter dem Heizkörper",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-25",
+ "quellen": [
+  {
+   "titel": "ÖKO-TEST: Lohnt sich die Reflexionsfolie hinter dem Heizkörper? (mit Aussagen von ZVSHK und Verbraucherzentrale Bayern)",
+   "url": "https://www.oekotest.de/freizeit-technik/Heizkosten-senken-Lohnt-sich-die-Reflexionsfolie-hinter-dem-Heizkoerper_15084_1.html"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Heizung",
+   "titel": "Folie hinter dem Heizkörper: Spart die wirklich?",
+   "text": "Der Mythos-Check in vier Folien."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Die Obergrenze: etwa 4 Prozent",
+   "text": "Laut ZVSHK spart die Folie maximal vier Prozent. Bei 2.000 Euro Heizkosten im Jahr sind das etwa 80 Euro."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Ungedämmte Wand: kann etwas bringen",
+   "text": "Häuser aus den 60er- bis 80er-Jahren haben oft ungedämmte Nischen. Bei älteren Gliederheizkörpern ist die Wirkung größer als bei Plattenheizkörpern."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Gedämmte Wand: kaum Effekt",
+   "text": "Ist die Außenwand schon gedämmt, ist der Effekt laut Experten sehr gering. In gut gedämmten Häusern sind Folien meist überflüssig."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Besser: die Nische dämmen",
+   "text": "Laut Experte spielt die Reflexion kaum eine Rolle, die Dämmung schon. Eine Alternative ist Hartschaum-Dämmung, teils mit reflektierender Schicht."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Folie: wenig Effekt, kein Wundermittel",
+   "text": "Wenn du klebst: Wand reinigen, Metallseite zum Heizkörper, keine Luftblasen (Schimmelgefahr). Bei Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Reflexionsfolie hinter dem Heizkörper: spart höchstens etwa 4 Prozent Heizkosten, bei gedämmter Wand oft kaum etwas. 🌡️ Mehr bringt laut Experten, die Nische richtig zu dämmen. Bei der Folie keine Luftblasen lassen, sonst droht Schimmel.\nSpeichern, bevor du Folie kaufst 🔖\nHast du schon mal Folie hinter die Heizung geklebt? 👇\nQuelle: ÖKO-TEST (mit ZVSHK, Verbraucherzentrale Bayern)\n#heizkosten #reflexionsfolie #heizkoerper #alltagswissen #kurzwissen"
+}
