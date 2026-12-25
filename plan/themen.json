@@ -652,7 +652,8 @@
   {
    "thema": "Schimmel in Silikonfugen: Fuge erneuern statt schrubben",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_57_silikonfuge"
   },
   {
    "thema": "Weihnachtsreste: Heißes Essen kurz abkühlen, dann in den Kühlschrank",
@@ -689,6 +690,22 @@
   {
    "thema": "Mythos: Nudelwasser im Wasserkocher vorheizen spart Energie",
    "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Alte Lichterkette gegen LED tauschen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_58_lichterkette"
+  },
+  {
+   "thema": "Mythos: Geschirrspüler vorspülen macht das Geschirr sauberer",
+   "kategorie": "Küche",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Heizkörper-Thermostat auf Dauer-Aus spart im Bad am meisten",
+   "kategorie": "Wohnen",
    "status": "idee"
   }
  ],
