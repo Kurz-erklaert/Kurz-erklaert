@@ -635,5 +635,16 @@
   "cover": "covers/s3_56_hygrometer.jpg",
   "name": "Schimmel vorbeugen: Luftfeuchte messen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_55_heizungzu.mp4",
+  "caption": "Heizung beim Lüften abdrehen: Sonst heizt das Thermostat oft gegen die kalte Luft an 🪟\nThermostat zu 🔧 drei bis fünf Minuten weit lüften 🪟 danach wieder aufdrehen 🔥\nDrehst du die Heizung beim Lüften zu? 👇\nStimme: KI 🎙️\n#heizungabdrehen #lüften #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Heizung beim Lüften abdrehen",
+  "stil": "text",
+  "cover": "covers/s3_55_heizungzu.jpg",
+  "name": "Heizung beim Lüften abdrehen",
+  "hook": "fehler"
  }
 ]
