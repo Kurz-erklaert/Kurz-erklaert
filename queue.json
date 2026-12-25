@@ -646,5 +646,16 @@
   "cover": "covers/s3_55_heizungzu.jpg",
   "name": "Heizung beim Lüften abdrehen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_58_lichterkette.mp4",
+  "caption": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht rund 90 Prozent weniger Strom als eine mit Glühlampen 💡\nGlühlampen-Ketten suchen 🔍 gegen LED tauschen 🔄 Zeitschaltuhr nutzen ⏰\nWelche Lichterkette hängt bei dir noch? 👇\nStimme: KI 🎙️\n#lichterkette #led #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Alte Lichterkette gegen LED tauschen",
+  "stil": "text",
+  "cover": "covers/s3_58_lichterkette.jpg",
+  "name": "Alte Lichterkette gegen LED tauschen",
+  "hook": "versprechen"
  }
 ]
