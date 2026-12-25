@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-25T12:29:23.873276Z",
+ "abgerufen": "2026-12-25T18:05:09.432890Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 118,
+  "media_count": 119,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4yOQK04ykFwxd0bU4-j"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfDqoixDuzEKVHwwD93f"
  },
  "reels": [
+  {
+   "id": "18000368285840490",
+   "timestamp": "2026-12-25T18:04:16+0000",
+   "permalink": "https://www.instagram.com/reel/DhYYLgzOJlZ/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kur",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17974554711228415",
    "timestamp": "2026-12-25T07:43:44+0000",
@@ -621,25 +640,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 7208,
     "ig_reels_video_view_total_time": 764141
-   }
-  },
-  {
-   "id": "18068129546795119",
-   "timestamp": "2026-12-09T07:43:06+0000",
-   "permalink": "https://www.instagram.com/reel/DguEXi9vSPM/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "Schleudern vor dem Trockner spart oft Strom 🧺 Nasse Wäsche b",
-   "insights": {
-    "views": 116,
-    "reach": 104,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6622,
-    "ig_reels_video_view_total_time": 688771
    }
   }
  ]
