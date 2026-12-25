@@ -7,8 +7,8 @@
  "scenes": [
   {
    "zeilen": [
-    "So braucht deine Lichterkette",
-    "über neunzig Prozent weniger Strom."
+    "So spart eine LED-Kette rund",
+    "neunzig Prozent Strom."
    ],
    "schluesselwoerter": [
     "neunzig",
@@ -90,13 +90,18 @@
   "Steckdose mit Zeitschaltuhr, Uhr zeigt Nacht",
   "Lupe, Tauschpfeile, Zeitschaltuhr"
  ],
- "caption": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht über 90 Prozent weniger Strom als eine mit Glühlampen 💡\nGlühlampen-Ketten suchen 🔍 gegen LED tauschen 🔄 Zeitschaltuhr nutzen ⏰\nWelche Lichterkette hängt bei dir noch? 👇\nStimme: KI 🎙️\n#lichterkette #led #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht rund 90 Prozent weniger Strom als eine mit Glühlampen 💡\nGlühlampen-Ketten suchen 🔍 gegen LED tauschen 🔄 Zeitschaltuhr nutzen ⏰\nWelche Lichterkette hängt bei dir noch? 👇\nStimme: KI 🎙️\n#lichterkette #led #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale: Energiesparende Lichterketten - LEDs sind die beste Wahl",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/energiesparende-lichterketten-leds-sind-die-beste-wahl-10902"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale (Energiesparende Lichterketten): Beispiel 24 Lämpchen, LED 5 Watt, Glühlampenkette ca. 50 Watt (= rund 90 Prozent weniger); Zeitschaltuhren für Lichtpausen empfohlen. Geändert: „über neunzig Prozent“ zu „rund neunzig Prozent“ (Quelle nennt genau 90 Prozent), Hook auf „So spart eine LED-Kette“ (gilt für Glühlampenketten, nicht für jede Kette).",
+  "geprueft_am": "2026-12-25"
  },
  "erstellt_am": "2026-12-25"
 }

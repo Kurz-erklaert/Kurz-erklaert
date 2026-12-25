@@ -91,13 +91,22 @@
   "Spritzkartusche zieht neue weiße Fuge",
   "Neue Fuge, Messer, Tuch, Lüftungspfeile"
  ],
- "caption": "Schimmel in Silikonfugen kommt immer wieder, weil er oft tief im Silikon sitzt 🛁\nAlte Fuge rausschneiden ✂️ trocknen lassen 🌬️ neu ziehen und nach dem Duschen lüften 🚿 (Bei großflächigem Befall: Fachbetrieb fragen.)\nWie oft hast du schon geschrubbt? 👇\nStimme: KI 🎙️\n#schimmel #silikonfugen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Schimmel in Silikonfugen kommt oft wieder, weil er häufig tief im Silikon sitzt 🛁\nAlte Fuge rausschneiden ✂️ trocknen lassen 🌬️ neu ziehen und nach dem Duschen lüften 🚿 (Bei großflächigem Befall: Fachbetrieb fragen.)\nWie oft hast du schon geschrubbt? 👇\nStimme: KI 🎙️\n#schimmel #silikonfugen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "toom Baumarkt: Silikonfugen erneuern in 7 Schritten",
+   "url": "https://toom.de/selbermachen/bad-sanitaer/bad-renovieren/silikonfugen-erneuern/"
+  },
+  {
+   "titel": "sanier.de: Fugenschimmel - Hilfe bei schimmligen Silikonfugen",
+   "url": "https://www.sanier.de/badezimmer/fugenschimmel"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "toom Baumarkt (Ratgeber Silikonfugen erneuern): Schimmel sitzt häufig tief in der Dichtmasse, dann hilft nur Entfernen und Erneuern; Silikon herausschneiden. sanier.de (Fugenschimmel): Reinigungsmittel versagen bei Schimmel im Silikon meist, neue Fuge ist schneller/gesünder; Trocknen und Lüften als Vorbeugung. Geändert: Caption „kommt immer wieder, oft tief“ zu „kommt oft wieder, häufig tief“ (weniger absolut). Sicherheit: kein Chemikalien-Tipp im Video, Warnhinweis Fachbetrieb in Caption vorhanden.",
+  "geprueft_am": "2026-12-25"
  },
  "erstellt_am": "2026-12-25"
 }
