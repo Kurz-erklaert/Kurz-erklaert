@@ -1,0 +1,56 @@
+{
+ "id": "k27_heizspiegel",
+ "thema": "Heizspiegel: Heizkosten mit der Abrechnung vergleichen",
+ "kategorie": "Energie",
+ "hook": "frage",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-26",
+ "quellen": [
+  {
+   "titel": "co2online: Heizspiegel 2026 (Flyer, Stand September 2026)",
+   "url": "https://www.co2online.de/co2online/Multimedia/Publikationen/HeizspiegelFlyer_2026_web.pdf"
+  },
+  {
+   "titel": "co2online: Kommunaler Heizspiegel",
+   "url": "https://www.co2online.de/energie-sparen/heizspiegel/kommunaler-heizspiegel/"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Heizkosten",
+   "titel": "Zahlst du zu viel fürs Heizen?",
+   "text": "So vergleichst du mit deiner Abrechnung."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Drei Werte aus der Abrechnung",
+   "text": "Verbrauch in kWh (1 m³ Gas oder 1 l Heizöl sind etwa 10 kWh), Heizkosten ohne Kaltwasser und die Gebäudefläche."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Durch die Fläche teilen",
+   "text": "Verbrauch oder Kosten durch die Gebäudefläche teilen. Wohnst du zur Miete, zählt die Fläche des ganzen Gebäudes aus der Abrechnung."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "In der Tabelle einordnen",
+   "text": "Passende Flächenklasse und Energieträger suchen. Die Stufen: niedrig, mittel, erhöht, zu hoch. Bei erhöht verbraucht laut co2online jedes zweite Haus weniger."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Bei „zu hoch“ ist Luft nach oben",
+   "text": "Dann sind laut co2online 90 Prozent der Wohngebäude effizienter. Die Tabelle prüft aber nicht, ob die Kosten einer einzelnen Wohnung angemessen sind."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Abrechnung raus, teilen, einordnen.",
+   "text": "co2online nennt im Heizspiegel 2026 bis zu 1.080 Euro Sparpotenzial im Jahr und schreibt, 90 Prozent der Haushalte zahlten zu viel."
+  }
+ ],
+ "caption": "Heizkosten vergleichen: So findest du mit dem Heizspiegel heraus, ob du zu viel fürs Heizen zahlst 🔥 Du brauchst nur Verbrauch, Kosten und Gebäudefläche aus deiner Abrechnung.\nSpeichern, bevor die nächste Abrechnung kommt 🔖\nIn welcher Stufe liegst du? 👇\nQuelle: co2online (Heizspiegel 2026)\n#heizkosten #heizspiegel #energiesparen #alltagswissen #kurzwissen"
+}
