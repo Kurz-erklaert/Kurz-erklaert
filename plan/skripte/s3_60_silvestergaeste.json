@@ -1,0 +1,104 @@
+{
+ "id": "s3_60_silvestergaeste",
+ "thema": "Silvesterparty: Gäste heizen mit, Thermostat runter",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So bleibt deine Party warm,",
+    "ohne Heizung voll aufzudrehen."
+   ],
+   "schluesselwoerter": [
+    "warm,",
+    "Heizung"
+   ]
+  },
+  {
+   "zeilen": [
+    "Gäste heizen den Raum",
+    "ganz von allein mit."
+   ],
+   "schluesselwoerter": [
+    "Gäste",
+    "allein"
+   ]
+  },
+  {
+   "zeilen": [
+    "Jeder Mensch gibt gut hundert Watt Wärme ab.",
+    "Zehn Gäste sind wie ein Heizkörper.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "hundert",
+    "Heizkörper."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Dreh das Thermostat",
+    "vorher etwas herunter."
+   ],
+   "schluesselwoerter": [
+    "Thermostat",
+    "herunter."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stoßlüfte zwischendurch,",
+    "Gäste bringen Feuchte mit."
+   ],
+   "schluesselwoerter": [
+    "Stoßlüfte",
+    "Feuchte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Halte Türen zu",
+    "kühleren Räumen geschlossen."
+   ],
+   "schluesselwoerter": [
+    "Türen",
+    "geschlossen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Runter, lüften, Türen zu."
+   ],
+   "schluesselwoerter": [
+    "Runter,",
+    "lüften,",
+    "Türen"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Runter,",
+  "lüften,",
+  "Türen"
+ ],
+ "bildideen": [
+  "Wohnzimmer mit Gästen und Heizkörper, warme Wellen",
+  "Gäste im Kreis, Wärmewellen steigen auf",
+  "Menschen-Symbol gleich Hundert Watt, Heizkörper daneben",
+  "Thermostat wird nach unten gedreht",
+  "Fenster kurz offen, Wassertropfen ziehen ab",
+  "Tür zu kühlem Raum wird geschlossen",
+  "Thermostat unten, Fenster, Tür zu"
+ ],
+ "caption": "Silvesterparty: Gäste heizen mit 🎉 Jeder Mensch gibt gut hundert Watt Wärme ab, dein Raum wird von allein warm.\nThermostat vorher etwas runter 🌡️ zwischendurch stoßlüften 🪟 Türen zu kühleren Räumen zu 🚪\nWie warm ist es bei deiner Party? 👇\nStimme: KI 🎙️\n#silvester #heizkosten #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-26"
+}

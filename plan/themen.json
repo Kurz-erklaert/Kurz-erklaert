@@ -707,6 +707,33 @@
    "thema": "Mythos: Heizkörper-Thermostat auf Dauer-Aus spart im Bad am meisten",
    "kategorie": "Wohnen",
    "status": "idee"
+  },
+  {
+   "thema": "Zählerstand zum Jahreswechsel fotografieren",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_59_zaehlerfoto"
+  },
+  {
+   "thema": "Silvesterparty: Gäste heizen mit, Thermostat runter",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_60_silvestergaeste"
+  },
+  {
+   "thema": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizungsrohre im Keller dämmen",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
+   "kategorie": "Wohnen",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."
