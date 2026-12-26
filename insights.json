@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-26T07:44:18.192162Z",
+ "abgerufen": "2026-12-26T12:26:59.509302Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 120,
+  "media_count": 122,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACWfVDVvon9Zgepf2jU4"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANt95lrzrGZ-hbCsd-Tg"
  },
  "reels": [
+  {
+   "id": "18171635260496318",
+   "timestamp": "2026-12-26T07:44:46+0000",
+   "permalink": "https://www.instagram.com/reel/DhZ2FOrBc-W/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
+   "insights": {
+    "views": 107,
+    "reach": 101,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6163,
+    "ig_reels_video_view_total_time": 628686
+   }
+  },
   {
    "id": "18018389441766974",
    "timestamp": "2026-12-26T07:43:25+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 116,
+    "reach": 108,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5531,
+    "ig_reels_video_view_total_time": 591878
    }
   },
   {
@@ -621,44 +640,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 6780,
     "ig_reels_video_view_total_time": 840732
-   }
-  },
-  {
-   "id": "18142764850654878",
-   "timestamp": "2026-12-10T07:43:00+0000",
-   "permalink": "https://www.instagram.com/reel/DgwpJ-NSB5y/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Dieser Fehler macht dein Kochen unnötig teuer 💸 Ohne Deckel ",
-   "insights": {
-    "views": 171,
-    "reach": 147,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 8536,
-    "ig_reels_video_view_total_time": 1280411
-   }
-  },
-  {
-   "id": "18124712794746618",
-   "timestamp": "2026-12-09T18:41:58+0000",
-   "permalink": "https://www.instagram.com/reel/DgvPwskBTFR/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "So wäschst du deine Wäsche meist deutlich sparsamer 🧺 Das Ec",
-   "insights": {
-    "views": 130,
-    "reach": 105,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7208,
-    "ig_reels_video_view_total_time": 764141
    }
   }
  ]
