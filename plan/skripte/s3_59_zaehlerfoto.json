@@ -18,22 +18,22 @@
   {
    "zeilen": [
     "Fehlt der Messwert zum Jahreswechsel,",
-    "schätzt der Versorger."
+    "kann der Versorger schätzen."
    ],
    "schluesselwoerter": [
     "Messwert",
-    "schätzt"
+    "schätzen."
    ]
   },
   {
    "zeilen": [
-    "Dein Verbrauch wird dann rechnerisch",
-    "auf zwei Jahre verteilt.",
+    "Gibt es im Januar neue Preise,",
+    "kann der Verbrauch rechnerisch aufgeteilt werden.",
     "Drei Schritte helfen."
    ],
    "schluesselwoerter": [
-    "rechnerisch",
-    "verteilt."
+    "Preise,",
+    "rechnerisch"
    ]
   },
   {
@@ -92,13 +92,22 @@
   "Brief mit Zählerstand geht zum Versorger",
   "Zählernummer, Zählerstand, Briefumschlag"
  ],
- "caption": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Messwert, schätzt der Versorger deinen Verbrauch.\nZählernummer und Stand aufs Foto 🔢 an Silvester oder Neujahr knipsen 🗓️ danach melden ✉️\nHast du deinen Zähler schon fotografiert? 👇\nStimme: KI 🎙️\n#zählerstand #stromzähler #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Messwert, kann der Versorger deinen Verbrauch schätzen.\nZählernummer und Stand aufs Foto 🔢 an Silvester oder Neujahr knipsen 🗓️ danach melden ✉️\nHast du deinen Zähler schon fotografiert? 👇\nStimme: KI 🎙️\n#zählerstand #stromzähler #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Brandenburg: Zählerstände ablesen und übermitteln, Zum Jahreswechsel (Pressemitteilung, 26.12.2024)",
+   "url": "https://www.l-iz.de/melder/wortmelder/2024/12/zaehlerstaende-ablesen-und-uebermitteln-zum-jahreswechsel-verbraucherzentrale-raet-zu-eigener-dokumentation-612801"
+  },
+  {
+   "titel": "Verbraucherzentrale Berlin via dpa/tmn: Zum Jahreswechsel Stromzähler ablesen und Versorger informieren",
+   "url": "https://www.verivox.de/strom/nachrichten/zum-jahreswechsel-stromzaehler-ablesen-und-versorger-informieren-65737/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale Brandenburg (Dez 2024): Zählerstände zum Jahreswechsel ablesen, mit Zählernummer an Messstellenbetreiber/Versorger übermitteln, vermeidet errechnete oder geschätzte Werte. Verbraucherzentrale Berlin (dpa/tmn): bei Preisänderungen im Januar ist für taggenaue Abrechnung der Stand vom 31.12. nötig, sonst wird der Verbrauch geschätzt. Geändert: „schätzt der Versorger“ zu „kann … schätzen“ (nicht in jedem Fall). „auf zwei Jahre verteilt“ war nicht belegt und ersetzt durch „bei neuen Preisen im Januar rechnerisch aufgeteilt“ (Quelle nennt Preisänderung als Anlass). Caption angepasst.",
+  "geprueft_am": "2026-12-26"
  },
  "erstellt_am": "2026-12-26"
 }
