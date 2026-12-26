@@ -1,23 +1,24 @@
 {
-  "stand": "2026-12-25T21:41+01:00",
+  "stand": "2026-12-26T21:41+01:00",
   "ampel": "gruen",
   "hinweise": [
-    "Veröffentlichung vollständig: 58 von 58 erwarteten Posts.",
+    "Veröffentlichung vollständig: 60 von 60 erwarteten Posts (Folge 1 als Test mitgezählt).",
     "Alle geplanten Läufe der letzten 24 h vorhanden (Reel, Kennzahlen, Produktion, Karussell), keine fehlgeschlagen.",
-    "Kennzahlen aktuell (Abruf 21:25 Uhr), keine Token- oder Berechtigungsfehler.",
-    "Queue: 3 offene Videos (ca. 1,5 Tage), Produktion lief heute 17:09 Uhr.",
+    "Kennzahlen aktuell (Abruf 21:19 Uhr), Reels ohne Fehler. Token-Hinweis in token_info ignoriert.",
+    "Queue: 3 offene Videos (ca. 1,5 Tage), Produktion lief heute 16:59 Uhr erfolgreich.",
     "Stichprobe der 3 offenen Videos ohne Befund (Lautheit -16 LUFS).",
-    "ElevenLabs-Guthaben: 1,2 % verbraucht."
+    "Halde: 1 geprüftes Skript (s3_59_zaehlerfoto) wartet auf Produktion.",
+    "ElevenLabs-Guthaben: 1,8 % verbraucht (1.060 von 58.662 Zeichen)."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 58,
-  "posted_erwartet": 58,
-  "letzter_insights_abruf": "2026-12-25T21:25+01:00",
+  "posted_anzahl": 60,
+  "posted_erwartet": 60,
+  "letzter_insights_abruf": "2026-12-26T21:19+01:00",
   "halde": {
-    "produziert": 43,
+    "produziert": 45,
     "geprueft": 1,
     "reserve": 14
   },
-  "elevenlabs_quote": 0.012
+  "elevenlabs_quote": 0.018
 }
