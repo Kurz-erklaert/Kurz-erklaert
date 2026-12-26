@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-26T04:33:10.552594Z",
+ "abgerufen": "2026-12-26T07:44:18.192162Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 119,
+  "media_count": 120,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3re4LEEu4tAYI1kGNrs"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACWfVDVvon9Zgepf2jU4"
  },
  "reels": [
+  {
+   "id": "18018389441766974",
+   "timestamp": "2026-12-26T07:43:25+0000",
+   "permalink": "https://www.instagram.com/reel/DhZ16w3scEj/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18000368285840490",
    "timestamp": "2026-12-25T18:04:16+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Weihnachtsreste noch dampfend in den Kühlschrank? Besser kur",
    "insights": {
-    "views": 113,
+    "views": 114,
     "reach": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4439,
-    "ig_reels_video_view_total_time": 461732
+    "ig_reels_avg_watch_time": 4432,
+    "ig_reels_video_view_total_time": 465407
    }
   },
   {
