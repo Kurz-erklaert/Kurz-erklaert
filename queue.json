@@ -668,5 +668,16 @@
   "cover": "covers/s3_57_silikonfuge.jpg",
   "name": "Schimmel in Silikonfugen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_60_silvestergaeste.mp4",
+  "caption": "Silvesterparty: Gäste heizen mit 🎉 Ein Mensch gibt rund hundert Watt Wärme ab, so wird dein Raum von allein wärmer.\nThermostat vorher etwas runter 🌡️ zwischendurch stoßlüften 🪟 Türen zu kühleren Räumen zu 🚪\nWie warm ist es bei deiner Party? 👇\nStimme: KI 🎙️\n#silvester #heizkosten #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Silvesterparty: Gäste heizen mit, Thermostat runter",
+  "stil": "text",
+  "cover": "covers/s3_60_silvestergaeste.jpg",
+  "name": "Silvesterparty: Gäste heizen mit, Thermostat runter",
+  "hook": "versprechen"
  }
 ]
