@@ -1,8 +1,8 @@
 {
- "abgerufen": "2026-12-26T17:53:02.788677Z",
+ "abgerufen": "2026-12-26T20:19:19.388118Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 28,
+  "followers_count": 27,
   "media_count": 123,
   "username": "short.wissen.to_go"
  },
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzkfHobNUZ4_6K6qSL3h"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAhNRJx7I8-CfFxbmY5G"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Heizung beim Lüften abdrehen: Sonst heizt das Thermostat oft",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 35,
+    "reach": 29,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 3346,
+    "ig_reels_video_view_total_time": 97044
    }
   },
   {
