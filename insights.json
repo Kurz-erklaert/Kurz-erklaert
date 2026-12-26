@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-26T12:26:59.509302Z",
+ "abgerufen": "2026-12-26T17:53:02.788677Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 122,
+  "media_count": 123,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANt95lrzrGZ-hbCsd-Tg"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzkfHobNUZ4_6K6qSL3h"
  },
  "reels": [
+  {
+   "id": "18119120432229626",
+   "timestamp": "2026-12-26T17:52:13+0000",
+   "permalink": "https://www.instagram.com/reel/Dha7lK7sOwP/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Heizung beim Lüften abdrehen: Sonst heizt das Thermostat oft",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18171635260496318",
    "timestamp": "2026-12-26T07:44:46+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
    "insights": {
-    "views": 107,
-    "reach": 101,
+    "views": 109,
+    "reach": 102,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6163,
-    "ig_reels_video_view_total_time": 628686
+    "ig_reels_avg_watch_time": 6129,
+    "ig_reels_video_view_total_time": 631310
    }
   },
   {
