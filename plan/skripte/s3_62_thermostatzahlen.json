@@ -18,21 +18,21 @@
   {
    "zeilen": [
     "Die Zahlen am Thermostat",
-    "sind Temperaturen."
+    "sind Richtwerte."
    ],
    "schluesselwoerter": [
     "Zahlen",
-    "Temperaturen."
+    "Richtwerte."
    ]
   },
   {
    "zeilen": [
-    "Pro Stufe sind es grob vier Grad mehr.",
+    "Pro Stufe sind es etwa 3 bis 4 Grad.",
     "Drei Werte merkst du dir leicht."
    ],
    "schluesselwoerter": [
-    "vier",
-    "Grad"
+    "3",
+    "4"
    ]
   },
   {
@@ -91,13 +91,18 @@
   "Thermostat auf vier, Thermometer 24",
   "Thermostat auf drei, Merkwörter"
  ],
- "caption": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Zahlen am Heizkörper stehen für Raumtemperaturen, grob vier Grad je Stufe.\nStufe 2 ca. 16 Grad, Stufe 3 ca. 20 Grad, Stufe 4 ca. 24 Grad 🔥\nAuf welcher Stufe steht dein Thermostat? 👇\nStimme: KI 🎙️\n#thermostat #heizung #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Zahlen sind Richtwerte, etwa 3 bis 4 Grad je Stufe (je nach Heizanlage und Raum kann es abweichen).\nStufe 2 ca. 16 Grad, Stufe 3 ca. 20 Grad, Stufe 4 ca. 24 Grad 🔥\nAuf welcher Stufe steht dein Thermostat? 👇\nStimme: KI 🎙️\n#thermostat #heizung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "co2online: Heizungsthermostate, Alle Arten im Überblick (Stufen 1 bis 5 in Grad)",
+   "url": "https://www.co2online.de/energie-sparen/heizenergie-sparen/thermostate/heizungsthermostate-arten/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "geprueft_am": "2026-12-27",
+  "notizen": "co2online: Stufe 3 entspricht circa 20 Grad, jede weitere Stufe circa 3 bis 4 Grad; Stufe 2 = 16, Stufe 4 = 24 Grad; je nach Heizanlage Abweichungen möglich. Geändert: 'grob vier Grad' zu 'etwa 3 bis 4 Grad' (Quelle), 'sind Temperaturen' zu 'sind Richtwerte' und Abweichungs-Hinweis in der Caption, damit die Aussage nicht stärker ist als die Quelle."
  },
  "erstellt_am": "2026-12-27"
 }

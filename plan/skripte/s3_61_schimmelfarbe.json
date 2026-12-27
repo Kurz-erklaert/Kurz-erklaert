@@ -18,11 +18,11 @@
   {
    "zeilen": [
     "Schimmel hat viele Farben.",
-    "Die Farbe zeigt kein Risiko."
+    "Alle Arten können Allergien auslösen."
    ],
    "schluesselwoerter": [
     "Farben.",
-    "Risiko."
+    "Allergien"
    ]
   },
   {
@@ -83,20 +83,33 @@
  ],
  "bildideen": [
   "Wand mit weißem Fleck, Fragezeichen",
-  "Farbpalette: weiß, grün, schwarz, gelb",
+  "Farbpalette: weiß, grün, schwarz, gelb, Niesen-Symbol",
   "Feuchter Wandfleck mit Wassertropfen",
   "Wandfleck mit Lupe und Hygrometer",
   "Fenster offen, Luftpfeile",
   "Fachbetrieb-Symbol vor großer Fläche",
   "Trockene Wand, Merkwörter"
  ],
- "caption": "Weißer Schimmel an der Wand ist harmlos? Nein, die Farbe sagt nichts über das Risiko 🧫 Entscheidend ist die Feuchte dahinter.\nFeuchte suchen, kurz lüften, Möbel abrücken 💨 Bei großen Flächen: Fachbetrieb fragen.\nWelche Farbe hatte dein Schimmel? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmelart kann Allergien auslösen 🧫 Entscheidend ist die Feuchte dahinter.\nFeuchte suchen, kurz lüften, Möbel abrücken 💨 Bei großen Flächen: Fachbetrieb fragen.\nWelche Farbe hatte dein Schimmel? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Schimmel (Wie gefährlich ist Schimmel in der Wohnung?)",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel"
+  },
+  {
+   "titel": "Umweltbundesamt: Häufige Fragen bei Schimmelbefall",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall"
+  },
+  {
+   "titel": "Umweltbundesamt: Ratgeber Schimmel im Haus",
+   "url": "https://www.umweltbundesamt.de/publikationen/ratgeber-schimmel-im-haus"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "geprueft_am": "2026-12-27",
+  "notizen": "UBA: Ursache ist immer erhöhte Feuchte; grundsätzlich können alle Schimmelpilze Allergien auslösen, Vorsorgeprinzip, jeder Befall ist zu beseitigen; Befall über ca. 0,5 m² bzw. bei Unklarheit Fachleute; Möbel ca. 10 cm von Außenwänden abrücken, mehr lüften. Geändert: Aussage 'Die Farbe zeigt kein Risiko' war stärker als die Quelle (UBA nennt keine Farb-Risiko-Aussage) und wurde durch 'Alle Arten können Allergien auslösen' ersetzt (Szene 1, Schlüsselwörter, Bildidee, Caption)."
  },
  "erstellt_am": "2026-12-27"
 }
