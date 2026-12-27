@@ -1,0 +1,62 @@
+{
+ "id": "k28_weisser_schimmel",
+ "thema": "Mythos: Weißer Schimmel ist harmlos",
+ "kategorie": "Wohnen",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-27",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Ratgeber Schimmel im Haus (PDF)",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/ratgeber_schimmel_im_haus_0.pdf"
+  },
+  {
+   "titel": "Verbraucherzentrale: Schimmel an der Wand entfernen",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/schimmel-an-der-wand-entfernen-das-koennen-sie-tun-6794"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Schimmel",
+   "titel": "Wer weißen Schimmel für harmlos hält, glaubt an die Farbe",
+   "text": "Warum die Farbe wenig verrät."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Schimmel hat viele Farben",
+   "text": "Laut Verbraucherzentrale wächst er in vielfältigen Farben und Formen, nicht nur schwarz."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Die Art zählt, nicht die Farbe",
+   "text": "Laut Umweltbundesamt hängen Allergie- und Infektionsrisiko von der Art ab. Manche Arten bilden Gifte."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Hinsehen reicht nicht",
+   "text": "Welche Art es ist, klärt nur eine Analyse durch sachkundige Labore."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Feuchte ist die Ursache",
+   "text": "Ohne Feuchtigkeit wächst er nicht. Bleibt die Ursache, kommt er früher oder später wieder."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Bis etwa 0,5 m² selbst, darüber Profis",
+   "text": "Selbst mit Handschuhen, Maske (mind. P2) und Schutzbrille. Größere Flächen: Fachleute."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Farbe egal: Feuchte beseitigen",
+   "text": "Bei Allergie, Atemwegsproblemen oder Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Weißer Schimmel an der Wand: harmlos? 🧐 Die Farbe verrät laut Umweltbundesamt nicht, welche Art es ist. Das klärt nur ein Labor.\nWichtiger ist die Ursache: Feuchte. Bis etwa 0,5 m² geht es meist selbst, mit Maske und Handschuhen, sonst Fachbetrieb.\nSpeichern, bevor du das nächste Mal Flecken siehst 🔖\nWelche Farbe hatte dein Schimmel? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#schimmel #schimmelentfernen #wohnen #alltagswissen #kurzwissen"
+}
