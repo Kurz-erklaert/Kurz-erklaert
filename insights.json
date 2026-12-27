@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-27T18:44:14.728262Z",
+ "abgerufen": "2026-12-27T23:23:57.104840Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQLZb8ThGAtDcwEHAXAh"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMFOjXJ-VSaRsDkNHSMy"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel in Silikonfugen kommt oft wieder, weil er häufig ti",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 112,
+    "reach": 101,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 4401,
+    "ig_reels_video_view_total_time": 448936
    }
   },
   {
@@ -100,7 +100,7 @@
    "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
    "insights": {
     "views": 113,
-    "reach": 104,
+    "reach": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
