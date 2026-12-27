@@ -690,5 +690,16 @@
   "cover": "covers/s3_59_zaehlerfoto.jpg",
   "name": "Zählerstand zum Jahreswechsel fotografieren",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_62_thermostatzahlen.mp4",
+  "caption": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Zahlen sind Richtwerte, etwa 3 bis 4 Grad je Stufe (je nach Heizanlage und Raum kann es abweichen).\nStufe 2 ca. 16 Grad, Stufe 3 ca. 20 Grad, Stufe 4 ca. 24 Grad 🔥\nAuf welcher Stufe steht dein Thermostat? 👇\nStimme: KI 🎙️\n#thermostat #heizung #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
+  "stil": "text",
+  "cover": "covers/s3_62_thermostatzahlen.jpg",
+  "name": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
+  "hook": "versprechen"
  }
 ]
