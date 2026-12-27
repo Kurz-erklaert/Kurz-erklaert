@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-27T07:43:46.276704Z",
+ "abgerufen": "2026-12-27T12:26:35.707938Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 124,
+  "media_count": 126,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,45 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ax_VG8Up_4OOyhvFMj27"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2xVbWm87IK6gomHxLkL"
  },
  "reels": [
+  {
+   "id": "18147344080618735",
+   "timestamp": "2026-12-27T07:44:24+0000",
+   "permalink": "https://www.instagram.com/reel/Dhca1P0AEUR/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
+   "insights": {
+    "views": 115,
+    "reach": 103,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5704,
+    "ig_reels_video_view_total_time": 587590
+   }
+  },
   {
    "id": "18134246143873137",
    "timestamp": "2026-12-27T07:43:02+0000",
    "permalink": "https://www.instagram.com/reel/DhcarWFhClW/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 115,
+    "reach": 106,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5783,
+    "ig_reels_video_view_total_time": 613003
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5927,
     "ig_reels_video_view_total_time": 652075
-   }
-  },
-  {
-   "id": "18112002356123307",
-   "timestamp": "2026-12-11T07:43:01+0000",
-   "permalink": "https://www.instagram.com/reel/DgzN87uByyb/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Wäsche in der Wohnung trocknen mit weniger Schimmelrisiko 🧺 ",
-   "insights": {
-    "views": 121,
-    "reach": 106,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5174,
-    "ig_reels_video_view_total_time": 558891
    }
   }
  ]
