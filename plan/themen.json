@@ -723,7 +723,8 @@
   {
    "thema": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_62_thermostatzahlen"
   },
   {
    "thema": "Heizungsrohre im Keller dämmen",
@@ -733,6 +734,27 @@
   {
    "thema": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
    "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_61_schimmelfarbe"
+  },
+  {
+   "thema": "Selten genutzte Zimmer nicht unter 17 Grad auskühlen lassen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Fenster auf Kipp spart Heizkosten",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Wäsche auf dem Heizkörper trocknen ist praktisch",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Heizkörper nicht mit Möbeln oder Vorhängen zustellen",
+   "kategorie": "Energie",
    "status": "idee"
   }
  ],

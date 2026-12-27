@@ -1,0 +1,103 @@
+{
+ "id": "s3_62_thermostatzahlen",
+ "thema": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So weißt du, wie warm",
+    "Stufe drei wirklich ist."
+   ],
+   "schluesselwoerter": [
+    "Stufe",
+    "drei"
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Zahlen am Thermostat",
+    "sind Temperaturen."
+   ],
+   "schluesselwoerter": [
+    "Zahlen",
+    "Temperaturen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Pro Stufe sind es grob vier Grad mehr.",
+    "Drei Werte merkst du dir leicht."
+   ],
+   "schluesselwoerter": [
+    "vier",
+    "Grad"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Stufe zwei",
+    "sind etwa 16 Grad."
+   ],
+   "schluesselwoerter": [
+    "zwei",
+    "16"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stufe drei",
+    "sind etwa 20 Grad."
+   ],
+   "schluesselwoerter": [
+    "drei",
+    "20"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Stufe vier",
+    "sind etwa 24 Grad."
+   ],
+   "schluesselwoerter": [
+    "vier",
+    "24"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Zwei, drei, vier."
+   ],
+   "schluesselwoerter": [
+    "Zwei",
+    "drei",
+    "vier."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Zwei",
+  "drei",
+  "vier."
+ ],
+ "bildideen": [
+  "Thermostatrad mit Zahl drei",
+  "Thermostat mit Thermometer daneben",
+  "Rad, Pfeil von Stufe zu Stufe plus vier Grad",
+  "Thermostat auf zwei, Thermometer 16",
+  "Thermostat auf drei, Thermometer 20",
+  "Thermostat auf vier, Thermometer 24",
+  "Thermostat auf drei, Merkwörter"
+ ],
+ "caption": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Zahlen am Heizkörper stehen für Raumtemperaturen, grob vier Grad je Stufe.\nStufe 2 ca. 16 Grad, Stufe 3 ca. 20 Grad, Stufe 4 ca. 24 Grad 🔥\nAuf welcher Stufe steht dein Thermostat? 👇\nStimme: KI 🎙️\n#thermostat #heizung #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-27"
+}
