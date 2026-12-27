@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-27T12:26:35.707938Z",
+ "abgerufen": "2026-12-27T18:44:14.728262Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 126,
+  "media_count": 127,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2xVbWm87IK6gomHxLkL"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQLZb8ThGAtDcwEHAXAh"
  },
  "reels": [
+  {
+   "id": "18135263572795021",
+   "timestamp": "2026-12-27T18:43:13+0000",
+   "permalink": "https://www.instagram.com/reel/DhdmOlfhkKS/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schimmel in Silikonfugen kommt oft wieder, weil er häufig ti",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18147344080618735",
    "timestamp": "2026-12-27T07:44:24+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
    "insights": {
-    "views": 115,
-    "reach": 103,
+    "views": 116,
+    "reach": 104,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5704,
-    "ig_reels_video_view_total_time": 587590
+    "ig_reels_avg_watch_time": 5664,
+    "ig_reels_video_view_total_time": 589115
    }
   },
   {
@@ -43,7 +62,7 @@
    "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
    "insights": {
     "views": 115,
-    "reach": 106,
+    "reach": 107,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -80,15 +99,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel vorbeugen mit einem Hygrometer 💧 Es zeigt dir die L",
    "insights": {
-    "views": 111,
+    "views": 113,
     "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6028,
-    "ig_reels_video_view_total_time": 632948
+    "ig_reels_avg_watch_time": 6456,
+    "ig_reels_video_view_total_time": 684404
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 8209,
     "ig_reels_video_view_total_time": 935901
-   }
-  },
-  {
-   "id": "17969765184245928",
-   "timestamp": "2026-12-11T18:43:33+0000",
-   "permalink": "https://www.instagram.com/reel/Dg0ZjqfS4uq/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Rollläden nachts schließen hält Wärme besser im Raum 🌙 Über ",
-   "insights": {
-    "views": 123,
-    "reach": 109,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5927,
-    "ig_reels_video_view_total_time": 652075
    }
   }
  ]
