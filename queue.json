@@ -679,5 +679,16 @@
   "cover": "covers/s3_60_silvestergaeste.jpg",
   "name": "Silvesterparty: Gäste heizen mit, Thermostat runter",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_59_zaehlerfoto.mp4",
+  "caption": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Messwert, kann der Versorger deinen Verbrauch schätzen.\nZählernummer und Stand aufs Foto 🔢 an Silvester oder Neujahr knipsen 🗓️ danach melden ✉️\nHast du deinen Zähler schon fotografiert? 👇\nStimme: KI 🎙️\n#zählerstand #stromzähler #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Zählerstand zum Jahreswechsel fotografieren",
+  "stil": "text",
+  "cover": "covers/s3_59_zaehlerfoto.jpg",
+  "name": "Zählerstand zum Jahreswechsel fotografieren",
+  "hook": "fehler"
  }
 ]
