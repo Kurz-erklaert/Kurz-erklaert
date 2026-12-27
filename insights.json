@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-27T04:37:44.446874Z",
+ "abgerufen": "2026-12-27T07:43:46.276704Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 123,
+  "media_count": 124,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Awm2ZgFJlWxeXYcwizVy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ax_VG8Up_4OOyhvFMj27"
  },
  "reels": [
+  {
+   "id": "18134246143873137",
+   "timestamp": "2026-12-27T07:43:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhcarWFhClW/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18119120432229626",
    "timestamp": "2026-12-26T17:52:13+0000",
@@ -640,25 +659,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5174,
     "ig_reels_video_view_total_time": 558891
-   }
-  },
-  {
-   "id": "18164430337457768",
-   "timestamp": "2026-12-10T17:31:31+0000",
-   "permalink": "https://www.instagram.com/reel/DgxshTQMCe6/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "So duschst du weiter warm und sparst trotzdem Energie beim W",
-   "insights": {
-    "views": 143,
-    "reach": 123,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6780,
-    "ig_reels_video_view_total_time": 840732
    }
   }
  ]
