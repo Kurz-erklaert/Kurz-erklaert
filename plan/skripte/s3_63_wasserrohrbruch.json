@@ -1,0 +1,103 @@
+{
+ "id": "s3_63_wasserrohrbruch",
+ "thema": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Rohrbruch? Der Fehler:",
+    "erst telefonieren, dann zudrehen."
+   ],
+   "schluesselwoerter": [
+    "Fehler:",
+    "zudrehen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zuerst muss der Hauptwasserhahn zu.",
+    "Sonst läuft das Wasser weiter."
+   ],
+   "schluesselwoerter": [
+    "Hauptwasserhahn",
+    "weiter."
+   ]
+  },
+  {
+   "zeilen": [
+    "Jede Minute macht den Schaden größer.",
+    "Weißt du, wo der Hahn sitzt?",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Schaden",
+    "Hahn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Dreh den Hauptabsperrhahn",
+    "im Haus ganz zu."
+   ],
+   "schluesselwoerter": [
+    "Hauptabsperrhahn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Strom im nassen Bereich",
+    "aus, wenn es sicher geht."
+   ],
+   "schluesselwoerter": [
+    "Strom",
+    "sicher"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Mach Fotos vom Schaden.",
+    "Melde ihn Vermieter oder Versicherung."
+   ],
+   "schluesselwoerter": [
+    "Fotos",
+    "Versicherung."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Hahn zu, Strom aus, Fotos."
+   ],
+   "schluesselwoerter": [
+    "Hahn",
+    "Strom",
+    "Fotos."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Hahn",
+  "Strom",
+  "Fotos."
+ ],
+ "bildideen": [
+  "Rohr an der Wand spritzt Wasser, Telefon mit Fragezeichen",
+  "Hauptwasserhahn mit rotem Pfeil",
+  "Wasserpfütze wächst, Uhr tickt",
+  "Hand dreht Absperrhahn zu",
+  "Sicherungskasten mit Schalter aus, nasser Boden",
+  "Handy fotografiert nassen Boden",
+  "Hahn, Blitz-Symbol aus, Kamera"
+ ],
+ "caption": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwasserhahn zudrehen 💧 Sonst läuft das Wasser weiter und der Schaden wächst.\nHahn zudrehen 🚰, Strom im nassen Bereich ausschalten, wenn es sicher geht ⚡, Fotos machen und melden 📸 (Nicht in nasse Bereiche mit Strom gehen. Bei Unsicherheit: Notdienst oder Fachbetrieb rufen.)\nWeißt du, wo dein Hauptwasserhahn sitzt? 👇\nStimme: KI 🎙️\n#wasserrohrbruch #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-28"
+}

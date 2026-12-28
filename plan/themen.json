@@ -756,6 +756,38 @@
    "thema": "Heizkörper nicht mit Möbeln oder Vorhängen zustellen",
    "kategorie": "Energie",
    "status": "idee"
+  },
+  {
+   "thema": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_63_wasserrohrbruch"
+  },
+  {
+   "thema": "Räuchern und Kerzen: Danach stoßlüften",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_64_raeuchern_lueften"
+  },
+  {
+   "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
+   "kategorie": "Wohnen",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."
