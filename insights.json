@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-28T12:41:12.486635Z",
+ "abgerufen": "2026-12-28T18:45:34.958980Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 128,
+  "media_count": 130,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQbecUQws02gM_Uusemm"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ay2DGLQ1mxRzbnKK_N_f"
  },
  "reels": [
+  {
+   "id": "17992449485889418",
+   "timestamp": "2026-12-28T18:44:38+0000",
+   "permalink": "https://www.instagram.com/reel/DhgLLs_gp_N/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Mess",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17992729883886485",
    "timestamp": "2026-12-28T07:43:33+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Silvesterparty: Gäste heizen mit 🎉 Ein Mensch gibt rund hund",
    "insights": {
-    "views": 143,
-    "reach": 122,
+    "views": 146,
+    "reach": 125,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9470,
-    "ig_reels_video_view_total_time": 1155379
+    "ig_reels_avg_watch_time": 9306,
+    "ig_reels_video_view_total_time": 1163336
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 7498,
     "ig_reels_video_view_total_time": 877367
-   }
-  },
-  {
-   "id": "18106053287451747",
-   "timestamp": "2026-12-12T18:09:39+0000",
-   "permalink": "https://www.instagram.com/reel/Dg26dWXhF4J/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Zugluft unter der Wohnungstür stoppen 🚪 Durch den Spalt geht",
-   "insights": {
-    "views": 123,
-    "reach": 107,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5230,
-    "ig_reels_video_view_total_time": 575340
    }
   }
  ]
