@@ -1,0 +1,64 @@
+{
+ "id": "k29_warmwasser_45_grad",
+ "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-28",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale NRW: Kosten für Warmwasser senken",
+   "url": "https://www.verbraucherzentrale.nrw/wissen/energie/heizen-und-warmwasser/kosten-fuer-warmwasser-senken-das-koennen-sie-als-hausbesitzer-tun-17755"
+  },
+  {
+   "titel": "Umweltbundesamt: Warmwasser",
+   "url": "https://www.umweltbundesamt.de/themen/wirtschaft-konsum/umweltbewusstleben/warmwasser"
+  },
+  {
+   "titel": "LGL Bayern: Legionellen",
+   "url": "https://www.lgl.bayern.de/gesundheit/hygiene/wasserhygiene/legionellen/index.htm"
+  },
+  {
+   "titel": "Stadt Stuttgart: Legionellen",
+   "url": "https://www.stuttgart.de/leben/gesundheit/umweltmedizin/legionellen.php"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Warmwasser",
+   "titel": "Wer das Warmwasser auf 45 Grad stellt, glaubt, er spart gefahrlos",
+   "text": "Warum das bei Speichern nach hinten losgehen kann."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Bei 25 bis 45 Grad vermehren sich Legionellen am besten",
+   "text": "So nennen es das bayerische Landesamt (LGL) und die Stadt Stuttgart. Genau dort landest du mit 45 Grad."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Ab 55 Grad wird das Wachstum gehemmt",
+   "text": "Ab etwa 50 Grad findet meist kaum noch Vermehrung statt. Oberhalb von 60 Grad werden Legionellen meist abgetötet."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Richtwerte: 60 Grad am Speicher, 55 in der Leitung",
+   "text": "Das nennen Umweltbundesamt und LGL. Bei kleinen dezentralen Speichern gilt laut LGL ein Betrieb ab 50 Grad als unbedenklich."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Sparen ohne Risiko: weniger Wasser nutzen",
+   "text": "Eine Sparbrause braucht 6 bis 9 statt 12 bis 15 Liter pro Minute (Umweltbundesamt). Was weniger fließt, muss weniger erhitzt werden."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Speicher nicht unter die Richtwerte drehen",
+   "text": "Bei Unsicherheit: Fachbetrieb fragen. Er prüft Speicher, Leitungen und Pumpe deiner Anlage."
+  }
+ ],
+ "caption": "Warmwasser auf 45 Grad runter drehen? 🚿 Legionellen vermehren sich laut LGL Bayern zwischen 25 und 45 Grad am besten.\nRichtwert: 60 Grad am Speicher, 55 Grad in der Leitung. Sparen kannst du lieber mit einer Sparbrause.\nSpeichern, bevor du am Boiler drehst 🔖\nWelche Temperatur ist bei dir eingestellt? 👇\nQuellen: Verbraucherzentrale NRW, Umweltbundesamt, LGL Bayern, Stadt Stuttgart\n#warmwasser #legionellen #energiesparen #alltagswissen #kurzwissen"
+}
