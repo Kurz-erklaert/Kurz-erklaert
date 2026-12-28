@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-28T07:44:20.679342Z",
+ "abgerufen": "2026-12-28T12:41:12.486635Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQzBzS97HL3jmAKUC_gX"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQbecUQws02gM_Uusemm"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Silvesterparty: Gäste heizen mit 🎉 Ein Mensch gibt rund hund",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 143,
+    "reach": 122,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 9470,
+    "ig_reels_video_view_total_time": 1155379
    }
   },
   {
