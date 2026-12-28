@@ -1,59 +1,59 @@
 {
- "stand": "2026-12-26",
- "herkunft_hinweis": "Firecrawl (Credits ok, 1027 verbleibend laut plan/firecrawl_guthaben.json vom 25.12.): Google Trends DE Trending Now 168 h (Abruf 26.12.2026; aktiv u. a. Kältewelle +700 %, Stromausfall +800 %, Energiekosten +1.000 %, Schneechaos Alpen +1.000 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom (Breakouts: 'fruchtsäure gegen schimmel' +20.800 %, 'wie sieht schimmel an der wand aus' +5.800 %, 'gelber schimmel wand' Breakout, 'strom live de'), firecrawl_search (Verbraucherzentrale, Umweltbundesamt, co2online, Berliner Zeitung 19.12.2026, Utopia). Bereits produziert und deshalb entfallen: Heizung beim Lüften abdrehen, Hygrometer, Silikonfuge, Lichterkette, Wäsche trocknen, Schimmel hinter Schrank, Thermostat Stufe 5, Essig gegen Schimmel (deckt 'Fruchtsäure' ab, kein neues Thema), Stromausfall, Frostschutz Außenhahn. Kamin, Feuerwerk, Streusalz (Recht) und Schimmelsprays bewusst nicht aufgenommen. Die zwei Schimmel-/Kälte-Themen nicht direkt nacheinander veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
+ "stand": "2026-12-28",
+ "herkunft_hinweis": "Firecrawl (Credits ok, 2027 verbleibend laut plan/firecrawl_guthaben.json vom 27.12.): Google Trends DE Trending Now 168 h (Abruf 28.12.2026; Kältewelle +1.000 %, Warmwasser +200 %, Wasserrohrbruch +600 %, Energiekosten +1.000 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom, Wasserrohrbruch, Warmwasser (Abruf 28.12.2026), firecrawl_search (Umweltbundesamt, Verbraucherzentralen, ADAC, HUK). Vorherige Runde: Zählerfoto, Silvestergäste, Thermostatzahlen sind produziert, Schimmelfarbe liegt als Skript bereit; Heizungsrohre dämmen und selten genutzte Zimmer entfallen (nicht mehr akut, Zimmer-Thema bereits als Skript früher gedeckt). Bewusst nicht aufgenommen: Feuerwerk/Zoll, Steuer/Rente/Mehrwertsteuer (Finanzberatung), Strangregulierventil (zu technisch), Schimmelsprays. Die beiden Schimmel-Themen (Fensterrahmen, Schlafzimmer) nicht direkt nacheinander und nicht direkt nach Schimmelfarbe veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
  "themen": [
   {
-   "thema": "Zählerstand zum Jahreswechsel fotografieren",
-   "anlass": "'energiekosten' +1.000 % Trending DE (Google Trends, Abruf 26.12.2026); Berliner Zeitung 19.12.2026: 'Stromsteuer sinkt ab Januar: Warum Sie an Silvester Ihren Stromzähler fotografieren sollten'; Verbraucherzentrale Brandenburg rät, zum Jahreswechsel Strom- und Gaszählerstand zu erfassen",
-   "bis_datum": "2026-12-31",
-   "hook_idee": "Silvester: Dieses Foto kann dir später Geld und Streit sparen.",
-   "faktenkern": "Zum Jahreswechsel Zählernummer und Zählerstand zusammen fotografieren (Strom, Gas, Wasser); fehlt der Wert, schätzt der Versorger den Verbrauch für beide Jahre. Faktenprüfer prüft, ob die Aussage zur Stromsteuer ab Januar 2027 stimmt, sonst weglassen.",
-   "quelle_hinweis": "verbraucherzentrale-brandenburg.de 'Strom- und Gaszähler ablesen'; Berliner Zeitung 19.12.2026 (Zählerstand melden, Schätzung bei fehlendem Wert)",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Silvester-Party: Gäste heizen mit, Thermostat runter",
-   "anlass": "Silvester 31.12. (Kalender), 'silvester' Trending DE (Abruf 26.12.2026), 'energiekosten' +1.000 %; Energie/Geld sparen im Winter",
-   "bis_datum": "2026-12-31",
-   "hook_idee": "Zehn Gäste, Heizung auf voll? Du heizt doppelt.",
-   "faktenkern": "Ein Mensch gibt im Schnitt rund 100 Watt Wärme ab, zehn Gäste also etwa wie ein kleiner Heizkörper; Thermostat bei Besuch etwas zurückdrehen und zwischendurch stoßlüften, weil Gäste auch Feuchte abgeben.",
-   "quelle_hinweis": "diepresse.com / trendsderzukunft.de (Mensch rund 100 Watt Wärme); Umweltbundesamt Lüften (Feuchte durch Personen); Faktenprüfer belegt mit zweiter Quelle",
-   "herkunft": "kalender"
-  },
-  {
-   "thema": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
-   "anlass": "'heizung auf 2 wieviel grad' (related_queries Heizung, 1 Monat, Abruf 26.12.2026), 'heizung' +400 % Trending DE; Kältewelle +700 % (Trending DE, Abruf 26.12.2026)",
+   "thema": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
+   "anlass": "'wasserrohrbruch was tun' Breakout, 'notdienst wasserrohrbruch' Breakout (related_queries Wasserrohrbruch, 1 Monat, Abruf 28.12.2026); 'wasserrohrbruch' +600 % Trending DE; Kältewelle +1.000 % (Trending DE, 27.12.2026)",
    "bis_datum": "2027-01-02",
-   "hook_idee": "Stufe 3 am Heizkörper: Wie warm ist das eigentlich?",
-   "faktenkern": "Die Verbraucherzentrale ordnet Stufe 3 etwa 20 °C zu (Wohnzimmer); jede Stufe verschiebt die Raumtemperatur um grob 4 Grad. Das Thermostat regelt die Raumtemperatur, es heizt nicht schneller.",
-   "quelle_hinweis": "verbraucherzentrale.de 'Heizung: 10 einfache Tipps zum Heizkosten sparen' (Stufe 3 = 20 °C); Faktenprüfer prüft die Gradzahlen je Stufe",
+   "hook_idee": "Wasser läuft aus der Wand? Dein erster Griff ist falsch, wenn du nicht den Hahn kennst.",
+   "faktenkern": "Bei einem Wasserrohrbruch zuerst den Hauptabsperrhahn zudrehen, dann Strom im betroffenen Bereich abschalten, Schaden fotografieren und Versicherung oder Vermieter informieren; vorher wissen, wo der Hahn sitzt. Bei Unsicherheit: Fachbetrieb fragen (Notdienst).",
+   "quelle_hinweis": "adac.de 'Wasserrohrbruch: Was tun und welche Versicherung zahlt?'; huk.de 'Wasserschaden'",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
-   "anlass": "'wie sieht schimmel an der wand aus' +5.800 %, 'gelber schimmel wand' Breakout, 'blauer schimmel wand' +1.500 %, 'weißer schimmel wand' (related_queries Schimmel, 1 Monat, Abruf 26.12.2026)",
-   "bis_datum": "2027-01-04",
-   "hook_idee": "Weißer Schimmel an der Wand? Viele halten ihn für harmlos. Das ist der Fehler.",
-   "faktenkern": "Schimmel kann schwarz, grün, gelb, weiß oder bräunlich aussehen; an der Farbe erkennt man weder Art noch Risiko. Entscheidend ist, die Feuchte als Ursache zu beseitigen. Bei großflächigem Befall: Fachbetrieb fragen.",
-   "quelle_hinweis": "umweltbundesamt.de 'Schimmel vorbeugen, aufspüren und beseitigen' (schwarze, grüne oder bräunliche Flecken); UBA Schimmelleitfaden; Faktenprüfer prüft Aussage zur Farbe",
+   "thema": "Räuchern und Kerzen: Danach stoßlüften",
+   "anlass": "'nach dem räuchern lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 28.12.2026); Rauhnächte 25.12. bis 6.1. (Kalender)",
+   "bis_datum": "2027-01-05",
+   "hook_idee": "Räucherstäbchen und Kerzen: Die Luft ist danach schlechter, nicht besser.",
+   "faktenkern": "Kerzen und Räucherstäbchen setzen Feinstaub frei, in Innenräumen oft mehr als draußen; kräftiges Stoßlüften danach bringt die Luft wieder runter. Keine Heilversprechen nennen.",
+   "quelle_hinweis": "umweltbundesamt.de 'Feinstaub in Innenräumen' und 'Lüften ist das beste Mittel gegen Staub'",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Heizungsrohre im Keller dämmen: Wärme bleibt nicht im Keller",
-   "anlass": "Kältewelle +700 % und 'heizung' +400 % Trending DE (Abruf 26.12.2026); Verbraucherzentrale Thüringen und BaWü: 'Vor dem ersten Frost: ungedämmte Heizungsrohre treiben Heizkosten', co2online 'Heizungsrohre isolieren'",
-   "bis_datum": "2027-01-06",
-   "hook_idee": "Dein Keller ist warm, dein Wohnzimmer nicht? Dann heizt du den Keller.",
-   "faktenkern": "Ungedämmte Heizungsrohre in unbeheizten Räumen verlieren Wärme; Dämmschalen verringern den Verlust deutlich. Nur in unbeheizten Räumen; alte oder unbekannte Dämmung nicht selbst entfernen. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "co2online.de 'Heizungsrohre isolieren: So dämmen Sie richtig'; vzth.de Pressemitteilung 'Vor dem ersten Frost'",
+   "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
+   "anlass": "'schimmel am fensterrahmen' Breakout (+29.050, related_queries Schimmel, 1 Monat, Abruf 28.12.2026)",
+   "bis_datum": "2027-01-07",
+   "hook_idee": "Nasse Fenster morgens? Wer das stehen lässt, füttert den Schimmel.",
+   "faktenkern": "Kondenswasser mit einem weichen Tuch vom Fensterrahmen wischen, damit an den Dichtungen kein Schimmel wächst; nasse Scheiben sind ein Warnsignal für zu hohe Luftfeuchte, dann stoßlüften. Befall am Fenster lieber vom Fachbetrieb entfernen lassen.",
+   "quelle_hinweis": "verbraucherzentrale-bawue.de 'Feuchte Fenster im Winter'; vzth.de 'Nasse Fenster in der Wohnung'; umweltbundesamt.de 'Richtiges Lüften beugt Schimmel vor'",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Selten genutzte Zimmer: nicht unter 17 Grad auskühlen lassen",
-   "anlass": "'heizung' +400 % und Kältewelle +700 % Trending DE (Abruf 26.12.2026); Heizkosten-Spartrend nach den Feiertagen (Kalender); Gästezimmer nach Besuch oft ausgeschaltet",
-   "bis_datum": "2027-01-08",
-   "hook_idee": "Gästezimmer ganz aus? Genau so kommt der Schimmel.",
-   "faktenkern": "Alle Räume mindestens auf etwa 17 Grad halten, Flure 15 Grad, Türen zu kühleren Räumen schließen; dauerhaft unter 18 Grad steigt das Schimmelrisiko, weil Wände auskühlen.",
-   "quelle_hinweis": "bundesumweltministerium.de 'Richtiges Lüften und Heizen' (17 Grad, Flur 15 Grad); Umweltbundesamt FAQ Absenkung der Raumtemperatur (unter 18 Grad)",
+   "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+   "anlass": "'warmwasser 50 oder 60 grad' +2.200 % (related_queries Warmwasser, 1 Monat, Abruf 28.12.2026); 'warmwasser' Trending DE (Abruf 28.12.2026); Energiekosten +1.000 % Trending DE",
+   "bis_datum": "2027-01-09",
+   "hook_idee": "Boiler runterdrehen spart Geld? Genau da lauern Keime.",
+   "faktenkern": "Bei Trinkwasserspeichern gilt: mindestens 60 °C am Speicher, damit sich keine Legionellen vermehren; die Temperatur zu senken spart wenig und riskiert die Gesundheit. Welche Temperatur für die eigene Anlage gilt, hängt von Speichergröße und Leitungen ab. Bei Unsicherheit: Fachbetrieb fragen.",
+   "quelle_hinweis": "verbraucherzentrale.de 'Kosten für Warmwasser senken' (Temperatur am Wasserspeicher); dvgw.de Energiesparen im Warmwasserbereich (mindestens 60 °C bei zentralen Erwärmern)",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
+   "anlass": "'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' Breakout und 'schimmel in der ecke trotz lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 28.12.2026)",
+   "bis_datum": "2027-01-10",
+   "hook_idee": "Du lüftest und hast trotzdem Schimmel? Dein Bett macht nachts Wasser.",
+   "faktenkern": "Pro Nacht gibt jeder Mensch etwa einen Viertelliter Wasser an die Raumluft ab; deshalb Schlafzimmer morgens 5 bis 10 Minuten weit öffnen und die Tür zu kühleren Schlafzimmern geschlossen halten, damit warme feuchte Luft aus anderen Räumen dort nicht kondensiert.",
+   "quelle_hinweis": "umweltbundesamt.de 'Richtig Heizen, Schimmelbildung vermeiden' (Viertelliter pro Person und Nacht); umweltbundesamt.de 'Wie lüfte ich richtig?'",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
+   "anlass": "'kältewelle' +1.000 % und 'wetter januar' als verwandte Suche (Trending DE, Abruf 28.12.2026); Frostwetter Anfang Januar (Kalender)",
+   "bis_datum": "2027-01-12",
+   "hook_idee": "Eisblumen am Fenster sehen schön aus. Sie sagen dir etwas Unschönes.",
+   "faktenkern": "Eisblumen entstehen, wenn feuchte Raumluft an einer sehr kalten Scheibe gefriert; viel Feuchte im Raum fördert Schimmel, deshalb stoßlüften und Luftfeuchte unter etwa 65 bis 70 Prozent halten. Faktenprüfer prüft, ob die Entstehung mit eigener Quelle belegbar ist, sonst Thema streichen.",
+   "quelle_hinweis": "umweltbundesamt.de 'Richtiges Lüften beugt Schimmel vor' (Luftfeuchte 65 bis 70 Prozent); vzth.de 'Nasse Fenster in der Wohnung'",
    "herkunft": "firecrawl"
   }
  ]
