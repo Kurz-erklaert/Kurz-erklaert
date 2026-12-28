@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-27T23:23:57.104840Z",
+ "abgerufen": "2026-12-28T07:44:20.679342Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 127,
+  "media_count": 128,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMFOjXJ-VSaRsDkNHSMy"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQzBzS97HL3jmAKUC_gX"
  },
  "reels": [
+  {
+   "id": "17992729883886485",
+   "timestamp": "2026-12-28T07:43:33+0000",
+   "permalink": "https://www.instagram.com/reel/Dhe_iFUCP24/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Silvesterparty: Gäste heizen mit 🎉 Ein Mensch gibt rund hund",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18135263572795021",
    "timestamp": "2026-12-27T18:43:13+0000",
@@ -61,15 +80,15 @@
    "comments_count": 0,
    "caption_anfang": "Alte Lichterkette gegen LED tauschen: Eine LED-Kette braucht",
    "insights": {
-    "views": 115,
-    "reach": 107,
+    "views": 116,
+    "reach": 108,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5783,
-    "ig_reels_video_view_total_time": 613003
+    "ig_reels_avg_watch_time": 5734,
+    "ig_reels_video_view_total_time": 613637
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5230,
     "ig_reels_video_view_total_time": 575340
-   }
-  },
-  {
-   "id": "18206215897391146",
-   "timestamp": "2026-12-12T07:28:18+0000",
-   "permalink": "https://www.instagram.com/reel/Dg1xEPONjWd/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Weihnachtsbaum länger frisch halten 🎄 Nadelt er früh, fehlt ",
-   "insights": {
-    "views": 134,
-    "reach": 115,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8209,
-    "ig_reels_video_view_total_time": 935901
    }
   }
  ]
