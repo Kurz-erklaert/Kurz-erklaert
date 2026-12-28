@@ -701,5 +701,27 @@
   "cover": "covers/s3_62_thermostatzahlen.jpg",
   "name": "Thermostat-Zahlen: Was bedeutet Stufe 2, 3, 4?",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_64_raeuchern_lueften.mp4",
+  "caption": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen Feinstaub frei 🕯️ Kräftiges Lüften danach hilft, die Belastung zu senken.\nAlles Brennende aus, Fenster weit auf, quer lüften 💨, Räucherwerk und Kerzen nur sparsam ✨ (Brennendes nie unbeaufsichtigt lassen.)\nRäucherst du in den Rauhnächten? 👇\nStimme: KI 🎙️\n#räuchern #kerzen #alltagswissen #kurzwissen #lüften",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Räuchern und Kerzen: Danach stoßlüften",
+  "stil": "text",
+  "cover": "covers/s3_64_raeuchern_lueften.jpg",
+  "name": "Räuchern und Kerzen: Danach stoßlüften",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_63_wasserrohrbruch.mp4",
+  "caption": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwasserhahn zudrehen 💧 Sonst läuft das Wasser weiter und der Schaden wächst.\nHahn zudrehen 🚰, Strom im nassen Bereich ausschalten, wenn es sicher geht ⚡, Fotos machen und melden 📸 (Nicht in nasse Bereiche mit Strom gehen. Bei Unsicherheit: Fachbetrieb fragen.)\nWeißt du, wo dein Hauptwasserhahn sitzt? 👇\nStimme: KI 🎙️\n#wasserrohrbruch #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
+  "stil": "text",
+  "cover": "covers/s3_63_wasserrohrbruch.jpg",
+  "name": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
+  "hook": "fehler"
  }
 ]
