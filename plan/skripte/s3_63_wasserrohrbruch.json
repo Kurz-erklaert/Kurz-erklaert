@@ -27,7 +27,7 @@
   },
   {
    "zeilen": [
-    "Jede Minute macht den Schaden größer.",
+    "Jede Minute kann den Schaden größer machen.",
     "Weißt du, wo der Hahn sitzt?",
     "Drei Dinge helfen."
    ],
@@ -91,13 +91,18 @@
   "Handy fotografiert nassen Boden",
   "Hahn, Blitz-Symbol aus, Kamera"
  ],
- "caption": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwasserhahn zudrehen 💧 Sonst läuft das Wasser weiter und der Schaden wächst.\nHahn zudrehen 🚰, Strom im nassen Bereich ausschalten, wenn es sicher geht ⚡, Fotos machen und melden 📸 (Nicht in nasse Bereiche mit Strom gehen. Bei Unsicherheit: Notdienst oder Fachbetrieb rufen.)\nWeißt du, wo dein Hauptwasserhahn sitzt? 👇\nStimme: KI 🎙️\n#wasserrohrbruch #wohnen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwasserhahn zudrehen 💧 Sonst läuft das Wasser weiter und der Schaden wächst.\nHahn zudrehen 🚰, Strom im nassen Bereich ausschalten, wenn es sicher geht ⚡, Fotos machen und melden 📸 (Nicht in nasse Bereiche mit Strom gehen. Bei Unsicherheit: Fachbetrieb fragen.)\nWeißt du, wo dein Hauptwasserhahn sitzt? 👇\nStimme: KI 🎙️\n#wasserrohrbruch #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "ADAC: Wasserrohrbruch: Was tun und welche Versicherung zahlt?",
+   "url": "https://www.adac.de/rund-ums-haus/wohnen/haushalt/wasserrohrbruch/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "ADAC (20.04.2026) belegt: Hauptwasserhahn sofort zudrehen, Strom in betroffenen Bereichen ausschalten (nie Geräte in nassen Bereichen berühren), Fotos machen, Vermieter und Versicherung informieren. Geändert: Szene 2 'Jede Minute macht den Schaden größer' zu 'kann ... machen' (nicht absolut); Caption-Warnhinweis auf Pflichtformulierung 'Bei Unsicherheit: Fachbetrieb fragen.' (Strom ist sicherheitsrelevant). Zweite Quelle (Verbraucherzentrale/Versicherer) nicht abgerufen.",
+  "geprueft_am": "2026-12-28"
  },
  "erstellt_am": "2026-12-28"
 }

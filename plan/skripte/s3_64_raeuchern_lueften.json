@@ -89,13 +89,22 @@
   "Nur eine kleine Kerze, Uhr auf wenigen Minuten",
   "Klare Luft, Merkwörter"
  ],
- "caption": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen Feinstaub frei 🕯️ Kräftiges Stoßlüften danach bringt die Luft wieder runter.\nAlles Brennende aus, Fenster weit auf, quer lüften 💨, Räucherwerk und Kerzen nur sparsam ✨ (Brennendes nie unbeaufsichtigt lassen.)\nRäucherst du in den Rauhnächten? 👇\nStimme: KI 🎙️\n#räuchern #kerzen #alltagswissen #kurzwissen #lüften",
- "quellen": [],
- "status": "skript",
+ "caption": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen Feinstaub frei 🕯️ Kräftiges Lüften danach hilft, die Belastung zu senken.\nAlles Brennende aus, Fenster weit auf, quer lüften 💨, Räucherwerk und Kerzen nur sparsam ✨ (Brennendes nie unbeaufsichtigt lassen.)\nRäucherst du in den Rauhnächten? 👇\nStimme: KI 🎙️\n#räuchern #kerzen #alltagswissen #kurzwissen #lüften",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Lüften ist das beste Mittel gegen Staub",
+   "url": "https://www.umweltbundesamt.de/themen/lueften-ist-das-beste-mittel-gegen-staub"
+  },
+  {
+   "titel": "Umweltbundesamt: Feinstaub in Innenräumen",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/innenraumluft/feinstaub-in-innenraeumen"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA belegt: Kerzenabbrand und Verbrennung setzen Feinstaub frei, Verbrennungsstaub bleibt länger in der Luft, Lüften ist das beste Mittel gegen Staub, Räucherstäbchen besser vermeiden (Tipp 'sparsam' ist schwächer als die Quelle). Geändert: Caption 'bringt die Luft wieder runter' zu 'hilft, die Belastung zu senken' (nicht stärker als die Quelle).",
+  "geprueft_am": "2026-12-28"
  },
  "erstellt_am": "2026-12-28"
 }
