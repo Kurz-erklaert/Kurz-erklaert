@@ -1,25 +1,27 @@
-# Strategie (Stand 21.12.2026, Manager aktualisiert wöchentlich)
+# Strategie (Stand 28.12.2026, Manager aktualisiert wöchentlich)
 
 Ziel: Reichweite (Aufrufe, Wiedergabezeit) auf Instagram, danach Monetarisierung. 2 Reels täglich, 8:00 und 18:30 Uhr, vollautomatisch.
 
 ## Aktueller Standard
 - Stil: **text** (Textvideos mit Illustrationen), seit 6.12. der einzige produzierte Stil, seit 16.12. offiziell Standard. Stil-Test (flat, flat-dunkel, 3d) am 16.12. beendet ohne Ergebnis (letzter Stand flat 12, flat-dunkel 4, 3d 2). Aktuell läuft kein Experiment.
-- Stil text gegen ältere Stile (Analyst 21.12., ab 72 h, text n=24, ältere n=18): Median Aufrufe 126,5 gegen 133,5, Wiedergabe 6,5 s / 26,0 % gegen 5,7 s / 19,9 %, aber mindestens eine Speicherung oder ein Share bei 7 von 24 gegen 14 von 18. Nur Beobachtung; Thema, Jahreszeit und Alter sind nicht getrennt.
-- Hook: abwechselnd A (Fehler) und B (Versprechen). Stand 21.12. (ab 48 h): A 17, B 15, kein klarer Gewinner. B hält anteilig etwas länger (27,0 gegen 21,8 %), bringt aber keine höheren Aufrufe und nicht mehr Speicherungen.
-- Länge/Regel: Nutzerregel vom 7.12. (Hook in 1,5 s, Ziel 15 bis 20 s, höchstens 45 gesprochene Wörter, Bild vor Text). In der Produktion gilt tatsächlich noch 55 bis 80 Wörter (skript-regeln.md, pruefe_skript.py); die Videos sind meist 24 bis 28 s lang. Haltedauer im Median 6,5 s, kein Reel erreicht 15 bis 20 s. Caption: genau 5 Hashtags.
-- Themen: Alltagswissen (Küche, Haushalt, Technik, Energie, Wohnen), per Firecrawl recherchiert; keine Medizin. Kategorien alle gleich (keine belastbare Datenlage). Vermutung des Analysten: konkrete Probleme mit möglichem Schaden oder Ärger (Schimmel, Feuchte) laufen besser als Spartipps zu Geräten; kleine Stichprobe, nur 4 von 42 wertbaren Reels über 240 Aufrufe.
-- Aufrufe insgesamt flach: Median etwa 130 je Reel. Referenz: Heizung entlüften 1.215 (3d), Bananen 425 (flat), bestes Text-Reel Schimmel hinter dem Schrank 244.
-- Bedarf (Nutzerregel 11.12.): Vorrat nur für 2 Tage, automatische Produktion 3 Mal täglich, höchstens 4 geprüfte Skripte auf Halde, 2 Skripte je Lauf. Stand 21.12.: 3 offene Videos (1,5 Tage), 1 geprüftes Skript, Ampel grün.
-- Konto: 28 Follower (21.12.), 105 Medien. Meta-Token: Warnung ab 3.1.2027, Ablauf rechnerisch ca. 10.1.2027.
+- Stil text gegen ältere Stile (Analyst 28.12., ab 72 h, text n=39, ältere n=18): Median Aufrufe 126 gegen 133,5, Wiedergabe 5,9 s gegen 5,8 s (Anteil 25,0 gegen 19,9 %, nicht gesichert), mindestens eine Speicherung oder ein Share bei 9 von 39 gegen 14 von 18; bei den letzten 10 Text-Reels nur 1. Nur Beobachtung; Thema, Jahreszeit und Alter sind nicht getrennt.
+- Hook: abwechselnd A (Fehler) und B (Versprechen). Stand 28.12. (ab 48 h): A 23, B 24, kein klarer Gewinner. B liegt bei Wiedergabe (6,8 gegen 5,4 s) und Aufrufen (129,5 gegen 122) vorn, aber nicht gesichert (p etwa 0,1 bis 0,2); bei Speicherungen und Shares liegt A leicht vorn.
+- Länge/Regel: Nutzerregel vom 7.12. (Hook in 1,5 s, Ziel 15 bis 20 s, höchstens 45 gesprochene Wörter, Bild vor Text). In der Produktion gilt tatsächlich noch 55 bis 80 Wörter (skript-regeln.md, pruefe_skript.py); die Videos sind meist 24 bis 28 s lang. Haltedauer im Median 5,9 s, kein Text-Reel erreicht 10 s. Caption: genau 5 Hashtags.
+- Themen: Alltagswissen (Küche, Haushalt, Technik, Energie, Wohnen), per Firecrawl recherchiert; keine Medizin. Kategorien alle gleich (keine belastbare Datenlage). Vermutung des Analysten: Schimmel und Feuchte mit konkretem Schaden liegen leicht vor Geräte-Spartipps (Median 158 gegen 117 Aufrufe, n=5 gegen 9); der Datenpunkt vom 24.12. hat den Vorsprung nicht bestätigt, also nur eine schwache Tendenz.
+- Aufrufe insgesamt flach: Median etwa 126 je Reel, seit dem 8.12. kein Reel über 244. Referenz: Heizung entlüften 1.215 (3d), Bananen 425 (flat), bestes Text-Reel Schimmel hinter dem Schrank 244.
+- Bedarf (Nutzerregel 11.12.): Vorrat nur für 2 Tage, automatische Produktion 3 Mal täglich, höchstens 4 geprüfte Skripte auf Halde, 2 Skripte je Lauf. Stand 28.12.: 2 offene Videos, 3 geprüfte Skripte, Saisonthemen vom 28.12. aktuell, Recycling noch leer.
+- Konto: 27 Follower (28.12.), 128 Medien. Meta-Token: Warnung ab 3.1.2027, Ablauf rechnerisch ca. 10.1.2027.
 
 ## Offene Fragen
-- Längen-Test (Analyst-Empfehlung): Skripte auf höchstens 45 Wörter umstellen und die nächsten 10 Text-Reels mit den 14 langen (24,5 s und länger) vergleichen. Dafür müssten skript-regeln.md und pruefe_skript.py angepasst werden, was der Manager nicht darf. Entscheidung des Nutzers nötig. Der erste, unkontrollierte kurze Block (n=8) zeigte keinen Vorteil für kurz.
+- Längen-Test (Analyst-Empfehlung, 3. Bericht in Folge): Skripte auf höchstens 45 Wörter umstellen und die nächsten 10 Text-Reels mit den 25 langen (ab 24,5 s) vergleichen. Dafür müssten skript-regeln.md und pruefe_skript.py angepasst werden, was der Manager nicht darf. Entscheidung des Nutzers nötig. Der unkontrollierte kurze Block (n=9) zeigte keinen Vorteil für kurz bei Aufrufen und Wiedergabe in Sekunden.
+- Doppelposts am 26.12. und 27.12. (Analyst, Ursache nicht bestätigt): manueller Lauf und Zeitplan-Lauf von post.yml starten fast gleichzeitig, der zweite postet mit altem Stand von posted.json nochmal. Betrifft .github/ und die Veröffentlichung, liegt außerhalb der Manager-Dateien; Entscheidung und Umsetzung beim Nutzer.
 - Liegen die selteneren Speicherungen und Shares am Stil text oder am Thema und Alter? Noch nicht trennbar.
-- Welche Themenkategorie wirkt am besten? Noch nicht beurteilt (je Kategorie zu wenige vergleichbare Reels).
-- Uhrzeit: morgens (n=12) Median 134 Aufrufe, abends 121,5; Abstand klein, nicht parallel zu anderen Tests prüfen.
+- Welche Themenkategorie wirkt am besten? Noch nicht beurteilt (je Kategorie zu wenige vergleichbare Reels, kein klarer Abstand).
+- Uhrzeit: morgens (n=20) Median 131,5 Aufrufe und 6,9 s Wiedergabe, abends (n=19) 123 und 5,2 s; Abstand bei der Wiedergabe p etwa 0,06, bei Aufrufen kaum. Nicht parallel zu anderen Tests prüfen.
 - Die ältesten Reels fallen aus insights.json (nur die letzten 50 Medien); ihre Werte stehen in der Git-Historie und in den Analystenberichten.
 
 ## Protokoll des Managers (neueste oben)
+- 28.12.2026: Analystenbericht vom 28.12. aktuell. stil text, stil_test beendet, experiment leer (Längen-Test weiter nicht umsetzbar, braucht Änderung von skript-regeln.md und pruefe_skript.py durch den Nutzer; Themen-Test nicht sauber steuerbar). Hook-Test A 23 / B 24 ohne Sieger → hook_mix abwechselnd. Kategorien gleich, Themenhinweis nur als Vermutung. skripte_pro_lauf 2, Halde 4. Saisonthemen vom 28.12. aktuell, Recycling und antworten.json leer. Queue 2 offen, 3 geprüfte Skripte; heute noch kein Produktionslauf sichtbar (nächster 15:35 UTC), Wächter beobachtet. Doppelposts 26./27.12. und Token-Warnung ab 3.1. an den Nutzer gemeldet.
 - 21.12.2026: Analystenbericht vom 21.12. aktuell. stil text, stil_test beendet, experiment leer (Längen-Test nicht umsetzbar, braucht Änderung von skript-regeln.md und pruefe_skript.py durch den Nutzer). Hook-Test A 17 / B 15 ohne Sieger → hook_mix abwechselnd. Kategorien gleich, Themenhinweis als Vermutung. skripte_pro_lauf 2, Halde 4. Saisonthemen aktuell, Recycling leer (zu früh). Queue 3 offen, Ampel grün, keine Produktionsaufforderung.
 - 16.12.2026: Auf Nutzerhinweis (3d wird nicht produziert) Stil-Test beendet, stil = text, experiment leer, stil_test = beendet.
 - 14.12.2026: Analyst „unentschieden“ (flat 12, flat-dunkel 4, 3d 2) → stil flat und stil_test unverändert; Test ruht, Frage an den Nutzer. Hook abwechselnd, Themen gleich. Halde-Ziel -4 → 4 korrigiert, 2 Skripte je Lauf. Keine Produktionsaufforderung (Automatik). Ampel rot (Stand 13.12., Queue unter 6).
