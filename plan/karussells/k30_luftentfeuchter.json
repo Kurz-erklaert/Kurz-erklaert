@@ -1,0 +1,62 @@
+{
+ "id": "k30_luftentfeuchter",
+ "thema": "Mythos: Ein Luftentfeuchter löst das Schimmelproblem",
+ "kategorie": "Wohnen",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-29",
+ "quellen": [
+  {
+   "titel": "Stiftung Warentest: Luftentfeuchter, was sie leisten und was nicht",
+   "url": "https://www.test.de/Luftentfeuchter-Was-sie-leisten-und-was-nicht-5780477-0/"
+  },
+  {
+   "titel": "Umweltbundesamt: Schimmel",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Schimmel",
+   "titel": "Wer einen Luftentfeuchter kauft, glaubt, das Problem sei gelöst",
+   "text": "Was das Gerät kann und was nicht."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Ziel: 40 bis 60 Prozent Luftfeuchte",
+   "text": "So nennt es die Stiftung Warentest als ideal. Bleibt die Feuchte dauerhaft über 60 Prozent, droht Schimmel."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Schon wenige Tage mit 70 bis 80 Prozent reichen",
+   "text": "Laut Stiftung Warentest genügt das für Schimmelwachstum. Ein Hygrometer zeigt dir den Wert."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Das Gerät entzieht Wasser, nicht die Ursache",
+   "text": "Ein Entfeuchter ist sinnvoll, wenn Lüften nicht reicht. Die Ursache der Feuchte beseitigt er laut Stiftung Warentest nicht."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "In der Kälte arbeitet er weniger effizient",
+   "text": "Füllt sich der Tank schneller als in etwa einem Tag, ist das Gerät vermutlich zu klein. Dann braucht es ein zweites."
+  },
+  {
+   "typ": "punkt",
+   "nr": "5",
+   "titel": "Ursachen suchen: Lüften, Rohrbruch, kalte Wände",
+   "text": "Das Umweltbundesamt nennt zu wenig Lüften, Rohrbrüche und Kondensation an kalten Wänden als Gründe für zu viel Feuchte."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Erst Feuchte messen, dann Ursache klären",
+   "text": "Der Entfeuchter ist Hilfe, keine Lösung. Bei Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Hilft ein Luftentfeuchter gegen Schimmel? 💧 Er entzieht der Luft Wasser, die Ursache der Feuchte beseitigt er laut Stiftung Warentest nicht. Ideal sind 40 bis 60 Prozent Luftfeuchte.\nSpeichern, bevor du dir ein Gerät kaufst 🔖\nWie hoch ist die Luftfeuchte bei dir gerade? 👇\nQuellen: Stiftung Warentest, Umweltbundesamt\n#luftentfeuchter #schimmel #luftfeuchtigkeit #alltagswissen #kurzwissen"
+}
