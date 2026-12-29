@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-29T07:45:03.347188Z",
+ "abgerufen": "2026-12-29T11:51:09.620504Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_AFhPRRxO4wX1xrdkF9"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AgCt2JpOVx2hS6VorAkI"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Za",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 141,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 8884,
+    "ig_reels_video_view_total_time": 995102
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Mess",
    "insights": {
-    "views": 68,
-    "reach": 63,
+    "views": 92,
+    "reach": 85,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4155,
-    "ig_reels_video_view_total_time": 261798
+    "ig_reels_avg_watch_time": 4419,
+    "ig_reels_video_view_total_time": 375689
    }
   },
   {
