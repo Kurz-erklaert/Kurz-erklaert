@@ -1,29 +1,29 @@
 {
-  "stand": "2026-12-28T21:41:00+01:00",
+  "stand": "2026-12-29T21:41:00+01:00",
   "ampel": "gruen",
   "hinweise": [
-    "Veröffentlichung läuft: 64 von 64 erwarteten Posts.",
-    "Produktion und Veröffentlichung laufen planmäßig; geplante Läufe heute vorhanden (Reel 16:08 UTC, Kennzahlen 12:40 UTC, Produktion 14:44 UTC).",
-    "Kennzahlen aktuell (Abruf 18:45 UTC), keine Fehler bei Reels.",
+    "Veröffentlichung läuft: 66 von 66 erwarteten Posts.",
+    "Geplante Läufe heute vorhanden (Reel 14:50 und 00:37 UTC, Kennzahlen 11:50 und 02:41 UTC, Produktion 13:51 UTC), alle erfolgreich.",
+    "Kennzahlen aktuell (Abruf 19:24 UTC), keine Fehler bei Reels.",
     "Warteschlange: 3 offene Videos (ca. 1,5 Tage), 1 geprüftes Skript auf Halde.",
     "Meta-Token läuft voraussichtlich ab 10.01.2027; gelbe Warnung ab 03.01.2027.",
-    "ElevenLabs: 1749 von 58662 Zeichen verbraucht (3,0 %), Reset 01.02.2027.",
+    "ElevenLabs: 2099 von 58662 Zeichen verbraucht (3,6 %), Reset 01.02.2027.",
     "Videoprüfung der offenen Videos: alle OK (ca. -16 LUFS)."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 64,
-  "posted_erwartet": 64,
-  "letzter_insights_abruf": "2026-12-28T18:45:34Z",
+  "posted_anzahl": 66,
+  "posted_erwartet": 66,
+  "letzter_insights_abruf": "2026-12-29T19:24:44Z",
   "halde": {
-    "produziert": 49,
+    "produziert": 51,
     "reserve": 14,
     "geprueft": 1
   },
   "elevenlabs_quote": {
-    "character_count": 1749,
+    "character_count": 2099,
     "character_limit": 58662,
-    "prozent": 3.0,
+    "prozent": 3.6,
     "reset_unix": 1800717426
   }
 }
