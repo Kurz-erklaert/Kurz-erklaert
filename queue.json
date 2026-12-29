@@ -734,5 +734,16 @@
   "cover": "covers/s3_61_schimmelfarbe.jpg",
   "name": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_66_warmwasser60.mp4",
+  "caption": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad zu drehen ist riskant, weil sich dann Keime wie Legionellen vermehren können 🚿\nWarmwasserrohre dämmen, Mischer auf Kalt stellen, kürzer duschen 💧 (Bei Unsicherheit: Fachbetrieb fragen.)\nWie lange duschst du? 👇\nStimme: KI 🎙️\n#warmwasser #energiesparen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+  "stil": "text",
+  "cover": "covers/s3_66_warmwasser60.jpg",
+  "name": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+  "hook": "versprechen"
  }
 ]
