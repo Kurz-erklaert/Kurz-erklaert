@@ -745,5 +745,16 @@
   "cover": "covers/s3_66_warmwasser60.jpg",
   "name": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_65_fensterrahmen.mp4",
+  "caption": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser dauerhaft stehen bleibt 💧 Nasse Scheiben sind ein Warnzeichen für zu feuchte Raumluft.\nMorgens Rahmen abwischen, kurz weit lüften, bei großem Befall Fachbetrieb rufen 🪟\nWie nass sind deine Fenster am Morgen? 👇\nStimme: KI 🎙️\n#schimmel #fenster #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
+  "stil": "text",
+  "cover": "covers/s3_65_fensterrahmen.jpg",
+  "name": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
+  "hook": "fehler"
  }
 ]
