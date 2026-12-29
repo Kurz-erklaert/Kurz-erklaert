@@ -1,0 +1,102 @@
+{
+ "id": "s3_65_fensterrahmen",
+ "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Nasse Fensterrahmen stehen lassen?",
+    "Das füttert den Schimmel."
+   ],
+   "schluesselwoerter": [
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Kondenswasser sammelt sich",
+    "am kalten Rahmen."
+   ],
+   "schluesselwoerter": [
+    "Kondenswasser",
+    "Rahmen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Bleiben Dichtungen nass, wächst dort Schimmel.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "nass,",
+    "Schimmel."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wisch den Rahmen",
+    "morgens mit einem Tuch trocken."
+   ],
+   "schluesselwoerter": [
+    "Tuch",
+    "trocken."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lüfte kurz und weit",
+    "statt das Fenster zu kippen."
+   ],
+   "schluesselwoerter": [
+    "kurz",
+    "weit"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Bei Befall am Rahmen",
+    "ruf den Fachbetrieb."
+   ],
+   "schluesselwoerter": [
+    "Befall",
+    "Fachbetrieb."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Abwischen, lüften, Fachbetrieb."
+   ],
+   "schluesselwoerter": [
+    "Abwischen,",
+    "lüften,",
+    "Fachbetrieb."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Abwischen",
+  "lüften",
+  "Fachbetrieb"
+ ],
+ "bildideen": [
+  "Fensterrahmen mit Wassertropfen, Schimmelpunkte",
+  "Kalte Scheibe, Tropfen laufen in den Rahmen",
+  "Dunkle Punkte an nasser Fensterdichtung",
+  "Hand mit Tuch wischt den Rahmen trocken",
+  "Fenster weit offen, Luftpfeile",
+  "Fachbetrieb-Symbol am Fensterrahmen",
+  "Trockener Rahmen, Merkwörter"
+ ],
+ "caption": "Schimmel am Fensterrahmen entsteht, wenn Kondenswasser auf Dichtungen stehen bleibt 💧 Nasse Scheiben zeigen: Die Raumluft ist zu feucht.\nMorgens Rahmen abwischen, kurz weit lüften, bei Befall Fachbetrieb rufen 🪟\nWie nass sind deine Fenster am Morgen? 👇\nStimme: KI 🎙️\n#schimmel #fenster #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-29"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "s3_66_warmwasser60",
+ "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So sparst du Warmwasser,",
+    "ohne den Boiler runterzudrehen."
+   ],
+   "schluesselwoerter": [
+    "sparst",
+    "Boiler"
+   ]
+  },
+  {
+   "zeilen": [
+    "Im Speicher gilt meist:",
+    "mindestens 60 Grad."
+   ],
+   "schluesselwoerter": [
+    "60",
+    "Grad."
+   ]
+  },
+  {
+   "zeilen": [
+    "Sonst können sich Keime vermehren.",
+    "Sparen geht anders. Drei Tricks helfen."
+   ],
+   "schluesselwoerter": [
+    "Keime",
+    "anders."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Dämm freie Warmwasserrohre",
+    "im Keller mit Rohrschalen."
+   ],
+   "schluesselwoerter": [
+    "Dämm",
+    "Rohrschalen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Stell den Mischer auf Kalt,",
+    "wenn du kein Warmwasser brauchst."
+   ],
+   "schluesselwoerter": [
+    "Kalt,",
+    "kein"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Dusch etwas kürzer.",
+    "Jede Minute spart Warmwasser."
+   ],
+   "schluesselwoerter": [
+    "kürzer.",
+    "Minute"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Speicher heiß, Rohre dämmen, kürzer."
+   ],
+   "schluesselwoerter": [
+    "Speicher",
+    "dämmen,",
+    "kürzer."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Speicher",
+  "dämmen",
+  "kürzer"
+ ],
+ "bildideen": [
+  "Boiler mit Drehregler, Pfeil nach unten durchgestrichen",
+  "Speicher mit Thermometer auf 60 Grad",
+  "Keim-Symbole im kalten Wasser, Warnschild",
+  "Warmwasserrohr im Keller mit Dämmschale",
+  "Einhebelmischer in Stellung Kalt",
+  "Duschkopf mit Uhr, eine Minute weniger",
+  "Heißer Speicher, Rohr, Dusche, Merkwörter"
+ ],
+ "caption": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad zu drehen ist meist der falsche Weg, weil sich dann Keime vermehren können 🚿\nWarmwasserrohre dämmen, Mischer auf Kalt stellen, kürzer duschen 💧 Welche Temperatur für deine Anlage gilt, klärt der Fachbetrieb.\nWie lange duschst du? 👇\nStimme: KI 🎙️\n#warmwasser #energiesparen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-29"
+}

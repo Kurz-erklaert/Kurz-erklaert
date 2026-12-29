@@ -772,12 +772,14 @@
   {
    "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_65_fensterrahmen"
   },
   {
    "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
    "kategorie": "Energie",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_66_warmwasser60"
   },
   {
    "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
@@ -787,6 +789,21 @@
   {
    "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
    "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Spülmaschine verbraucht mehr Wasser als Handspülen",
+   "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Ein leerer Kühlschrank spart Strom",
+   "kategorie": "Küche",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Ein Heizkörper dauerhaft auf Stufe eins statt abends hochdrehen spart Geld",
+   "kategorie": "Energie",
    "status": "idee"
   }
  ],
