@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-29T02:42:42.226491Z",
+ "abgerufen": "2026-12-29T07:45:03.347188Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 130,
+  "media_count": 131,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A8pNix5szhHeOSL-ckj5"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_AFhPRRxO4wX1xrdkF9"
  },
  "reels": [
+  {
+   "id": "18029710730938269",
+   "timestamp": "2026-12-29T07:44:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhhkYzAhJ05/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Za",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17992449485889418",
    "timestamp": "2026-12-28T18:44:38+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Zählerstand zum Jahreswechsel fotografieren 📸 Fehlt der Mess",
    "insights": {
-    "views": 59,
-    "reach": 56,
+    "views": 68,
+    "reach": 63,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3498,
-    "ig_reels_video_view_total_time": 195938
+    "ig_reels_avg_watch_time": 4155,
+    "ig_reels_video_view_total_time": 261798
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Silvesterparty: Gäste heizen mit 🎉 Ein Mensch gibt rund hund",
    "insights": {
-    "views": 148,
-    "reach": 127,
+    "views": 149,
+    "reach": 128,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9482,
-    "ig_reels_video_view_total_time": 1204271
+    "ig_reels_avg_watch_time": 9415,
+    "ig_reels_video_view_total_time": 1205128
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3995,
     "ig_reels_video_view_total_time": 411516
-   }
-  },
-  {
-   "id": "18055464116824524",
-   "timestamp": "2026-12-13T07:42:45+0000",
-   "permalink": "https://www.instagram.com/reel/Dg4XgmDNkxX/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Ladegerät in der Steckdose ohne Handy: wirklich teuer? 🔌 Bei",
-   "insights": {
-    "views": 134,
-    "reach": 116,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7498,
-    "ig_reels_video_view_total_time": 877367
    }
   }
  ]
