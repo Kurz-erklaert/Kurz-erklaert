@@ -26,12 +26,12 @@
   },
   {
    "zeilen": [
-    "Bleiben Dichtungen nass, wächst dort Schimmel.",
+    "Bleibt der Rahmen nass, kann Schimmel wachsen.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
     "nass,",
-    "Schimmel."
+    "Schimmel"
    ]
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "zeilen": [
-    "Drittens: Bei Befall am Rahmen",
+    "Drittens: Bei großem Befall",
     "ruf den Fachbetrieb."
    ],
    "schluesselwoerter": [
@@ -90,13 +90,26 @@
   "Fachbetrieb-Symbol am Fensterrahmen",
   "Trockener Rahmen, Merkwörter"
  ],
- "caption": "Schimmel am Fensterrahmen entsteht, wenn Kondenswasser auf Dichtungen stehen bleibt 💧 Nasse Scheiben zeigen: Die Raumluft ist zu feucht.\nMorgens Rahmen abwischen, kurz weit lüften, bei Befall Fachbetrieb rufen 🪟\nWie nass sind deine Fenster am Morgen? 👇\nStimme: KI 🎙️\n#schimmel #fenster #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser dauerhaft stehen bleibt 💧 Nasse Scheiben sind ein Warnzeichen für zu feuchte Raumluft.\nMorgens Rahmen abwischen, kurz weit lüften, bei großem Befall Fachbetrieb rufen 🪟\nWie nass sind deine Fenster am Morgen? 👇\nStimme: KI 🎙️\n#schimmel #fenster #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "ZDFheute: Kondenswasser am Fenster – Ursachen und was dann zu tun ist",
+   "url": "https://www.zdfheute.de/ratgeber/kondenswasser-am-fenster-ursachen-schimmel-100.html"
+  },
+  {
+   "titel": "Verbraucherzentrale: Schimmel an der Wand entfernen – Das können Sie tun",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/schimmel-an-der-wand-entfernen-das-koennen-sie-tun-6794"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "geprueft_am": "2026-12-29",
+  "notizen": "Belegt: Kondenswasser abwischen, feuchte Oberflächen mit Verschmutzung sind Nährboden für Schimmel (ZDFheute, Verband Fenster+Fassade); Feuchte schlägt sich an kalten Flächen nieder, Fachleute ab ca. 0,5 m² Befall (Verbraucherzentrale); Dauerkippen vermeiden, kurz lüften (UBA, VZ). Geändert: Szene 2 'wächst dort Schimmel' zu 'kann Schimmel wachsen' (Quelle sagt kann, nicht immer); Szene 5 'Bei Befall' zu 'Bei großem Befall' (kleine Flächen bis 0,5 m² darf man selbst reinigen); Caption entsprechend abgeschwächt."
  },
  "erstellt_am": "2026-12-29"
 }

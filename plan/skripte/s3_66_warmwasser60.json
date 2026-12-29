@@ -17,7 +17,7 @@
   },
   {
    "zeilen": [
-    "Im Speicher gilt meist:",
+    "Am Speicher empfohlen:",
     "mindestens 60 Grad."
    ],
    "schluesselwoerter": [
@@ -37,11 +37,11 @@
   },
   {
    "zeilen": [
-    "Erstens: Dämm freie Warmwasserrohre",
+    "Erstens: Dämme blanke Warmwasserrohre",
     "im Keller mit Rohrschalen."
    ],
    "schluesselwoerter": [
-    "Dämm",
+    "Dämme",
     "Rohrschalen."
    ]
   },
@@ -91,13 +91,26 @@
   "Duschkopf mit Uhr, eine Minute weniger",
   "Heißer Speicher, Rohr, Dusche, Merkwörter"
  ],
- "caption": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad zu drehen ist meist der falsche Weg, weil sich dann Keime vermehren können 🚿\nWarmwasserrohre dämmen, Mischer auf Kalt stellen, kürzer duschen 💧 Welche Temperatur für deine Anlage gilt, klärt der Fachbetrieb.\nWie lange duschst du? 👇\nStimme: KI 🎙️\n#warmwasser #energiesparen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad zu drehen ist riskant, weil sich dann Keime wie Legionellen vermehren können 🚿\nWarmwasserrohre dämmen, Mischer auf Kalt stellen, kürzer duschen 💧 (Bei Unsicherheit: Fachbetrieb fragen.)\nWie lange duschst du? 👇\nStimme: KI 🎙️\n#warmwasser #energiesparen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Bewusster Umgang mit Warmwasser schont Umwelt und Geldbeutel",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bewusster-umgang-warmwasser-schont-umwelt"
+  },
+  {
+   "titel": "Verbraucherzentrale: Kosten für Warmwasser senken – Das können Sie als Hausbesitzer tun",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/kosten-fuer-warmwasser-senken-das-koennen-sie-als-hausbesitzer-tun-17755"
+  },
+  {
+   "titel": "Verbraucherzentrale NRW: Warmwasser – Energie und Wasser sparen (Broschüre)",
+   "url": "https://www.verbraucherzentrale.nrw/sites/default/files/2019-04/201904_Warmwasser_Energie_Wasser-sparen_Brosch%C3%BCre_VZ-NRW.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "geprueft_am": "2026-12-29",
+  "notizen": "Belegt: Speicherausgang mind. 60 °C, Leitungen mind. 55 °C zur Legionellenvorbeugung (UBA); für Ein-/Zweifamilienhäuser keine feste Vorschrift, aber Empfehlung 55 bis 60 °C (UBA, VZ); Rohre lückenlos dämmen (VZ); Einhebelmischer auf Kalt (VZ NRW). Geändert: Szene 1 'gilt meist' zu 'empfohlen' (Pflicht nur bei großen Anlagen); Szene 3 Grammatik 'Dämm freie' zu 'Dämme blanke'; Caption 'meist der falsche Weg' zu 'riskant ... können' und Pflichtzusatz Fachbetrieb ergänzt (Trinkwasser-Hygiene sicherheitsrelevant)."
  },
  "erstellt_am": "2026-12-29"
 }
