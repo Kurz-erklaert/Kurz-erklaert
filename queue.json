@@ -723,5 +723,16 @@
   "cover": "covers/s3_63_wasserrohrbruch.jpg",
   "name": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_61_schimmelfarbe.mp4",
+  "caption": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmelart kann Allergien auslösen 🧫 Entscheidend ist die Feuchte dahinter.\nFeuchte suchen, kurz lüften, Möbel abrücken 💨 Bei großen Flächen: Fachbetrieb fragen.\nWelche Farbe hatte dein Schimmel? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
+  "stil": "text",
+  "cover": "covers/s3_61_schimmelfarbe.jpg",
+  "name": "Mythos: Weißer Schimmel ist harmlos, nur schwarzer ist schlimm",
+  "hook": "fehler"
  }
 ]
