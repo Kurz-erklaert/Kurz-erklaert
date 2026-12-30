@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-30T07:44:50.654306Z",
+ "abgerufen": "2026-12-30T11:27:23.832729Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A-aecZ3EpuFY2fq2Lj64"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdZO5AcTSjqpdK-bZ8le"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwa",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 127,
+    "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 8193,
+    "ig_reels_video_view_total_time": 852123
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen ",
    "insights": {
-    "views": 91,
-    "reach": 80,
+    "views": 116,
+    "reach": 101,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5145,
-    "ig_reels_video_view_total_time": 416773
+    "ig_reels_avg_watch_time": 5873,
+    "ig_reels_video_view_total_time": 599082
    }
   },
   {
