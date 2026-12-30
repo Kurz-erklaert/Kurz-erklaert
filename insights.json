@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-29T19:24:44.494806Z",
+ "abgerufen": "2026-12-30T01:00:56.730849Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3rZb4Eov3u4edBExF00"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuJZYRwdlthn2OWQGxKk"
  },
  "reels": [
   {
    "id": "18204492001387300",
    "timestamp": "2026-12-29T18:43:56+0000",
    "permalink": "https://www.instagram.com/reel/Dhiv3bYhMTT/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen ",
    "insights": {
-    "views": 12,
-    "reach": 1,
-    "likes": 0,
+    "views": 72,
+    "reach": 58,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 828,
-    "ig_reels_video_view_total_time": 828
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5830,
+    "ig_reels_video_view_total_time": 343985
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Thermostat Stufe 3: Wie warm ist das? Etwa 20 Grad 🌡️ Die Za",
    "insights": {
-    "views": 144,
-    "reach": 115,
+    "views": 145,
+    "reach": 116,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8673,
-    "ig_reels_video_view_total_time": 997494
+    "ig_reels_avg_watch_time": 8677,
+    "ig_reels_video_view_total_time": 1006621
    }
   },
   {
