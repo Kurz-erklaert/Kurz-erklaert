@@ -1,0 +1,100 @@
+{
+ "id": "s3_67_warmhalteplatte",
+ "thema": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
+ "kategorie": "Energie",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler lässt deinen Zähler",
+    "beim Kaffee weiterlaufen."
+   ],
+   "schluesselwoerter": [
+    "Zähler",
+    "weiterlaufen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Kanne bleibt",
+    "auf der Warmhalteplatte."
+   ],
+   "schluesselwoerter": [
+    "Warmhalteplatte."
+   ]
+  },
+  {
+   "zeilen": [
+    "Manche Platten brauchen über 80 Watt,",
+    "und das stundenlang, ohne dass du es merkst.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Watt,",
+    "stundenlang,"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Schalte die Maschine",
+    "nach dem Brühen aus."
+   ],
+   "schluesselwoerter": [
+    "aus."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Gieß den Kaffee",
+    "in eine Thermoskanne."
+   ],
+   "schluesselwoerter": [
+    "Thermoskanne."
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Brüh nur so viel,",
+    "wie du wirklich trinkst."
+   ],
+   "schluesselwoerter": [
+    "wirklich"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Aus, Thermoskanne, weniger brühen."
+   ],
+   "schluesselwoerter": [
+    "Aus",
+    "Thermoskanne",
+    "weniger"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Aus",
+  "Thermoskanne",
+  "weniger"
+ ],
+ "bildideen": [
+  "Kaffeekanne auf heißer Platte, Stromzähler dreht sich",
+  "Kaffeemaschine mit Glaskanne auf der Warmhalteplatte",
+  "Wattzahl 80 über Uhr, die Stunden zählt",
+  "Schalter an der Maschine auf Aus",
+  "Kaffee fließt in Thermoskanne",
+  "Tasse und halb volle Kanne, passende Menge",
+  "Schalter, Thermoskanne, kleine Kanne, Merkwörter"
+ ],
+ "caption": "Warmhalteplatte Strom sparen: Manche Kaffeemaschinen heizen die Platte stundenlang weiter, nach Stiftung Warentest bis über 80 Watt ☕\nMaschine aus, Kaffee in die Thermoskanne, nur so viel brühen, wie du trinkst 💡\nLässt du deine Kanne auch länger stehen? 👇\nStimme: KI 🎙️\n#kaffeemaschine #stromsparen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-30"
+}

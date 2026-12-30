@@ -805,6 +805,28 @@
    "thema": "Mythos: Ein Heizkörper dauerhaft auf Stufe eins statt abends hochdrehen spart Geld",
    "kategorie": "Energie",
    "status": "idee"
+  },
+  {
+   "thema": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_67_warmhalteplatte"
+  },
+  {
+   "thema": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
+   "kategorie": "Wohnen",
+   "status": "skript",
+   "skript_id": "s3_68_schimmelgroesse"
+  },
+  {
+   "thema": "Mythos: Wasserschale am Heizkörper macht die Luft feuchter",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
+   "kategorie": "Haushalt",
+   "status": "idee"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."

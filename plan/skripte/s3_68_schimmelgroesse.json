@@ -1,0 +1,104 @@
+{
+ "id": "s3_68_schimmelgroesse",
+ "thema": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So weißt du, ob du Schimmel",
+    "selbst entfernen darfst."
+   ],
+   "schluesselwoerter": [
+    "Schimmel",
+    "selbst"
+   ]
+  },
+  {
+   "zeilen": [
+    "Die Grenze liegt bei",
+    "etwa einem halben Quadratmeter."
+   ],
+   "schluesselwoerter": [
+    "halben",
+    "Quadratmeter."
+   ]
+  },
+  {
+   "zeilen": [
+    "Das sind etwa siebzig mal siebzig Zentimeter.",
+    "Größer oder tief im Material? Fachbetrieb.",
+    "Drei Dinge helfen bei kleinen Stellen."
+   ],
+   "schluesselwoerter": [
+    "siebzig",
+    "Fachbetrieb."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Miss die Fläche",
+    "mit dem Maßband nach."
+   ],
+   "schluesselwoerter": [
+    "Miss",
+    "Maßband"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Wisch kleine Stellen",
+    "feucht, mit Maske und Handschuhen."
+   ],
+   "schluesselwoerter": [
+    "feucht,",
+    "Maske"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Such die Ursache,",
+    "sonst kommt er wieder."
+   ],
+   "schluesselwoerter": [
+    "Ursache,",
+    "wieder."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Messen, feucht wischen, Ursache."
+   ],
+   "schluesselwoerter": [
+    "Messen",
+    "feucht",
+    "Ursache"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Messen",
+  "feucht",
+  "Ursache"
+ ],
+ "bildideen": [
+  "Wandfleck mit Maßband, Fragezeichen",
+  "Maßband mit Markierung bei einem halben Quadratmeter",
+  "Quadrat siebzig mal siebzig, daneben große Fläche mit Warnschild",
+  "Maßband an schwarzem Fleck",
+  "Tuch, Maske und Handschuhe",
+  "Feuchte Ecke am Fenster, Pfeil zur Ursache",
+  "Maßband, feuchtes Tuch, Ursache, Merkwörter"
+ ],
+ "caption": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt als Orientierung etwa 0,5 Quadratmeter, rund 70 mal 70 Zentimeter 🧽\nKleine, nur oberflächliche Stellen feucht abwischen (Maske, Handschuhe), Ursache beheben. Größer oder tief im Material: Fachbetrieb. (Bei Unsicherheit: Fachbetrieb fragen.)\nHast du schon mal Schimmel entdeckt? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #lüften",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-30"
+}
