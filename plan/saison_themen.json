@@ -1,43 +1,7 @@
 {
- "stand": "2026-12-28",
- "herkunft_hinweis": "Firecrawl (Credits ok, 2027 verbleibend laut plan/firecrawl_guthaben.json vom 27.12.): Google Trends DE Trending Now 168 h (Abruf 28.12.2026; Kältewelle +1.000 %, Warmwasser +200 %, Wasserrohrbruch +600 %, Energiekosten +1.000 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom, Wasserrohrbruch, Warmwasser (Abruf 28.12.2026), firecrawl_search (Umweltbundesamt, Verbraucherzentralen, ADAC, HUK). Vorherige Runde: Zählerfoto, Silvestergäste, Thermostatzahlen sind produziert, Schimmelfarbe liegt als Skript bereit; Heizungsrohre dämmen und selten genutzte Zimmer entfallen (nicht mehr akut, Zimmer-Thema bereits als Skript früher gedeckt). Bewusst nicht aufgenommen: Feuerwerk/Zoll, Steuer/Rente/Mehrwertsteuer (Finanzberatung), Strangregulierventil (zu technisch), Schimmelsprays. Die beiden Schimmel-Themen (Fensterrahmen, Schlafzimmer) nicht direkt nacheinander und nicht direkt nach Schimmelfarbe veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
+ "stand": "2026-12-30",
+ "herkunft_hinweis": "Firecrawl (Credits ok, 1899 verbleibend laut plan/firecrawl_guthaben.json vom 29.12.): Google Trends DE Trending Now 168 h (Abruf 30.12.2026; Sturm/Kältewelle +1.000 %, Strompreis +1.000 %, Stromzähler ablesen Silvester +1.000 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom (Abruf 30.12.2026), firecrawl_search zu Verbraucherzentrale, Umweltbundesamt, Stiftung Warentest, co2online-nahen Ratgebern. Vorherige Runde: Wasserrohrbruch, Räuchern, Fensterrahmen, Warmwasser60 sind als Skripte s3_63 bis s3_66 produziert und entfallen; Schlafzimmer und Eisblumen bleiben offen. Bewusst nicht aufgenommen: Zählerfoto/Silvester-Strom (bereits produziert), Gaspreiserhöhung 1.1.2027, Strom-Steuer, Wohngeld (Finanz-/Rechtsberatung), Feuerwerk, Strangregulierventil und Heizungsmarken (zu technisch), Schimmelsprays/Chlorreiniger (Produktwerbung). Die drei Schimmel-/Feuchte-Themen (Schlafzimmer, Eisblumen, Schimmelgröße) nicht direkt nacheinander veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
  "themen": [
-  {
-   "thema": "Wasserrohrbruch: Erst den Hauptwasserhahn zudrehen",
-   "anlass": "'wasserrohrbruch was tun' Breakout, 'notdienst wasserrohrbruch' Breakout (related_queries Wasserrohrbruch, 1 Monat, Abruf 28.12.2026); 'wasserrohrbruch' +600 % Trending DE; Kältewelle +1.000 % (Trending DE, 27.12.2026)",
-   "bis_datum": "2027-01-02",
-   "hook_idee": "Wasser läuft aus der Wand? Dein erster Griff ist falsch, wenn du nicht den Hahn kennst.",
-   "faktenkern": "Bei einem Wasserrohrbruch zuerst den Hauptabsperrhahn zudrehen, dann Strom im betroffenen Bereich abschalten, Schaden fotografieren und Versicherung oder Vermieter informieren; vorher wissen, wo der Hahn sitzt. Bei Unsicherheit: Fachbetrieb fragen (Notdienst).",
-   "quelle_hinweis": "adac.de 'Wasserrohrbruch: Was tun und welche Versicherung zahlt?'; huk.de 'Wasserschaden'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Räuchern und Kerzen: Danach stoßlüften",
-   "anlass": "'nach dem räuchern lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 28.12.2026); Rauhnächte 25.12. bis 6.1. (Kalender)",
-   "bis_datum": "2027-01-05",
-   "hook_idee": "Räucherstäbchen und Kerzen: Die Luft ist danach schlechter, nicht besser.",
-   "faktenkern": "Kerzen und Räucherstäbchen setzen Feinstaub frei, in Innenräumen oft mehr als draußen; kräftiges Stoßlüften danach bringt die Luft wieder runter. Keine Heilversprechen nennen.",
-   "quelle_hinweis": "umweltbundesamt.de 'Feinstaub in Innenräumen' und 'Lüften ist das beste Mittel gegen Staub'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
-   "anlass": "'schimmel am fensterrahmen' Breakout (+29.050, related_queries Schimmel, 1 Monat, Abruf 28.12.2026)",
-   "bis_datum": "2027-01-07",
-   "hook_idee": "Nasse Fenster morgens? Wer das stehen lässt, füttert den Schimmel.",
-   "faktenkern": "Kondenswasser mit einem weichen Tuch vom Fensterrahmen wischen, damit an den Dichtungen kein Schimmel wächst; nasse Scheiben sind ein Warnsignal für zu hohe Luftfeuchte, dann stoßlüften. Befall am Fenster lieber vom Fachbetrieb entfernen lassen.",
-   "quelle_hinweis": "verbraucherzentrale-bawue.de 'Feuchte Fenster im Winter'; vzth.de 'Nasse Fenster in der Wohnung'; umweltbundesamt.de 'Richtiges Lüften beugt Schimmel vor'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Mythos: Warmwasser auf 45 Grad runter spart gefahrlos",
-   "anlass": "'warmwasser 50 oder 60 grad' +2.200 % (related_queries Warmwasser, 1 Monat, Abruf 28.12.2026); 'warmwasser' Trending DE (Abruf 28.12.2026); Energiekosten +1.000 % Trending DE",
-   "bis_datum": "2027-01-09",
-   "hook_idee": "Boiler runterdrehen spart Geld? Genau da lauern Keime.",
-   "faktenkern": "Bei Trinkwasserspeichern gilt: mindestens 60 °C am Speicher, damit sich keine Legionellen vermehren; die Temperatur zu senken spart wenig und riskiert die Gesundheit. Welche Temperatur für die eigene Anlage gilt, hängt von Speichergröße und Leitungen ab. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "verbraucherzentrale.de 'Kosten für Warmwasser senken' (Temperatur am Wasserspeicher); dvgw.de Energiesparen im Warmwasserbereich (mindestens 60 °C bei zentralen Erwärmern)",
-   "herkunft": "firecrawl"
-  },
   {
    "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
    "anlass": "'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' Breakout und 'schimmel in der ecke trotz lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 28.12.2026)",
@@ -54,6 +18,42 @@
    "hook_idee": "Eisblumen am Fenster sehen schön aus. Sie sagen dir etwas Unschönes.",
    "faktenkern": "Eisblumen entstehen, wenn feuchte Raumluft an einer sehr kalten Scheibe gefriert; viel Feuchte im Raum fördert Schimmel, deshalb stoßlüften und Luftfeuchte unter etwa 65 bis 70 Prozent halten. Faktenprüfer prüft, ob die Entstehung mit eigener Quelle belegbar ist, sonst Thema streichen.",
    "quelle_hinweis": "umweltbundesamt.de 'Richtiges Lüften beugt Schimmel vor' (Luftfeuchte 65 bis 70 Prozent); vzth.de 'Nasse Fenster in der Wohnung'",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
+   "anlass": "'wie sieht schimmel an der wand aus' +2.850 %, 'hausmittel gegen schimmel an der wand' Breakout (+8.300), 'schimmel wand entfernen hausmittel' +200 % (related_queries Schimmel, 1 Monat, Abruf 30.12.2026)",
+   "bis_datum": "2027-01-08",
+   "hook_idee": "Schwarzer Fleck an der Wand? Ab dieser Größe darfst du nicht selbst ran.",
+   "faktenkern": "Das Umweltbundesamt zieht die Grenze bei etwa 0,5 Quadratmetern (rund 70 mal 70 Zentimeter): Kleinere, nur oberflächliche Stellen kann man selbst feucht entfernen (Handschuhe, FFP2-Maske), größere Flächen gehören zum Fachbetrieb. Bei Unsicherheit: Fachbetrieb fragen.",
+   "quelle_hinweis": "umweltbundesamt.de Schimmelpilz-Leitfaden (Befall kleiner 0,5 m² selbst, größer Fachfirma); verbraucherzentrale.de 'Schimmel an der Wand entfernen: Das können Sie tun'",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Mythos: Wasserschale am Heizkörper macht die Luft feuchter",
+   "anlass": "'richtiges lüften im winter' Breakout (+6.050), 'fensterstopper lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 30.12.2026); trockene Heizungsluft in aktuellen Ratgebern (Stiftung Warentest Luftbefeuchter-Test 17.11.2026)",
+   "bis_datum": "2027-01-10",
+   "hook_idee": "Wasserschale auf die Heizung? Bringt fast nichts. Und was dann?",
+   "faktenkern": "Wasserschalen und Verdunster am Heizkörper erhöhen die Luftfeuchte nur gering; Ziel laut Umweltbundesamt und Verbraucherzentrale sind 40 bis 60 Prozent. Erst mit einem Hygrometer messen, im Winter nicht dauerhaft über 50 bis 60 Prozent steigen lassen (Schimmelgefahr).",
+   "quelle_hinweis": "umweltbundesamt.de 'Wie lüfte ich richtig?' (40 bis 60 Prozent); verbraucherzentrale.de 'Heizen und Lüften: So geht's richtig'; test.de Luftbefeuchter-Test",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
+   "anlass": "'strom sparen' +50 %, 'strompreis' +1.000 % Trending DE (29.12.2026), Strom-Steuer/Preisdebatte zum Jahreswechsel; Neujahrsvorsätze Energie sparen (Kalender)",
+   "bis_datum": "2027-01-06",
+   "hook_idee": "Dein Kaffee wird warm gehalten. Dein Stromzähler dreht mit.",
+   "faktenkern": "Eine elektrische Warmhalteplatte läuft mit rund 80 bis 100 Watt weiter, nachdem der Kaffee durch ist; bei etwa zwei Stunden täglich nennt Stiftung Warentest rund 17 Euro Strom im Jahr. Die Verbraucherzentrale empfiehlt die Thermoskanne statt Warmhalteplatte.",
+   "quelle_hinweis": "verbraucherzentrale.de Energieberatung 'Strom sparen zuhause' (Kaffeemaschine: Thermoskanne statt Warmhalteplatte); energieverbraucher.de Energietipp 42; Stiftung Warentest (ca. 17 Euro im Jahr, Faktenprüfer mit Primärquelle belegen)",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
+   "anlass": "'kältewelle', 'wetter januar', 'schnee silvester' als verwandte Suchen zu 'sturm' (Trending DE, Anstieg 1.000 %, 29.12.2026); Frostwetter Anfang Januar; Trocknen im Winter in aktuellen Ratgebern (ZDFheute 21.11.2026)",
+   "bis_datum": "2027-01-13",
+   "hook_idee": "Wäsche gefriert draußen steif? Sie trocknet trotzdem. Warum?",
+   "faktenkern": "Bei Frost trocknet Wäsche im Freien durch Sublimation: Das Eis in den Fasern verdunstet direkt in die Luft (DWD), am besten bei trockener Luft und leichtem Wind, nicht bei Nebel oder Regen; gefrorene Wäsche nicht gewaltsam abziehen. Spart Trocknerstrom und Zimmerfeuchte.",
+   "quelle_hinweis": "zdfheute.de 'Wäsche im Winter: Tipps für das Trocknen' (21.11.2026); Deutscher Wetterdienst (Sublimation); umweltbundesamt.de Wäsche trocknen",
    "herkunft": "firecrawl"
   }
  ]
