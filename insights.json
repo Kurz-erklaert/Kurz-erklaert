@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-30T01:00:56.730849Z",
+ "abgerufen": "2026-12-30T07:44:50.654306Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 27,
-  "media_count": 133,
+  "media_count": 134,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuJZYRwdlthn2OWQGxKk"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A-aecZ3EpuFY2fq2Lj64"
  },
  "reels": [
+  {
+   "id": "18120090209335281",
+   "timestamp": "2026-12-30T07:43:34+0000",
+   "permalink": "https://www.instagram.com/reel/DhkJH4OhY-q/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwa",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18204492001387300",
    "timestamp": "2026-12-29T18:43:56+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Nach dem Räuchern lüften: Kerzen und Räucherstäbchen setzen ",
    "insights": {
-    "views": 72,
-    "reach": 58,
+    "views": 91,
+    "reach": 80,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5830,
-    "ig_reels_video_view_total_time": 343985
+    "ig_reels_avg_watch_time": 5145,
+    "ig_reels_video_view_total_time": 416773
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4244,
     "ig_reels_video_view_total_time": 441438
-   }
-  },
-  {
-   "id": "17912739549329558",
-   "timestamp": "2026-12-14T07:43:06+0000",
-   "permalink": "https://www.instagram.com/reel/Dg68WHCRpoD/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Heizlüfter im Winter: Er heizt direkt mit Strom und das wird",
-   "insights": {
-    "views": 129,
-    "reach": 105,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6695,
-    "ig_reels_video_view_total_time": 716462
    }
   }
  ]
