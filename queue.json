@@ -756,5 +756,16 @@
   "cover": "covers/s3_65_fensterrahmen.jpg",
   "name": "Schimmel am Fensterrahmen: Kondenswasser jeden Morgen abwischen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_68_schimmelgroesse.mp4",
+  "caption": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt als Orientierung etwa 0,5 Quadratmeter, rund 70 mal 70 Zentimeter 🧽\nKleine, nur oberflächliche Stellen feucht abwischen (Maske, Handschuhe), Ursache beheben. Größer oder tief im Material: Fachbetrieb. Nicht selbst bei Allergie, Atemwegserkrankung oder geschwächtem Immunsystem. (Bei Unsicherheit: Fachbetrieb fragen.)\nHast du schon mal Schimmel entdeckt? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #lüften",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
+  "stil": "text",
+  "cover": "covers/s3_68_schimmelgroesse.jpg",
+  "name": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
+  "hook": "versprechen"
  }
 ]
