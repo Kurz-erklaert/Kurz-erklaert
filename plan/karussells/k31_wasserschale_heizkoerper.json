@@ -1,0 +1,23 @@
+{
+ "id": "k31_wasserschale_heizkoerper",
+ "thema": "Mythos: Wasserschale am Heizkörper gegen trockene Luft",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-30",
+ "quellen": [
+  {"titel": "Verbraucherzentrale: Heizen und Lüften, so geht's richtig", "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426"},
+  {"titel": "Stiftung Warentest: Luftbefeuchter richtig nutzen", "url": "https://www.test.de/Luftbefeuchter-im-Test-Gute-Verdunster-ab-130-Euro-4957429-6235209/"},
+  {"titel": "Energie-Umwelt.ch: Ein Luftbefeuchter kann mehr Probleme schaffen als er löst", "url": "https://www.energie-umwelt.ch/wussten-sie-schon/793-ein-luftbefeuchter-kann-mehr-probleme-schaffen-als-er-loest"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Mythos-Check", "titel": "Wasserschale auf die Heizung? Dann glaubst du: Die Luft ist zu trocken", "text": "Stimmt das überhaupt? Erst messen, dann befeuchten."},
+  {"typ": "punkt", "nr": "1", "titel": "Erst messen, dann befeuchten", "text": "Ein Thermo-Hygrometer kostet nur wenige Euro. Miss über mehrere Tage und an mehreren Stellen im Raum."},
+  {"typ": "punkt", "nr": "2", "titel": "Ziel: 40 bis 60 Prozent", "text": "So hoch soll die relative Luftfeuchte laut Verbraucherzentrale sein, bei etwa 18 bis 22 Grad Raumtemperatur."},
+  {"typ": "punkt", "nr": "3", "titel": "Erst unter 30 Prozent wird es trocken", "text": "Darunter können die Schleimhäute reizen. Liegt der Wert nur selten so tief, kannst du dir den Befeuchter laut Stiftung Warentest sparen."},
+  {"typ": "punkt", "nr": "4", "titel": "Über 50 Prozent im Winter: Schimmelgefahr", "text": "Ist es im Winter regelmäßig höher, steigt laut Verbraucherzentrale die Schimmelgefahr. Dauerhaft über 60 Prozent fördert Schimmel."},
+  {"typ": "punkt", "nr": "5", "titel": "Wasserschale: nur bedingt wirksam", "text": "Laut Schweizer Fachstellen wirkt sie nur bei sehr heißen Heizkörpern. Abgestandenes Wasser kann Keime und Schimmel fördern."},
+  {"typ": "schluss", "titel": "Messen vor Befeuchten.", "text": "Gefühlt trocken? Oft ist es nur zu warm und staubig. 20 bis 21 Grad reichen laut Stiftung Warentest meist. Bei Schimmel: Fachbetrieb fragen."}
+ ],
+ "caption": "Wasserschale auf die Heizung gegen trockene Luft? 💧 Erst messen: Ziel sind 40 bis 60 Prozent, erst unter 30 Prozent wird die Luft wirklich trocken.\nDie Schale hilft laut Fachstellen nur bei sehr heißen Heizkörpern und kann Keime fördern. Speichern, bevor du die nächste Schale füllst 🔖\nWie hoch ist die Luftfeuchte bei dir gerade? 👇\nQuellen: Verbraucherzentrale, Stiftung Warentest, Energie-Umwelt.ch\n#luftfeuchtigkeit #heizung #trockeneluft #alltagswissen #kurzwissen"
+}
