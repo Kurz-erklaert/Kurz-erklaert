@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-30T11:27:23.832729Z",
+ "abgerufen": "2026-12-30T22:16:22.872276Z",
  "konto": {
   "id": "17841408250847845",
-  "followers_count": 27,
-  "media_count": 134,
+  "followers_count": 28,
+  "media_count": 135,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdZO5AcTSjqpdK-bZ8le"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQz2p9xUaeaWDp9Fk3bt"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Wasserrohrbruch: Erst telefonieren? Nein, zuerst den Hauptwa",
    "insights": {
-    "views": 127,
-    "reach": 104,
+    "views": 128,
+    "reach": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8193,
-    "ig_reels_video_view_total_time": 852123
+    "ig_reels_avg_watch_time": 8120,
+    "ig_reels_video_view_total_time": 852601
    }
   },
   {
