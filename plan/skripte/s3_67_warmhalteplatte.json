@@ -26,13 +26,13 @@
   },
   {
    "zeilen": [
-    "Manche Platten brauchen über 80 Watt,",
-    "und das stundenlang, ohne dass du es merkst.",
+    "Billige Platten brauchen etwa 100 Watt,",
+    "und das, bis sie abschalten.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
-    "Watt,",
-    "stundenlang,"
+    "100",
+    "abschalten."
    ]
   },
   {
@@ -88,13 +88,22 @@
   "Tasse und halb volle Kanne, passende Menge",
   "Schalter, Thermoskanne, kleine Kanne, Merkwörter"
  ],
- "caption": "Warmhalteplatte Strom sparen: Manche Kaffeemaschinen heizen die Platte stundenlang weiter, nach Stiftung Warentest bis über 80 Watt ☕\nMaschine aus, Kaffee in die Thermoskanne, nur so viel brühen, wie du trinkst 💡\nLässt du deine Kanne auch länger stehen? 👇\nStimme: KI 🎙️\n#kaffeemaschine #stromsparen #alltagswissen #kurzwissen #haushaltstipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Warmhalteplatte Strom sparen: Billige Kaffeemaschinen halten die Kanne mit etwa 100 Watt warm, laut Bund der Energieverbraucher ☕\nMaschine aus, Kaffee in die Thermoskanne, nur so viel brühen, wie du trinkst 💡\nLässt du deine Kanne auch länger stehen? 👇\nStimme: KI 🎙️\n#kaffeemaschine #stromsparen #alltagswissen #kurzwissen #haushaltstipps",
+ "quellen": [
+  {
+   "titel": "Bund der Energieverbraucher: Kaffee in die Thermoskanne",
+   "url": "https://www.energieverbraucher.de/de/tipp42-thermoskanne__1940/"
+  },
+  {
+   "titel": "Stiftung Warentest: Kaffeemaschinen im Test (Warmhalten, Thermoskanne, Stromverbrauch)",
+   "url": "https://www.test.de/Filterkaffeemaschinen-im-Test-Welche-ist-die-beste-5007345-5357604/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Bund der Energieverbraucher: billige Maschinen halten Kaffee mit etwa 100 Watt warm, Kaffee direkt in Thermoskanne füllen spart Strom. Stiftung Warentest bestätigt Warmhalteplatte vs. Thermoskanne und misst Warmhaltestrom, nennt aber keine Wattzahl. Geändert: Szene 2 und Caption von 'über 80 Watt, stundenlang, nach Stiftung Warentest' auf 'etwa 100 Watt bei billigen Platten, bis sie abschalten, laut Bund der Energieverbraucher', weil 80 Watt und die Zuordnung zu Warentest nicht belegt waren. Tipps 1 bis 3 unkritisch und sicher.",
+  "geprueft_am": "2026-12-30"
  },
  "erstellt_am": "2026-12-30"
 }

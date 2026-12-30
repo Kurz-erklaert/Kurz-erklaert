@@ -92,13 +92,22 @@
   "Feuchte Ecke am Fenster, Pfeil zur Ursache",
   "Maßband, feuchtes Tuch, Ursache, Merkwörter"
  ],
- "caption": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt als Orientierung etwa 0,5 Quadratmeter, rund 70 mal 70 Zentimeter 🧽\nKleine, nur oberflächliche Stellen feucht abwischen (Maske, Handschuhe), Ursache beheben. Größer oder tief im Material: Fachbetrieb. (Bei Unsicherheit: Fachbetrieb fragen.)\nHast du schon mal Schimmel entdeckt? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #lüften",
- "quellen": [],
- "status": "skript",
+ "caption": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt als Orientierung etwa 0,5 Quadratmeter, rund 70 mal 70 Zentimeter 🧽\nKleine, nur oberflächliche Stellen feucht abwischen (Maske, Handschuhe), Ursache beheben. Größer oder tief im Material: Fachbetrieb. Nicht selbst bei Allergie, Atemwegserkrankung oder geschwächtem Immunsystem. (Bei Unsicherheit: Fachbetrieb fragen.)\nHast du schon mal Schimmel entdeckt? 👇\nStimme: KI 🎙️\n#schimmel #wohnen #alltagswissen #kurzwissen #lüften",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Was tun bei Schimmel in meiner Wohnung?",
+   "url": "https://www.umweltbundesamt.de/service/uba-fragen/was-tun-bei-schimmel-in-meiner-wohnung"
+  },
+  {
+   "titel": "Gesundheitsamt Bremen: Schimmel richtig entfernen (2022)",
+   "url": "https://gesundheitsamt.bremen.de/sixcms/media.php/13/2202_Umwelt_Schimmel_richtig_entfernen_2022.pdf"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA: Richtwert etwa 0,5 m² (70 mal 70 cm ergibt 0,49 m²), größerer Befall durch Fachfirma, Ursache der Feuchtigkeit beseitigen sonst kommt Schimmel wieder. Gesundheitsamt Bremen: kleinen Befall feucht mit Lappen abwischen, Handschuhe, ggf. FFP2-Maske. Geändert: Caption um UBA-Einschränkung ergänzt (nicht selbst bei Allergie, chronischer Atemwegserkrankung, geschwächtem Immunsystem). Videotext unverändert.",
+  "geprueft_am": "2026-12-30"
  },
  "erstellt_am": "2026-12-30"
 }
