@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-30T22:16:22.872276Z",
+ "abgerufen": "2026-12-30T22:18:49.256998Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 135,
+  "media_count": 136,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQz2p9xUaeaWDp9Fk3bt"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlUL8aEF6EoWPkNpPV6I"
  },
  "reels": [
+  {
+   "id": "18141693151786691",
+   "timestamp": "2026-12-30T22:17:30+0000",
+   "permalink": "https://www.instagram.com/reel/DhltIlqh0HO/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmel",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18120090209335281",
    "timestamp": "2026-12-30T07:43:34+0000",
@@ -640,25 +659,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 7012,
     "ig_reels_video_view_total_time": 729302
-   }
-  },
-  {
-   "id": "18152385793580373",
-   "timestamp": "2026-12-14T17:36:05+0000",
-   "permalink": "https://www.instagram.com/reel/Dg8ANXoBILa/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "Gefrorenes im Kühlschrank auftauen spart etwas Energie ❄️ Di",
-   "insights": {
-    "views": 120,
-    "reach": 103,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4244,
-    "ig_reels_video_view_total_time": 441438
    }
   }
  ]
