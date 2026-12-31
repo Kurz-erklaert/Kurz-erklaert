@@ -1,0 +1,56 @@
+{
+ "id": "k32_schlafzimmer_feuchte",
+ "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2026-12-31",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-heizen-schimmelbildung-vermeiden"
+  },
+  {
+   "titel": "Umweltbundesamt: Wie lüfte ich richtig?",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
+  }
+ ],
+ "folien": [
+  {
+   "typ": "cover",
+   "kicker": "Schimmel",
+   "titel": "Nachts gibst du etwa ein Viertelliter Wasser ab",
+   "text": "Diese 3 Fehler machen daraus Schimmel."
+  },
+  {
+   "typ": "punkt",
+   "nr": "1",
+   "titel": "Fehler 1: Tür zum kühlen Raum offen",
+   "text": "Wärmere, feuchtere Luft aus anderen Räumen kondensiert an kühlen Flächen. Die Tür zum kühlen Schlafzimmer bleibt zu."
+  },
+  {
+   "typ": "punkt",
+   "nr": "2",
+   "titel": "Fehler 2: Das Schlafzimmer zu kalt lassen",
+   "text": "Kalte Luft nimmt weniger Wasser auf. Laut Umweltbundesamt sollte es möglichst nicht unter 16 Grad sinken."
+  },
+  {
+   "typ": "punkt",
+   "nr": "3",
+   "titel": "Fehler 3: Dauerkippen statt Stoßlüften",
+   "text": "Besser: vor dem Schlafen und morgens weit öffnen, morgens 5 bis 10 Minuten. Dauerkippen kühlt die Wand aus."
+  },
+  {
+   "typ": "punkt",
+   "nr": "4",
+   "titel": "Hier solltest du hinschauen",
+   "text": "Häufig betroffen: Außenwände, Raumecken, Bereiche hinter und unter dem Bett sowie hinter massiven Möbeln."
+  },
+  {
+   "typ": "schluss",
+   "titel": "Tür zu, nicht unter 16 Grad, stoßlüften",
+   "text": "Ein Hygrometer zeigt es: 40 bis 60 Prozent Luftfeuchte sind das Ziel. Bei Unsicherheit: Fachbetrieb fragen."
+  }
+ ],
+ "caption": "Schimmel im Schlafzimmer trotz Lüften? 🛏️ Jede Person gibt nachts etwa ein Viertelliter Wasser an die Raumluft ab. Das kondensiert gern an kühlen Wänden und Ecken.\nSpeichern, bevor du das nächste Mal die Tür offen lässt 🔖\nWie kalt ist dein Schlafzimmer nachts? 👇\nQuellen: Umweltbundesamt\n#schimmel #schlafzimmer #lueften #alltagswissen #kurzwissen"
+}
