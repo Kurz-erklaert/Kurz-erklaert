@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-30T22:18:49.256998Z",
+ "abgerufen": "2026-12-31T00:45:11.327528Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 136,
+  "media_count": 137,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,26 +12,45 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlUL8aEF6EoWPkNpPV6I"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZ--EwLJGJp1p9MUnIDn"
  },
  "reels": [
+  {
+   "id": "18119536955174892",
+   "timestamp": "2026-12-30T22:19:21+0000",
+   "permalink": "https://www.instagram.com/reel/DhltV-nBtVF/",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_anfang": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmel",
+   "insights": {
+    "views": 115,
+    "reach": 105,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5704,
+    "ig_reels_video_view_total_time": 593231
+   }
+  },
   {
    "id": "18141693151786691",
    "timestamp": "2026-12-30T22:17:30+0000",
    "permalink": "https://www.instagram.com/reel/DhltIlqh0HO/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmel",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 120,
+    "reach": 106,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5441,
+    "ig_reels_video_view_total_time": 582262
    }
   },
   {
@@ -640,25 +659,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 3094,
     "ig_reels_video_view_total_time": 312507
-   }
-  },
-  {
-   "id": "18177202150458176",
-   "timestamp": "2026-12-15T07:42:56+0000",
-   "permalink": "https://www.instagram.com/reel/Dg9hH_ltJku/",
-   "like_count": 1,
-   "comments_count": 0,
-   "caption_anfang": "Stromausfall: Kühlschrank und Gefrierfach möglichst zulassen",
-   "insights": {
-    "views": 124,
-    "reach": 105,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7012,
-    "ig_reels_video_view_total_time": 729302
    }
   }
  ]
