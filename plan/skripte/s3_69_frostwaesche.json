@@ -1,0 +1,104 @@
+{
+ "id": "s3_69_frostwaesche",
+ "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
+ "kategorie": "Haushalt",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Irrtum kostet dich",
+    "im Winter Trocknerstrom."
+   ],
+   "schluesselwoerter": [
+    "Irrtum",
+    "Trocknerstrom."
+   ]
+  },
+  {
+   "zeilen": [
+    "Das Eis in den Fasern",
+    "wird direkt zu Dampf."
+   ],
+   "schluesselwoerter": [
+    "Eis",
+    "Dampf."
+   ]
+  },
+  {
+   "zeilen": [
+    "Das nennt man Sublimation.",
+    "Es klappt am besten bei trockener Luft.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Sublimation.",
+    "trockener"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Häng sie bei trockener",
+    "Kälte raus."
+   ],
+   "schluesselwoerter": [
+    "trockener",
+    "Kälte"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Bei Nebel oder Regen",
+    "bleibt sie drinnen."
+   ],
+   "schluesselwoerter": [
+    "Nebel",
+    "Regen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Gib ihr etwa",
+    "einen Tag Zeit."
+   ],
+   "schluesselwoerter": [
+    "Tag",
+    "Zeit."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Trocken, kein Nebel, Zeit."
+   ],
+   "schluesselwoerter": [
+    "Trocken",
+    "Nebel",
+    "Zeit"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Trocken",
+  "Nebel",
+  "Zeit"
+ ],
+ "bildideen": [
+  "Wäscheleine im Schnee, Trockner mit Fragezeichen",
+  "Eiskristall in einer Faser wird zu Dampfwolke",
+  "Dampfwolke über steifer Wäsche, Trockenluft-Symbol",
+  "Wäscheleine draußen bei klarem, kaltem Himmel",
+  "Wäscheleine mit Nebelschwaden und Regentropfen, Pfeil nach drinnen",
+  "Uhr mit Tag und Nacht, Wäsche an der Leine",
+  "Leine, Nebel durchgestrichen, Uhr, Merkwörter"
+ ],
+ "caption": "Wäsche bei Frost trocknen: Das Eis in den Fasern wird direkt zu Wasserdampf (Sublimation) ❄️ Gefrorene Wäsche trocknet draußen also trotzdem.\nTrockene Kälte nutzen, bei Nebel oder Regen drinnen lassen, etwa einen Tag Zeit geben 🧺\nHängst du im Winter Wäsche raus? 👇\nStimme: KI 🎙️\n#wäsche #winter #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2026-12-31"
+}

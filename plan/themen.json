@@ -826,6 +826,33 @@
   {
    "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
    "kategorie": "Haushalt",
+   "status": "skript",
+   "skript_id": "s3_69_frostwaesche"
+  },
+  {
+   "thema": "Reflexionsfolie hinter dem Heizkörper: weniger Wärme durch die Außenwand",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_70_reflexionsfolie"
+  },
+  {
+   "thema": "Heizkörper entlüften nach dem Heizungsstart: Gluckern ist ein Hinweis",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Ein Zimmer ohne Heizung zu lassen spart, wenn die Tür offen bleibt",
+   "kategorie": "Energie",
+   "status": "idee"
+  },
+  {
+   "thema": "Kühlschrank nicht direkt neben Herd oder Heizkörper aufstellen",
+   "kategorie": "Küche",
+   "status": "idee"
+  },
+  {
+   "thema": "Waschmaschine nach dem Waschen offen lassen gegen Muff und Schimmel",
+   "kategorie": "Haushalt",
    "status": "idee"
   }
  ],
