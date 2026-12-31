@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-31T18:44:49.843429Z",
+ "abgerufen": "2026-12-31T19:15:48.547122Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AKX2jOBBvtcm_8zUjU16"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApUZAw3EgsEK0pQyeOEa"
  },
  "reels": [
   {
@@ -23,7 +23,7 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser",
    "insights": {
-    "views": 0,
+    "views": 17,
     "reach": 0,
     "likes": 0,
     "comments": 0,
