@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-31T11:45:42.085599Z",
+ "abgerufen": "2026-12-31T18:44:49.843429Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 138,
+  "media_count": 140,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3pk3q_a1S0w6MeRPbRD"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AKX2jOBBvtcm_8zUjU16"
  },
  "reels": [
+  {
+   "id": "17920667562667568",
+   "timestamp": "2026-12-31T18:43:53+0000",
+   "permalink": "https://www.instagram.com/reel/Dhn5dglS_YV/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18134158934489581",
    "timestamp": "2026-12-31T07:43:17+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad ",
    "insights": {
-    "views": 114,
-    "reach": 107,
+    "views": 115,
+    "reach": 108,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7120,
-    "ig_reels_video_view_total_time": 761895
+    "ig_reels_avg_watch_time": 7071,
+    "ig_reels_video_view_total_time": 763672
    }
   },
   {
@@ -640,44 +659,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 3832,
     "ig_reels_video_view_total_time": 394781
-   }
-  },
-  {
-   "id": "18136158199773311",
-   "timestamp": "2026-12-16T07:43:06+0000",
-   "permalink": "https://www.instagram.com/reel/DhAF8Z3B9mM/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Heizkörper bleibt kalt, obwohl das Thermostat auf fünf steht",
-   "insights": {
-    "views": 134,
-    "reach": 116,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7870,
-    "ig_reels_video_view_total_time": 912922
-   }
-  },
-  {
-   "id": "18096401873705727",
-   "timestamp": "2026-12-15T18:43:21+0000",
-   "permalink": "https://www.instagram.com/reel/Dg-srzwShEU/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "Spülmaschine: Geschirr vorspülen ist meist unnötig 🍽️ Am Was",
-   "insights": {
-    "views": 105,
-    "reach": 100,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3094,
-    "ig_reels_video_view_total_time": 312507
    }
   }
  ]
