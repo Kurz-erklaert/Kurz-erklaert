@@ -767,5 +767,27 @@
   "cover": "covers/s3_68_schimmelgroesse.jpg",
   "name": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_70_reflexionsfolie.mp4",
+  "caption": "Reflexionsfolie hinter dem Heizkörper: Laut Verbraucherzentrale bringt Dämmfolie nicht viel, ist aber besser als nichts 🔥 Ein Teil der Wärme geht durch die Außenwand.\nAußenwand prüfen, Heizung abkühlen lassen, Folie glatt mit glänzender Seite zum Heizkörper ankleben 🧰 (Herstellerhinweise beachten.)\nHängt deine Heizung an einer Außenwand? 👇\nStimme: KI 🎙️\n#heizung #heizkosten #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Reflexionsfolie hinter dem Heizkörper: weniger Wärme durch die Außenwand",
+  "stil": "text",
+  "cover": "covers/s3_70_reflexionsfolie.jpg",
+  "name": "Reflexionsfolie hinter dem Heizkörper: weniger Wärme durch die Außenwand",
+  "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_69_frostwaesche.mp4",
+  "caption": "Wäsche bei Frost trocknen: Das Eis in den Fasern wird direkt zu Wasserdampf (Sublimation) ❄️ Gefrorene Wäsche trocknet draußen also trotzdem.\nTrockene Kälte nutzen, bei Nebel oder Regen drinnen lassen, etwa einen Tag Zeit geben 🧺\nHängst du im Winter Wäsche raus? 👇\nStimme: KI 🎙️\n#wäsche #winter #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
+  "stil": "text",
+  "cover": "covers/s3_69_frostwaesche.jpg",
+  "name": "Mythos: Bei Frost trocknet keine Wäsche draußen",
+  "hook": "fehler"
  }
 ]
