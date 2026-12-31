@@ -789,5 +789,16 @@
   "cover": "covers/s3_69_frostwaesche.jpg",
   "name": "Mythos: Bei Frost trocknet keine Wäsche draußen",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_67_warmhalteplatte.mp4",
+  "caption": "Warmhalteplatte Strom sparen: Billige Kaffeemaschinen halten die Kanne mit etwa 100 Watt warm, laut Bund der Energieverbraucher ☕\nMaschine aus, Kaffee in die Thermoskanne, nur so viel brühen, wie du trinkst 💡\nLässt du deine Kanne auch länger stehen? 👇\nStimme: KI 🎙️\n#kaffeemaschine #stromsparen #alltagswissen #kurzwissen #haushaltstipps",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
+  "stil": "text",
+  "cover": "covers/s3_67_warmhalteplatte.jpg",
+  "name": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
+  "hook": "fehler"
  }
 ]
