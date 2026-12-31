@@ -93,12 +93,21 @@
   "Leine, Nebel durchgestrichen, Uhr, Merkwörter"
  ],
  "caption": "Wäsche bei Frost trocknen: Das Eis in den Fasern wird direkt zu Wasserdampf (Sublimation) ❄️ Gefrorene Wäsche trocknet draußen also trotzdem.\nTrockene Kälte nutzen, bei Nebel oder Regen drinnen lassen, etwa einen Tag Zeit geben 🧺\nHängst du im Winter Wäsche raus? 👇\nStimme: KI 🎙️\n#wäsche #winter #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "quellen": [
+  {
+   "titel": "zdfheute: Wäsche im Winter, Tipps zum Trocknen (Frost, Sublimation, ca. 24 Stunden)",
+   "url": "https://zdfheute.de/ratgeber/waesche-trocknen-wohnung-winter-100.html"
+  },
+  {
+   "titel": "stern: Wäsche bei Kälte raushängen? Die Antwort heißt Sublimation",
+   "url": "https://stern.de/panorama/wissen/lifehacks/waesche-bei-kaelte-raushaengen-oder-nicht--die-antwort-heisst-sublimation-31453002.html"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Frosttrocknen per Sublimation belegt (zdfheute mit Verbraucherzentrale, stern; Verbraucherzentrale Niedersachsen/DWD laut Berichten). Trockene Luft nötig, Nebel/Regen bremsen: belegt. Ca. 24 Stunden bis trocken: Kompetenzzentrum Hauswirtschaft laut zdfheute. Ungefährlich, keine Änderung nötig.",
+  "geprueft_am": "2026-12-31"
  },
  "erstellt_am": "2026-12-31"
 }

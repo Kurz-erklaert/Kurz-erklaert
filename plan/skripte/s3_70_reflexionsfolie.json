@@ -58,7 +58,7 @@
   {
    "zeilen": [
     "Drittens: Kleb die Folie, glänzende",
-    "Seite zum Raum."
+    "Seite zum Heizkörper."
    ],
    "schluesselwoerter": [
     "Folie,",
@@ -91,13 +91,22 @@
   "Folienrolle, glänzende Seite zum Raum",
   "Wand, Thermostat, glänzende Folie, Merkwörter"
  ],
- "caption": "Reflexionsfolie hinter dem Heizkörper: Das Umweltbundesamt rät zu Dämmfolie, damit weniger Wärme durch die Wand verloren geht 🔥 Der Effekt ist klein, aber besser als nichts.\nAußenwand prüfen, Heizung abkühlen lassen, Folie mit glänzender Seite zum Raum ankleben 🧰 (Herstellerhinweise beachten.)\nHängt deine Heizung an einer Außenwand? 👇\nStimme: KI 🎙️\n#heizung #heizkosten #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Reflexionsfolie hinter dem Heizkörper: Laut Verbraucherzentrale bringt Dämmfolie nicht viel, ist aber besser als nichts 🔥 Ein Teil der Wärme geht durch die Außenwand.\nAußenwand prüfen, Heizung abkühlen lassen, Folie glatt mit glänzender Seite zum Heizkörper ankleben 🧰 (Herstellerhinweise beachten.)\nHängt deine Heizung an einer Außenwand? 👇\nStimme: KI 🎙️\n#heizung #heizkosten #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "dpa/tmn: Können Reflexionsfolien Heizkosten senken? (Verbraucherzentrale Schleswig-Holstein)",
+   "url": "https://wn.de/freizeit/ratgeber/top-news/im-winter-kann-man-mit-reflexionsfolien-heizkosten-senken-3735283"
+  },
+  {
+   "titel": "MOPO: Heizkosten sparen mit Alufolie? Wann sie sich lohnt (Verbraucherzentrale Schleswig-Holstein)",
+   "url": "https://mopo.de/ratgeber/heizkosten-sparen-mit-alufolie-wann-der-trick-wirklich-etwas-bringt/5111659"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Überarbeitet: Caption nannte das Umweltbundesamt als Quelle, das ist nicht belegt; ersetzt durch Verbraucherzentrale (nicht viel, aber besser als nichts; Nutzen vor allem bei ungedämmter Außenwand). Szene 6 und Caption: glänzende Seite zeigt zum Heizkörper (Quellen), statt missverständlich zum Raum; Caption um glatt/vollflächig ergänzt (Schimmelrisiko bei Luftblasen laut Verbraucherzentrale). Abkühlen vor dem Ankleben: unkritisch, kein Eingriff in die Heizungsanlage.",
+  "geprueft_am": "2026-12-31"
  },
  "erstellt_am": "2026-12-31"
 }
