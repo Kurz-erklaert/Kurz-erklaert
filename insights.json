@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-31T00:45:11.327528Z",
+ "abgerufen": "2026-12-31T07:44:34.011976Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 137,
+  "media_count": 138,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZ--EwLJGJp1p9MUnIDn"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4YCXQK1eTQ2OHUlxtlO"
  },
  "reels": [
+  {
+   "id": "18134158934489581",
+   "timestamp": "2026-12-31T07:43:17+0000",
+   "permalink": "https://www.instagram.com/reel/Dhmt4j6xiMV/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad ",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18119536955174892",
    "timestamp": "2026-12-30T22:19:21+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmel",
    "insights": {
-    "views": 115,
-    "reach": 105,
+    "views": 116,
+    "reach": 106,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5704,
-    "ig_reels_video_view_total_time": 593231
+    "ig_reels_avg_watch_time": 5655,
+    "ig_reels_video_view_total_time": 593861
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Weißer Schimmel an der Wand ist harmlos? Nein, jede Schimmel",
    "insights": {
-    "views": 120,
-    "reach": 106,
+    "views": 121,
+    "reach": 107,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5441,
-    "ig_reels_video_view_total_time": 582262
+    "ig_reels_avg_watch_time": 5401,
+    "ig_reels_video_view_total_time": 583315
    }
   },
   {
