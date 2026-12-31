@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-31T07:44:34.011976Z",
+ "abgerufen": "2026-12-31T11:45:42.085599Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4YCXQK1eTQ2OHUlxtlO"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3pk3q_a1S0w6MeRPbRD"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Warmwasser sparen, aber richtig: Den Speicher unter 60 Grad ",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 114,
+    "reach": 107,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 7120,
+    "ig_reels_video_view_total_time": 761895
    }
   },
   {
