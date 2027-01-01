@@ -1,0 +1,21 @@
+{
+ "id": "k33_kaminofen_fehler",
+ "thema": "Kaminofen: Fehler bei Holz und Anzünden",
+ "kategorie": "Energie",
+ "hook": "fehler",
+ "status": "geprueft",
+ "erstellt_am": "2027-01-01",
+ "quellen": [
+  {"titel": "Umweltbundesamt: Heizen mit Holz", "url": "https://www.umweltbundesamt.de/themen/heizen-holz"},
+  {"titel": "Verbraucherzentrale: Kaminöfen umweltfreundlich nutzen", "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/kaminoefen-so-nutzen-sie-ihren-kaminofen-umweltfreundlich-44636"}
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Kaminofen", "titel": "Kaminofen: 4 Fehler, die Geld und Luft kosten", "text": "Und wie es richtig geht."},
+  {"typ": "punkt", "nr": "1", "titel": "Holz zu feucht", "text": "Frisches Holz hat 45 bis 60 Prozent Wasser. Gut sind laut Umweltbundesamt 15 bis 20 Prozent, das dauert je nach Holzart ein bis zwei Jahre."},
+  {"typ": "punkt", "nr": "2", "titel": "Falscher Brennstoff", "text": "Nur unbehandeltes Holz. Altpapier, Gartenabfälle und Hausmüll gehören nicht in den Ofen, auch nicht als Anzünder."},
+  {"typ": "punkt", "nr": "3", "titel": "Von unten anzünden", "text": "Besser: zwei bis drei Scheite mit Anzünder von oben entzünden. Vorher Luftzufuhr und Klappen öffnen."},
+  {"typ": "punkt", "nr": "4", "titel": "Ofen überladen", "text": "Lieber kleine Mengen nachlegen, wenn die gelben Flammen fast aus sind und noch Glut da ist."},
+  {"typ": "schluss", "titel": "Trocken, sauber, von oben", "text": "Lass den Ofen regelmäßig vom Schornsteinfeger prüfen. Bei Unsicherheit: Fachbetrieb fragen."}
+ ],
+ "caption": "Kaminofen an? Feuchtes Holz kostet Wärme und belastet die Luft 🔥 Gut sind 15 bis 20 Prozent Restfeuchte, von oben anzünden, nur unbehandeltes Holz.\nSpeichern, bevor du das nächste Mal anheizt 🔖\nWelchen Fehler hast du schon gemacht? 👇\nQuellen: Umweltbundesamt, Verbraucherzentrale\n#kaminofen #heizen #holz #alltagswissen #kurzwissen"
+}
