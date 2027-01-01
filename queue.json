@@ -800,5 +800,16 @@
   "cover": "covers/s3_67_warmhalteplatte.jpg",
   "name": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_72_eisblumen.mp4",
+  "caption": "Eisblumen am Fenster zeigen: kalt und feucht. Die Scheibe ist unter null Grad kalt und Wasserdampf aus der Raumluft gefriert daran ❄️ Viel Feuchte kann Schimmel fördern.\nKurz und weit lüften 🪟 genutzte Räume auf mindestens sechzehn Grad heizen 🔥 im Winter über fünfzig Prozent Luftfeuchte: lüften 📟\nSiehst du bei dir noch Eisblumen? 👇\nStimme: KI 🎙️\n#eisblumen #fenster #alltagswissen #kurzwissen #wohnen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
+  "stil": "text",
+  "cover": "covers/s3_72_eisblumen.jpg",
+  "name": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
+  "hook": "versprechen"
  }
 ]
