@@ -1,5 +1,5 @@
 {
- "abgerufen": "2027-01-01T18:44:21.078263Z",
+ "abgerufen": "2027-01-01T19:31:00.722003Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtWNKRn1XK0-uDhsaIYR"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ak6GHeQngxmnbuJWoRSZ"
  },
  "reels": [
   {
    "id": "18138103909685046",
    "timestamp": "2027-01-01T18:43:13+0000",
    "permalink": "https://www.instagram.com/reel/DhqeM44ycLT/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption_anfang": "Reflexionsfolie hinter dem Heizkörper: Laut Verbraucherzentr",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 93,
+    "reach": 76,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 3935,
+    "ig_reels_video_view_total_time": 295153
    }
   },
   {
