@@ -1,5 +1,5 @@
 {
- "abgerufen": "2027-01-01T07:44:30.291351Z",
+ "abgerufen": "2027-01-01T11:59:30.579143Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,7 +12,7 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvjCGkXWOniWQlDuoFuM"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZGl4AZRm-AxZUtIkJ_M"
  },
  "reels": [
   {
@@ -23,15 +23,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt al",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 127,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 5610,
+    "ig_reels_video_view_total_time": 628359
    }
   },
   {
@@ -42,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser",
    "insights": {
-    "views": 63,
-    "reach": 56,
+    "views": 129,
+    "reach": 119,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3764,
-    "ig_reels_video_view_total_time": 214584
+    "ig_reels_avg_watch_time": 5101,
+    "ig_reels_video_view_total_time": 612216
    }
   },
   {
