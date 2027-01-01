@@ -1,9 +1,9 @@
 {
- "abgerufen": "2027-01-01T11:59:30.579143Z",
+ "abgerufen": "2027-01-01T18:44:21.078263Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 141,
+  "media_count": 143,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZGl4AZRm-AxZUtIkJ_M"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtWNKRn1XK0-uDhsaIYR"
  },
  "reels": [
+  {
+   "id": "18138103909685046",
+   "timestamp": "2027-01-01T18:43:13+0000",
+   "permalink": "https://www.instagram.com/reel/DhqeM44ycLT/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Reflexionsfolie hinter dem Heizkörper: Laut Verbraucherzentr",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18153665905583555",
    "timestamp": "2027-01-01T07:43:14+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt al",
    "insights": {
-    "views": 127,
-    "reach": 112,
+    "views": 128,
+    "reach": 113,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5610,
-    "ig_reels_video_view_total_time": 628359
+    "ig_reels_avg_watch_time": 5575,
+    "ig_reels_video_view_total_time": 629977
    }
   },
   {
@@ -42,15 +61,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser",
    "insights": {
-    "views": 129,
-    "reach": 119,
+    "views": 131,
+    "reach": 120,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5101,
-    "ig_reels_video_view_total_time": 612216
+    "ig_reels_avg_watch_time": 5026,
+    "ig_reels_video_view_total_time": 613242
    }
   },
   {
@@ -640,44 +659,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 5186,
     "ig_reels_video_view_total_time": 539426
-   }
-  },
-  {
-   "id": "18121456874015108",
-   "timestamp": "2026-12-17T07:42:41+0000",
-   "permalink": "https://www.instagram.com/reel/DhCqr3vhfu7/",
-   "like_count": 2,
-   "comments_count": 0,
-   "caption_anfang": "Essig gegen Schimmel an der Wand? 🚫 Meist hilft das nicht, a",
-   "insights": {
-    "views": 158,
-    "reach": 146,
-    "likes": 2,
-    "comments": 0,
-    "shares": 1,
-    "saved": 1,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6369,
-    "ig_reels_video_view_total_time": 917265
-   }
-  },
-  {
-   "id": "18116852321240422",
-   "timestamp": "2026-12-16T17:54:59+0000",
-   "permalink": "https://www.instagram.com/reel/DhBL9pPhsH1/",
-   "like_count": 0,
-   "comments_count": 0,
-   "caption_anfang": "Vorwäsche bei der Waschmaschine ist meist unnötig 🧺 Sie brau",
-   "insights": {
-    "views": 111,
-    "reach": 102,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3832,
-    "ig_reels_video_view_total_time": 394781
    }
   }
  ]
