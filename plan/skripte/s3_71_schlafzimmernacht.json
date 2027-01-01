@@ -1,0 +1,98 @@
+{
+ "id": "s3_71_schlafzimmernacht",
+ "thema": "Schlafzimmer: Nachts gibst du einen Viertelliter Wasser an die Luft ab",
+ "kategorie": "Wohnen",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Dieser Fehler macht dein",
+    "Schlafzimmer nachts feucht."
+   ],
+   "schluesselwoerter": [
+    "Fehler"
+   ]
+  },
+  {
+   "zeilen": [
+    "Du gibst pro Nacht",
+    "einen Viertelliter Wasser ab."
+   ],
+   "schluesselwoerter": [
+    "Viertelliter"
+   ]
+  },
+  {
+   "zeilen": [
+    "Bleibt die Feuchte im Raum,",
+    "kann dort Schimmel wachsen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Schimmel"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Öffne morgens das Fenster",
+    "fünf Minuten ganz weit."
+   ],
+   "schluesselwoerter": [
+    "weit."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Lass den Raum nachts",
+    "nicht unter sechzehn Grad kühlen."
+   ],
+   "schluesselwoerter": [
+    "sechzehn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Stell Möbel mit Abstand",
+    "zur kalten Außenwand."
+   ],
+   "schluesselwoerter": [
+    "Abstand"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Lüften, Wärme, Abstand."
+   ],
+   "schluesselwoerter": [
+    "Lüften",
+    "Wärme",
+    "Abstand"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Lüften",
+  "Wärme",
+  "Abstand"
+ ],
+ "bildideen": [
+  "Schlafzimmer mit Bett, Feuchte beschlägt das Fenster",
+  "Bett mit Wassertropfen-Symbol und Viertelliter-Glas",
+  "Feuchte Ecke an der Außenwand mit Schimmelpunkten",
+  "Fenster weit offen, Uhr auf fünf Minuten",
+  "Thermometer auf sechzehn Grad im Schlafzimmer",
+  "Schrank mit Pfeil Abstand zur Außenwand",
+  "Fenster, Heizkörper-Thermometer und Schrank mit Abstand"
+ ],
+ "caption": "Schlafzimmer feucht nachts? Jeder Mensch gibt pro Nacht etwa einen Viertelliter Wasser an die Raumluft ab 🛏️ Ohne Lüften kann sich die Feuchte an kalten Wänden niederschlagen.\nMorgens fünf Minuten weit lüften 🪟 nicht unter sechzehn Grad auskühlen lassen 🌡️ Möbel mit Abstand zur Außenwand 📏\nLüftest du dein Schlafzimmer jeden Morgen? 👇\nStimme: KI 🎙️\n#schlafzimmer #schimmel #alltagswissen #kurzwissen #wohnen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2027-01-01"
+}

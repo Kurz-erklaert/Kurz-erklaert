@@ -1,0 +1,99 @@
+{
+ "id": "s3_72_eisblumen",
+ "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
+ "kategorie": "Wohnen",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So verrät dir dein Fenster,",
+    "ob deine Luft zu feucht ist."
+   ],
+   "schluesselwoerter": [
+    "feucht"
+   ]
+  },
+  {
+   "zeilen": [
+    "Eisblumen entstehen aus",
+    "Wasserdampf deiner Raumluft."
+   ],
+   "schluesselwoerter": [
+    "Wasserdampf"
+   ]
+  },
+  {
+   "zeilen": [
+    "Er gefriert an der kalten Scheibe.",
+    "Viel Feuchte kann Schimmel fördern.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "gefriert",
+    "Schimmel"
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Lüfte mehrmals täglich",
+    "kurz und weit."
+   ],
+   "schluesselwoerter": [
+    "weit."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Heiz jeden Raum",
+    "auf mindestens sechzehn Grad."
+   ],
+   "schluesselwoerter": [
+    "sechzehn"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Zeigt dein Hygrometer",
+    "über fünfzig Prozent, lüfte."
+   ],
+   "schluesselwoerter": [
+    "fünfzig"
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Lüften, heizen, messen."
+   ],
+   "schluesselwoerter": [
+    "Lüften",
+    "heizen",
+    "messen"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Lüften",
+  "heizen",
+  "messen"
+ ],
+ "bildideen": [
+  "Fensterscheibe mit Eisblumen, Fragezeichen",
+  "Wasserdampf-Wolke steigt zur Scheibe",
+  "Kalte Scheibe mit Eiskristallen und Schimmelpunkt im Rahmen",
+  "Fenster weit offen, Uhr auf fünf Minuten",
+  "Heizkörper mit Thermometer auf sechzehn Grad",
+  "Hygrometer zeigt über fünfzig Prozent",
+  "Fenster, Heizkörper, Hygrometer"
+ ],
+ "caption": "Eisblumen am Fenster zeigen: Die Scheibe ist unter null Grad kalt und Wasserdampf aus der Raumluft gefriert daran ❄️ Viel Feuchte kann Schimmel fördern.\nKurz und weit lüften 🪟 jeden Raum auf mindestens sechzehn Grad heizen 🔥 über fünfzig Prozent Luftfeuchte: lüften 📟\nSiehst du bei dir noch Eisblumen? 👇\nStimme: KI 🎙️\n#eisblumen #fenster #alltagswissen #kurzwissen #wohnen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2027-01-01"
+}

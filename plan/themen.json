@@ -784,12 +784,14 @@
   {
    "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_71_schlafzimmernacht"
   },
   {
    "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
    "kategorie": "Wohnen",
-   "status": "idee"
+   "status": "skript",
+   "skript_id": "s3_72_eisblumen"
   },
   {
    "thema": "Mythos: Spülmaschine verbraucht mehr Wasser als Handspülen",
@@ -853,6 +855,16 @@
   {
    "thema": "Waschmaschine nach dem Waschen offen lassen gegen Muff und Schimmel",
    "kategorie": "Haushalt",
+   "status": "idee"
+  },
+  {
+   "thema": "Mythos: Stoßlüften kühlt die Wohnung stark aus",
+   "kategorie": "Wohnen",
+   "status": "idee"
+  },
+  {
+   "thema": "Trockner: Flusensieb nach jeder Ladung leeren",
+   "kategorie": "Energie",
    "status": "idee"
   }
  ],
