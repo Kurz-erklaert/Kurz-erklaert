@@ -16,7 +16,7 @@
   },
   {
    "zeilen": [
-    "Du gibst pro Nacht",
+    "Du gibst pro Nacht etwa",
     "einen Viertelliter Wasser ab."
    ],
    "schluesselwoerter": [
@@ -36,7 +36,7 @@
   {
    "zeilen": [
     "Erstens: Öffne morgens das Fenster",
-    "fünf Minuten ganz weit."
+    "fünf bis zehn Minuten weit."
    ],
    "schluesselwoerter": [
     "weit."
@@ -44,8 +44,8 @@
   },
   {
    "zeilen": [
-    "Zweitens: Lass den Raum nachts",
-    "nicht unter sechzehn Grad kühlen."
+    "Zweitens: Halte nachts möglichst",
+    "mindestens sechzehn Grad."
    ],
    "schluesselwoerter": [
     "sechzehn"
@@ -86,13 +86,26 @@
   "Schrank mit Pfeil Abstand zur Außenwand",
   "Fenster, Heizkörper-Thermometer und Schrank mit Abstand"
  ],
- "caption": "Schlafzimmer feucht nachts? Jeder Mensch gibt pro Nacht etwa einen Viertelliter Wasser an die Raumluft ab 🛏️ Ohne Lüften kann sich die Feuchte an kalten Wänden niederschlagen.\nMorgens fünf Minuten weit lüften 🪟 nicht unter sechzehn Grad auskühlen lassen 🌡️ Möbel mit Abstand zur Außenwand 📏\nLüftest du dein Schlafzimmer jeden Morgen? 👇\nStimme: KI 🎙️\n#schlafzimmer #schimmel #alltagswissen #kurzwissen #wohnen",
- "quellen": [],
- "status": "skript",
+ "caption": "Schlafzimmer feucht nachts? Jeder Mensch gibt pro Nacht etwa einen Viertelliter Wasser an die Raumluft ab 🛏️ Ohne Lüften kann sich die Feuchte an kalten Wänden niederschlagen.\nMorgens fünf bis zehn Minuten weit lüften 🪟 möglichst nicht unter sechzehn Grad auskühlen lassen 🌡️ Möbel mit Abstand zur Außenwand 📏\nLüftest du dein Schlafzimmer jeden Morgen? 👇\nStimme: KI 🎙️\n#schlafzimmer #schimmel #alltagswissen #kurzwissen #wohnen",
+ "quellen": [
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-heizen-schimmelbildung-vermeiden"
+  },
+  {
+   "titel": "Umweltbundesamt: FAQ Absenkung der Raumtemperatur in Herbst und Winter",
+   "url": "https://www.umweltbundesamt.de/en/node/98074"
+  },
+  {
+   "titel": "Verbraucherzentrale: Heizen und Lüften, so geht's richtig",
+   "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "UBA belegt: etwa ein Viertelliter Wasser pro Person und Nacht (VZ: bis zu einem halben Liter), Schlafräume möglichst nicht unter 16 Grad (sofern Fenster nicht die ganze Nacht offen), morgens 5 bis 10 Minuten weit lüften, Möbel mit Abstand (3 bis 5 cm) zur Außenwand bei schlechter Dämmung. Geändert: Zeit auf fünf bis zehn Minuten (UBA), 'etwa' beim Viertelliter, 'möglichst' bei 16 Grad (UBA-Formulierung, Szene 4 und Caption). Hook-Fehler (nicht lüften/heizen) wird in den Tipps aufgelöst.",
+  "geprueft_am": "2027-01-01"
  },
  "erstellt_am": "2027-01-01"
 }

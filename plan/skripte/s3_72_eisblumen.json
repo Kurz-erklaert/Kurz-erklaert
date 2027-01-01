@@ -7,8 +7,8 @@
  "scenes": [
   {
    "zeilen": [
-    "So verrät dir dein Fenster,",
-    "ob deine Luft zu feucht ist."
+    "So zeigt dein Fenster dir,",
+    "dass es kalt und feucht ist."
    ],
    "schluesselwoerter": [
     "feucht"
@@ -45,7 +45,7 @@
   },
   {
    "zeilen": [
-    "Zweitens: Heiz jeden Raum",
+    "Zweitens: Heiz genutzte Räume",
     "auf mindestens sechzehn Grad."
    ],
    "schluesselwoerter": [
@@ -55,7 +55,7 @@
   {
    "zeilen": [
     "Drittens: Zeigt dein Hygrometer",
-    "über fünfzig Prozent, lüfte."
+    "im Winter über fünfzig Prozent, lüfte."
    ],
    "schluesselwoerter": [
     "fünfzig"
@@ -87,13 +87,26 @@
   "Hygrometer zeigt über fünfzig Prozent",
   "Fenster, Heizkörper, Hygrometer"
  ],
- "caption": "Eisblumen am Fenster zeigen: Die Scheibe ist unter null Grad kalt und Wasserdampf aus der Raumluft gefriert daran ❄️ Viel Feuchte kann Schimmel fördern.\nKurz und weit lüften 🪟 jeden Raum auf mindestens sechzehn Grad heizen 🔥 über fünfzig Prozent Luftfeuchte: lüften 📟\nSiehst du bei dir noch Eisblumen? 👇\nStimme: KI 🎙️\n#eisblumen #fenster #alltagswissen #kurzwissen #wohnen",
- "quellen": [],
- "status": "skript",
+ "caption": "Eisblumen am Fenster zeigen: kalt und feucht. Die Scheibe ist unter null Grad kalt und Wasserdampf aus der Raumluft gefriert daran ❄️ Viel Feuchte kann Schimmel fördern.\nKurz und weit lüften 🪟 genutzte Räume auf mindestens sechzehn Grad heizen 🔥 im Winter über fünfzig Prozent Luftfeuchte: lüften 📟\nSiehst du bei dir noch Eisblumen? 👇\nStimme: KI 🎙️\n#eisblumen #fenster #alltagswissen #kurzwissen #wohnen",
+ "quellen": [
+  {
+   "titel": "MeteoSchweiz: Eisblumen sind heutzutage seltener als früher",
+   "url": "https://www.meteoschweiz.admin.ch/ueber-uns/meteoschweiz-blog/de/2025/02/eisblumen-sind-heutzutage-seltener-als-frueher.html"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen, Schimmelbildung vermeiden",
+   "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-heizen-schimmelbildung-vermeiden"
+  },
+  {
+   "titel": "Umweltbundesamt: Richtig Heizen spart Geld und schützt die Umwelt",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtig-heizen-spart-geld-schuetzt-die-umwelt"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "MeteoSchweiz/Zeit: Eisblumen brauchen kalte Scheibe unter 0 Grad plus ausreichend Feuchte, Wasserdampf der Raumluft geht an der Scheibe in Eis über; UBA: 2 bis 3 mal täglich ca. 5 Minuten weit stoßlüften, Wohn- und Schlafräume mindestens 16 bis 18 Grad, in schlecht gedämmten Wohnungen im Winter unter 50 Prozent Luftfeuchte. Geändert: Hook war zu stark (Eisblumen zeigen primär kalte Scheibe plus Feuchte, nicht zuverlässig 'zu feuchte Luft'), jetzt 'kalt und feucht'; 'jeden Raum' zu 'genutzte Räume'; 50 Prozent auf 'im Winter' eingeschränkt.",
+  "geprueft_am": "2027-01-01"
  },
  "erstellt_am": "2027-01-01"
 }
