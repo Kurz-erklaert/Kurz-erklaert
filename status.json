@@ -1,30 +1,30 @@
 {
-  "stand": "2026-12-31T21:42:00+01:00",
-  "ampel": "gelb",
+  "stand": "2027-01-01T21:41:39+01:00",
+  "ampel": "gruen",
   "hinweise": [
-    "Ein geplanter Reel-Lauf ist fehlgeschlagen (30.12., 22:56 Uhr Berlin). Die Veröffentlichung ist trotzdem vollständig (70 von 70), die Folgeläufe liefen durch.",
-    "Produktion: heute nur ein geplanter Lauf gefunden (13:24 UTC). Eine Warnung ist danach nicht nötig, aber die Läufe im Blick behalten.",
-    "Warteschlange: 3 offene Videos (ca. 1,5 Tage). Stichprobe der Videoprüfung OK (ca. -16 LUFS).",
-    "Kennzahlen frisch (31.12., 19:15 UTC), keine Fehler bei den Reels.",
+    "Veröffentlichung vollständig: 72 von 72 erwartet, keine fehlgeschlagenen Läufe in den letzten 24 Stunden.",
+    "Geplante Läufe heute vorhanden: Reel veröffentlichen, Kennzahlen abrufen, Produktion (Vorrat auffüllen).",
+    "Kennzahlen frisch (01.01., 19:31 UTC), keine Fehler bei den Reels. Die Meldung zum Token-Feld stammt aus token_info und wird ignoriert.",
+    "Warteschlange: 3 offene Videos (ca. 1,5 Tage), Produktion läuft. Stichprobe (3 Videos) Qualitätsprüfung OK, ca. -16 LUFS.",
     "Halde: 1 geprüftes Skript noch nicht produziert.",
     "Meta-Token läuft voraussichtlich am 10.01.2027 ab (Warnung ab 03.01.2027).",
-    "ElevenLabs: 2801 von 58662 Zeichen (4,8 %), Reset 01.02.2027.",
-    "Repository aktiv (letzter Commit 31.12., 19:17 UTC)."
+    "ElevenLabs: 3157 von 58662 Zeichen (5,4 %), Reset 01.02.2027.",
+    "Repository aktiv (letzter Commit 01.01., 19:32 UTC)."
   ],
   "queue_offen": 3,
   "tage_reichweite_queue": 1.5,
-  "posted_anzahl": 70,
-  "posted_erwartet": 70,
-  "letzter_insights_abruf": "2026-12-31T19:15:48Z",
+  "posted_anzahl": 72,
+  "posted_erwartet": 72,
+  "letzter_insights_abruf": "2027-01-01T19:31:00Z",
   "halde": {
-    "produziert": 55,
+    "produziert": 57,
     "reserve": 14,
     "geprueft": 1
   },
   "elevenlabs_quote": {
-    "character_count": 2801,
+    "character_count": 3157,
     "character_limit": 58662,
-    "prozent": 4.8,
+    "prozent": 5.4,
     "reset_unix": 1800717426
   }
 }
