@@ -811,5 +811,16 @@
   "cover": "covers/s3_72_eisblumen.jpg",
   "name": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
   "hook": "versprechen"
+ },
+ {
+  "video": "videos/s3_71_schlafzimmernacht.mp4",
+  "caption": "Schlafzimmer feucht nachts? Jeder Mensch gibt pro Nacht etwa einen Viertelliter Wasser an die Raumluft ab 🛏️ Ohne Lüften kann sich die Feuchte an kalten Wänden niederschlagen.\nMorgens fünf bis zehn Minuten weit lüften 🪟 möglichst nicht unter sechzehn Grad auskühlen lassen 🌡️ Möbel mit Abstand zur Außenwand 📏\nLüftest du dein Schlafzimmer jeden Morgen? 👇\nStimme: KI 🎙️\n#schlafzimmer #schimmel #alltagswissen #kurzwissen #wohnen",
+  "staffel": 3,
+  "variante": "A",
+  "thema": "Schlafzimmer: Nachts gibst du einen Viertelliter Wasser an die Luft ab",
+  "stil": "text",
+  "cover": "covers/s3_71_schlafzimmernacht.jpg",
+  "name": "Schlafzimmer: Nachts gibst du einen Viertelliter Wasser an die Luft ab",
+  "hook": "fehler"
  }
 ]
