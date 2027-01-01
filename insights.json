@@ -1,9 +1,9 @@
 {
- "abgerufen": "2027-01-01T01:02:01.445254Z",
+ "abgerufen": "2027-01-01T07:44:30.291351Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
-  "media_count": 140,
+  "media_count": 141,
   "username": "short.wissen.to_go"
  },
  "token_info": {
@@ -12,9 +12,28 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A09aJNBHRlASp_6d5R6_"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvjCGkXWOniWQlDuoFuM"
  },
  "reels": [
+  {
+   "id": "18153665905583555",
+   "timestamp": "2027-01-01T07:43:14+0000",
+   "permalink": "https://www.instagram.com/reel/DhpSq-jhkJ9/",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_anfang": "Schimmel an der Wand entfernen: Das Umweltbundesamt nennt al",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17920667562667568",
    "timestamp": "2026-12-31T18:43:53+0000",
@@ -23,15 +42,15 @@
    "comments_count": 0,
    "caption_anfang": "Schimmel am Fensterrahmen kann entstehen, wenn Kondenswasser",
    "insights": {
-    "views": 41,
-    "reach": 36,
+    "views": 63,
+    "reach": 56,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2824,
-    "ig_reels_video_view_total_time": 104491
+    "ig_reels_avg_watch_time": 3764,
+    "ig_reels_video_view_total_time": 214584
    }
   },
   {
