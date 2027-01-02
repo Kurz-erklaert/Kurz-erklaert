@@ -1,0 +1,23 @@
+{
+ "id": "k34_zweitkuehlschrank",
+ "thema": "Alter Zweitkühlschrank im Keller: Was er wirklich kostet",
+ "kategorie": "Energie",
+ "hook": "mythos",
+ "status": "geprueft",
+ "erstellt_am": "2027-01-02",
+ "quellen": [
+  {
+   "titel": "co2online: Stromverbrauch Kühlschrank",
+   "url": "https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/kuehlschrank/"
+  }
+ ],
+ "folien": [
+  {"typ": "cover", "kicker": "Strom sparen", "titel": "Wer den alten Kühlschrank im Keller laufen lässt, glaubt: Der kostet nichts", "text": "Was ein altes Gerät laut co2online wirklich zieht."},
+  {"typ": "punkt", "nr": "1", "titel": "Baujahr 2001: etwa 145 Euro im Jahr", "text": "Ein Kühl-Gefrier-Gerät von 2001 braucht 362 kWh im Jahr. Bei 40 Cent je kWh sind das laut co2online rund 145 Euro."},
+  {"typ": "punkt", "nr": "2", "titel": "Baujahr 2021: etwa 47 Euro im Jahr", "text": "Ein Gerät von 2021 kommt auf 118 kWh im Jahr. Das sind bei 40 Cent je kWh rund 47 Euro."},
+  {"typ": "punkt", "nr": "3", "titel": "Vereist und warm kostet extra", "text": "5 mm Eis im Gefrierfach erhöhen den Verbrauch um rund 30 Prozent. Pro Grad kühlerer Umgebung sinkt er um etwa 3 Prozent."},
+  {"typ": "punkt", "nr": "4", "titel": "Tausch lohnt meist ab etwa 460 kWh", "text": "Bei Kühl-Gefrier-Kombis meist ab etwa 560 kWh im Jahr. Den Verbrauch findest du am Typenschild oder mit einem Messgerät."},
+  {"typ": "schluss", "titel": "Altgerät nicht als Zweitgerät weiterlaufen lassen", "text": "Ein Tausch lohnt laut co2online nur, wenn das alte Gerät fachgerecht entsorgt wird und nicht im Keller weiterläuft."}
+ ],
+ "caption": "Der alte Kühlschrank im Keller kostet nicht nichts. 🧊 Ein Gerät von 2001 zieht etwa 362 kWh, rund 145 Euro im Jahr bei 40 Cent je kWh. Ein Gerät von 2021 nur etwa 47 Euro.\nSpeichern, bevor du den Keller vergisst 🔖\nWie alt ist dein Kühlschrank im Keller? 👇\nQuelle: co2online\n#stromsparen #kühlschrank #energiesparen #alltagswissen #kurzwissen"
+}
