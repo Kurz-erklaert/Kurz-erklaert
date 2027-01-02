@@ -1,5 +1,5 @@
 {
- "abgerufen": "2027-01-02T07:45:21.175697Z",
+ "abgerufen": "2027-01-02T10:59:07.144195Z",
  "konto": {
   "id": "17841408250847845",
   "followers_count": 28,
@@ -12,26 +12,26 @@
   "expires_at": null,
   "data_access_expires_at": null,
   "scopes": null,
-  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7cuAY6wt7GwcUte69dp"
+  "fehler": "{\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuQQ9o3m17JpunP1YOkL"
  },
  "reels": [
   {
    "id": "18102749468476327",
    "timestamp": "2027-01-02T07:44:16+0000",
    "permalink": "https://www.instagram.com/reel/Dhr3lifhyBw/",
-   "like_count": 0,
+   "like_count": 3,
    "comments_count": 0,
    "caption_anfang": "Wäsche bei Frost trocknen: Das Eis in den Fasern wird direkt",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 129,
+    "reach": 110,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7933,
+    "ig_reels_video_view_total_time": 864711
    }
   },
   {
