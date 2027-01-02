@@ -1,0 +1,102 @@
+{
+ "id": "s3_74_stromfresser",
+ "thema": "Stromfresser finden: Messgerät ausleihen",
+ "kategorie": "Energie",
+ "variante": "B",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "So findest du heimliche Stromfresser",
+    "in deiner Wohnung."
+   ],
+   "schluesselwoerter": [
+    "heimliche",
+    "Stromfresser"
+   ]
+  },
+  {
+   "zeilen": [
+    "Ein Strommessgerät zeigt",
+    "den Verbrauch jedes Geräts."
+   ],
+   "schluesselwoerter": [
+    "Strommessgerät",
+    "Verbrauch"
+   ]
+  },
+  {
+   "zeilen": [
+    "Standby läuft rund um die Uhr.",
+    "Zehn Watt: knapp neunzig Kilowattstunden im Jahr.",
+    "Drei Schritte helfen."
+   ],
+   "schluesselwoerter": [
+    "Standby",
+    "Jahr."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Frag nach einem Leihgerät",
+    "bei Verbraucherzentrale, Stadtwerken."
+   ],
+   "schluesselwoerter": [
+    "Leihgerät"
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Steck es zwischen",
+    "Steckdose und Gerät."
+   ],
+   "schluesselwoerter": [
+    "zwischen"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Lies die Watt ab, besonders",
+    "bei Geräten im Dauerbetrieb."
+   ],
+   "schluesselwoerter": [
+    "Watt",
+    "Dauerbetrieb."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Leihen, einstecken, ablesen."
+   ],
+   "schluesselwoerter": [
+    "Leihen",
+    "einstecken",
+    "ablesen."
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Leihen",
+  "einstecken",
+  "ablesen"
+ ],
+ "bildideen": [
+  "Steckdosenleiste mit leuchtenden Standby-Lämpchen, Lupe",
+  "Strommessgerät mit Display zwischen Steckdose und Lampe",
+  "Fernseher im Standby, Uhr, Zahl Zehn Watt",
+  "Leihgerät wird über einen Tresen gereicht",
+  "Messgerät wird in die Steckdose gesteckt, Gerät dahinter",
+  "Display zeigt Watt, Router und Fernseher daneben",
+  "Leihgerät, Steckdose, Display mit Watt"
+ ],
+ "caption": "Stromfresser finden geht mit einem Messgerät, das viele Verbraucherzentralen und Stadtwerke ausleihen 🔌 Auch Standby läuft rund um die Uhr: Zehn Watt sind knapp neunzig Kilowattstunden im Jahr.\nLeihgerät besorgen 📋 zwischen Steckdose und Gerät stecken 🔌 Watt ablesen 📟\nWas frisst bei dir heimlich Strom? 👇\nStimme: KI 🎙️\n#strom #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2027-01-02"
+}

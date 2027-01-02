@@ -1,0 +1,103 @@
+{
+ "id": "s3_73_schimmelbrot",
+ "thema": "Mythos: Schimmel auf dem Brot einfach abschneiden",
+ "kategorie": "Küche",
+ "variante": "A",
+ "stil": "text",
+ "scenes": [
+  {
+   "zeilen": [
+    "Schimmel auf dem Brot abschneiden?",
+    "Das ist der Fehler."
+   ],
+   "schluesselwoerter": [
+    "Fehler."
+   ]
+  },
+  {
+   "zeilen": [
+    "Schimmelpilze wachsen unsichtbar",
+    "tief im weichen Brot."
+   ],
+   "schluesselwoerter": [
+    "unsichtbar",
+    "tief"
+   ]
+  },
+  {
+   "zeilen": [
+    "Auch ihre Gifte verteilen sich im Brot.",
+    "Bei weichen Lebensmitteln schützt nur Wegwerfen.",
+    "Drei Dinge helfen."
+   ],
+   "schluesselwoerter": [
+    "Gifte",
+    "Wegwerfen."
+   ]
+  },
+  {
+   "zeilen": [
+    "Erstens: Wirf weiche Lebensmittel",
+    "mit Schimmel ganz weg."
+   ],
+   "schluesselwoerter": [
+    "ganz",
+    "weg."
+   ]
+  },
+  {
+   "zeilen": [
+    "Zweitens: Riech nicht",
+    "am schimmligen Brot."
+   ],
+   "schluesselwoerter": [
+    "Riech"
+   ]
+  },
+  {
+   "zeilen": [
+    "Drittens: Nur bei Hartkäse am Stück",
+    "schneid die Stelle großzügig weg,",
+    "mindestens einen Zentimeter."
+   ],
+   "schluesselwoerter": [
+    "Hartkäse",
+    "Zentimeter."
+   ]
+  },
+  {
+   "zeilen": [
+    "Merk dir:",
+    "Wegwerfen, nicht riechen, Hartkäse."
+   ],
+   "schluesselwoerter": [
+    "Wegwerfen",
+    "riechen",
+    "Hartkäse"
+   ]
+  }
+ ],
+ "merksatz_woerter": [
+  "Wegwerfen",
+  "riechen",
+  "Hartkäse"
+ ],
+ "bildideen": [
+  "Brotscheibe mit grünem Fleck, Messer daneben, Warnzeichen",
+  "Querschnitt Brot mit unsichtbaren Fäden tief im Inneren",
+  "Brot mit Giftwolken-Symbol, Mülleimer",
+  "Ganzes Brot fällt in den Mülleimer",
+  "Nase vor Brot, durchgestrichen",
+  "Hartkäseblock, Messer schneidet einen Zentimeter großzügig ab",
+  "Mülleimer, durchgestrichene Nase, Hartkäse"
+ ],
+ "caption": "Schimmel auf dem Brot einfach abschneiden? Bei weichen Lebensmitteln ist das der Fehler 🍞 Die Pilze wachsen unsichtbar tief hinein.\nWeiche Lebensmittel mit Schimmel ganz wegwerfen 🗑️ nicht daran riechen 👃 nur Hartkäse am Stück großzügig abschneiden, mindestens einen Zentimeter 🧀\nWirfst du Brot mit Schimmelfleck weg? 👇\nStimme: KI 🎙️\n#schimmel #brot #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [],
+ "status": "skript",
+ "faktencheck": {
+  "ergebnis": "",
+  "notizen": "",
+  "geprueft_am": ""
+ },
+ "erstellt_am": "2027-01-02"
+}

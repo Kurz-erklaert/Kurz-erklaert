@@ -866,6 +866,18 @@
    "thema": "Trockner: Flusensieb nach jeder Ladung leeren",
    "kategorie": "Energie",
    "status": "idee"
+  },
+  {
+   "thema": "Mythos: Schimmel auf dem Brot einfach abschneiden",
+   "kategorie": "Küche",
+   "status": "skript",
+   "skript_id": "s3_73_schimmelbrot"
+  },
+  {
+   "thema": "Stromfresser finden: Messgerät ausleihen",
+   "kategorie": "Energie",
+   "status": "skript",
+   "skript_id": "s3_74_stromfresser"
   }
  ],
  "hinweis": "Skript-Autor ergänzt Ideen (status idee), Skripte (status skript), abgelehnte (status abgelehnt). Genutzte nicht wiederholen."
