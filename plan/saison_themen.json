@@ -1,59 +1,59 @@
 {
- "stand": "2026-12-30",
- "herkunft_hinweis": "Firecrawl (Credits ok, 1899 verbleibend laut plan/firecrawl_guthaben.json vom 29.12.): Google Trends DE Trending Now 168 h (Abruf 30.12.2026; Sturm/Kältewelle +1.000 %, Strompreis +1.000 %, Stromzähler ablesen Silvester +1.000 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom (Abruf 30.12.2026), firecrawl_search zu Verbraucherzentrale, Umweltbundesamt, Stiftung Warentest, co2online-nahen Ratgebern. Vorherige Runde: Wasserrohrbruch, Räuchern, Fensterrahmen, Warmwasser60 sind als Skripte s3_63 bis s3_66 produziert und entfallen; Schlafzimmer und Eisblumen bleiben offen. Bewusst nicht aufgenommen: Zählerfoto/Silvester-Strom (bereits produziert), Gaspreiserhöhung 1.1.2027, Strom-Steuer, Wohngeld (Finanz-/Rechtsberatung), Feuerwerk, Strangregulierventil und Heizungsmarken (zu technisch), Schimmelsprays/Chlorreiniger (Produktwerbung). Die drei Schimmel-/Feuchte-Themen (Schlafzimmer, Eisblumen, Schimmelgröße) nicht direkt nacheinander veröffentlichen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Quelle belegen.",
+ "stand": "2027-01-02",
+ "herkunft_hinweis": "Firecrawl (Guthaben 1899 laut plan/firecrawl_guthaben.json vom 01.01.2027, Abruf 02.01.2027): Google Trends DE Trending Now 168 h (Schneechaos Deutschland +1.000 %, DWD Unwetterwarnung +1.000 %, Stromausfall Frankreich +300 %, Ölpreis/Heizöl +200 %, Spritpreise +400 %), related_queries 1 Monat für Schimmel, Heizung, Lüften, Strom (Breakout: 'was passiert wenn man schimmel isst', 'richtiges lüften im winter', 'strom ablesen 31.12', 'strom live de'; 'pinker schimmel' +2.800 %), firecrawl_search zu BfR, Verbraucherzentrale, co2online, Stromfahnder. Vorherige Runde (30.12.) ist komplett als Skripte s3_67 bis s3_72 produziert, bis auf Wasserschale (übernommen). Bewusst nicht aufgenommen: Sturm/Balkon sichern (Sturm klingt am 02.01. ab, nicht mehr aktuell), Strom-Steuer, Heizkosten-Nachzahlung, CO2-Preis, Spritpreise (Finanz-/Rechtsberatung bzw. kein Bildthema), Chlor/Fruchtsäure gegen Schimmel (Produktwerbung, Sicherheitsrisiko), Thermostat Stufe 5 und Heizkörper freihalten (bereits produziert). Die beiden Kühlgeräte-Themen (Frost-Garage und Zweitgerät) nicht direkt nacheinander veröffentlichen; Schimmel-Themen (Lebensmittel, rosa Belag) ebenfalls auseinanderziehen. Zahlen im Faktenkern vom Faktenprüfer mit eigener Primärquelle belegen; wo das nicht gelingt, Thema streichen.",
  "themen": [
   {
-   "thema": "Schlafzimmer: Nachts steckt ein Viertelliter Wasser in der Luft",
-   "anlass": "'hohe luftfeuchtigkeit im schlafzimmer trotz lüften' Breakout und 'schimmel in der ecke trotz lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 28.12.2026)",
-   "bis_datum": "2027-01-10",
-   "hook_idee": "Du lüftest und hast trotzdem Schimmel? Dein Bett macht nachts Wasser.",
-   "faktenkern": "Pro Nacht gibt jeder Mensch etwa einen Viertelliter Wasser an die Raumluft ab; deshalb Schlafzimmer morgens 5 bis 10 Minuten weit öffnen und die Tür zu kühleren Schlafzimmern geschlossen halten, damit warme feuchte Luft aus anderen Räumen dort nicht kondensiert.",
-   "quelle_hinweis": "umweltbundesamt.de 'Richtig Heizen, Schimmelbildung vermeiden' (Viertelliter pro Person und Nacht); umweltbundesamt.de 'Wie lüfte ich richtig?'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Eisblumen am Fenster: Warnzeichen für feuchte Raumluft",
-   "anlass": "'kältewelle' +1.000 % und 'wetter januar' als verwandte Suche (Trending DE, Abruf 28.12.2026); Frostwetter Anfang Januar (Kalender)",
-   "bis_datum": "2027-01-12",
-   "hook_idee": "Eisblumen am Fenster sehen schön aus. Sie sagen dir etwas Unschönes.",
-   "faktenkern": "Eisblumen entstehen, wenn feuchte Raumluft an einer sehr kalten Scheibe gefriert; viel Feuchte im Raum fördert Schimmel, deshalb stoßlüften und Luftfeuchte unter etwa 65 bis 70 Prozent halten. Faktenprüfer prüft, ob die Entstehung mit eigener Quelle belegbar ist, sonst Thema streichen.",
-   "quelle_hinweis": "umweltbundesamt.de 'Richtiges Lüften beugt Schimmel vor' (Luftfeuchte 65 bis 70 Prozent); vzth.de 'Nasse Fenster in der Wohnung'",
-   "herkunft": "firecrawl"
-  },
-  {
-   "thema": "Schimmel an der Wand: Ab einem halben Quadratmeter nicht selbst putzen",
-   "anlass": "'wie sieht schimmel an der wand aus' +2.850 %, 'hausmittel gegen schimmel an der wand' Breakout (+8.300), 'schimmel wand entfernen hausmittel' +200 % (related_queries Schimmel, 1 Monat, Abruf 30.12.2026)",
-   "bis_datum": "2027-01-08",
-   "hook_idee": "Schwarzer Fleck an der Wand? Ab dieser Größe darfst du nicht selbst ran.",
-   "faktenkern": "Das Umweltbundesamt zieht die Grenze bei etwa 0,5 Quadratmetern (rund 70 mal 70 Zentimeter): Kleinere, nur oberflächliche Stellen kann man selbst feucht entfernen (Handschuhe, FFP2-Maske), größere Flächen gehören zum Fachbetrieb. Bei Unsicherheit: Fachbetrieb fragen.",
-   "quelle_hinweis": "umweltbundesamt.de Schimmelpilz-Leitfaden (Befall kleiner 0,5 m² selbst, größer Fachfirma); verbraucherzentrale.de 'Schimmel an der Wand entfernen: Das können Sie tun'",
-   "herkunft": "firecrawl"
-  },
-  {
    "thema": "Mythos: Wasserschale am Heizkörper macht die Luft feuchter",
-   "anlass": "'richtiges lüften im winter' Breakout (+6.050), 'fensterstopper lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 30.12.2026); trockene Heizungsluft in aktuellen Ratgebern (Stiftung Warentest Luftbefeuchter-Test 17.11.2026)",
+   "anlass": "'richtiges lüften im winter' Breakout und 'fensterstopper lüften' Breakout (related_queries Lüften, 1 Monat, Abruf 02.01.2027); Frostwetter und trockene Heizungsluft (Kalender, Anfang Januar)",
    "bis_datum": "2027-01-10",
    "hook_idee": "Wasserschale auf die Heizung? Bringt fast nichts. Und was dann?",
    "faktenkern": "Wasserschalen und Verdunster am Heizkörper erhöhen die Luftfeuchte nur gering; Ziel laut Umweltbundesamt und Verbraucherzentrale sind 40 bis 60 Prozent. Erst mit einem Hygrometer messen, im Winter nicht dauerhaft über 50 bis 60 Prozent steigen lassen (Schimmelgefahr).",
-   "quelle_hinweis": "umweltbundesamt.de 'Wie lüfte ich richtig?' (40 bis 60 Prozent); verbraucherzentrale.de 'Heizen und Lüften: So geht's richtig'; test.de Luftbefeuchter-Test",
+   "quelle_hinweis": "umweltbundesamt.de 'Wie lüfte ich richtig?' (40 bis 60 Prozent); verbraucherzentrale.de 'Heizen und Lüften'",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Kaffeemaschine: Warmhalteplatte aus, Kaffee in die Thermoskanne",
-   "anlass": "'strom sparen' +50 %, 'strompreis' +1.000 % Trending DE (29.12.2026), Strom-Steuer/Preisdebatte zum Jahreswechsel; Neujahrsvorsätze Energie sparen (Kalender)",
-   "bis_datum": "2027-01-06",
-   "hook_idee": "Dein Kaffee wird warm gehalten. Dein Stromzähler dreht mit.",
-   "faktenkern": "Eine elektrische Warmhalteplatte läuft mit rund 80 bis 100 Watt weiter, nachdem der Kaffee durch ist; bei etwa zwei Stunden täglich nennt Stiftung Warentest rund 17 Euro Strom im Jahr. Die Verbraucherzentrale empfiehlt die Thermoskanne statt Warmhalteplatte.",
-   "quelle_hinweis": "verbraucherzentrale.de Energieberatung 'Strom sparen zuhause' (Kaffeemaschine: Thermoskanne statt Warmhalteplatte); energieverbraucher.de Energietipp 42; Stiftung Warentest (ca. 17 Euro im Jahr, Faktenprüfer mit Primärquelle belegen)",
+   "thema": "Mythos: Schimmel auf dem Brot einfach abschneiden",
+   "anlass": "'was passiert wenn man schimmel isst' Breakout (+8.950 %) und Schimmel-Suchen insgesamt stark steigend (related_queries Schimmel, 1 Monat, Abruf 02.01.2027); Reste-Zeit nach den Feiertagen",
+   "bis_datum": "2027-01-09",
+   "hook_idee": "Schimmelstelle abschneiden und den Rest essen? Genau das ist der Fehler.",
+   "faktenkern": "Das BfR rät: Bei weichen, wasserreichen Lebensmitteln wie Brot, Obst, Marmelade oder Joghurt das ganze Lebensmittel wegwerfen, weil Schimmelpilze und ihre Gifte tief eindringen; nur bei Hartkäse und Salami am Stück die befallene Stelle großzügig (mindestens 1 cm) entfernen.",
+   "quelle_hinweis": "bfr.bund.de 'Schimmelpilze in Lebensmitteln – Gesundheitliche Risiken und wie sie sich vermeiden lassen'; BfR-Flyer 'Schimmelpilzgifte in Lebensmitteln'; verbraucherzentrale.de 'Tipps zur Haltbarkeit und Lagerung von Lebensmitteln' (Stand 23.11.2026)",
    "herkunft": "firecrawl"
   },
   {
-   "thema": "Mythos: Bei Frost trocknet keine Wäsche draußen",
-   "anlass": "'kältewelle', 'wetter januar', 'schnee silvester' als verwandte Suchen zu 'sturm' (Trending DE, Anstieg 1.000 %, 29.12.2026); Frostwetter Anfang Januar; Trocknen im Winter in aktuellen Ratgebern (ZDFheute 21.11.2026)",
-   "bis_datum": "2027-01-13",
-   "hook_idee": "Wäsche gefriert draußen steif? Sie trocknet trotzdem. Warum?",
-   "faktenkern": "Bei Frost trocknet Wäsche im Freien durch Sublimation: Das Eis in den Fasern verdunstet direkt in die Luft (DWD), am besten bei trockener Luft und leichtem Wind, nicht bei Nebel oder Regen; gefrorene Wäsche nicht gewaltsam abziehen. Spart Trocknerstrom und Zimmerfeuchte.",
-   "quelle_hinweis": "zdfheute.de 'Wäsche im Winter: Tipps für das Trocknen' (21.11.2026); Deutscher Wetterdienst (Sublimation); umweltbundesamt.de Wäsche trocknen",
+   "thema": "Stromfresser finden: Messgerät gibt es kostenlos zum Ausleihen",
+   "anlass": "'strom ablesen 31.12' Breakout (+18.850 %), 'strompreis' +1.000 % Trending DE, Neujahrsvorsätze Energie sparen (related_queries Strom, 1 Monat, Abruf 02.01.2027)",
+   "bis_datum": "2027-01-08",
+   "hook_idee": "Was frisst bei dir heimlich Strom? Das Messgerät dafür kostet oft nichts.",
+   "faktenkern": "Viele Verbraucherzentralen, Stadtwerke und Bibliotheken verleihen Strommessgeräte meist kostenlos oder gegen Pfand; zwischen Steckdose und Gerät gesteckt zeigt es Watt und Kosten. Faustregel: Ein Gerät mit 10 Watt Dauerverbrauch kostet bei etwa 37 Cent je kWh rund 32 Euro im Jahr.",
+   "quelle_hinweis": "verbraucherzentrale.de Energieberatung (Leihgeräte, je nach Beratungsstelle); co2online.de 'Stromverbrauch messen'; Rechnung 10 W x 8.760 h = 87,6 kWh",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Kühlschrank in kalter Garage: Bei Frost macht er schlapp",
+   "anlass": "Frost und Kältewelle Anfang Januar ('kältewelle', 'wetter januar' als verwandte Suchen zu Schneechaos Deutschland, Trending DE +1.000 %, Abruf 02.01.2027)",
+   "bis_datum": "2027-01-12",
+   "hook_idee": "Zweiter Kühlschrank in der Garage? Bei Frost kann er kaputtgehen.",
+   "faktenkern": "Kühl- und Gefriergeräte sind für einen Umgebungsbereich gebaut (Klimaklasse auf dem Typenschild, z. B. SN ab +10 °C); in unbeheizten Garagen oder Kellern unter diesem Wert kann das Gerät nicht mehr zuverlässig kühlen und Lebensmittel können verderben oder frieren. Faktenprüfer belegt die Klimaklassen-Grenzen mit Hersteller- oder Normquelle, sonst Thema streichen.",
+   "quelle_hinweis": "Typenschild-Hinweis Klimaklasse (Herstellerangaben, z. B. Bosch/Miele-Ratgeber); verbraucherzentrale.de Kühlgeräte-Standort",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Rosa Schimmel im Bad? Meist gar kein Schimmel",
+   "anlass": "'pinker schimmel' +2.800 %, 'was tun gegen schimmel an der wand' +3.050 % (related_queries Schimmel, 1 Monat, Abruf 02.01.2027)",
+   "bis_datum": "2027-01-11",
+   "hook_idee": "Rosa Schimmel in der Dusche? Das ist oft gar keiner.",
+   "faktenkern": "Ein rosa, schmieriger Belag an Silikonfuge, Duschvorhang oder Abfluss ist meist ein Bakterien-Biofilm (häufig Serratia marcescens), kein Schimmelpilz; er entsteht bei Dauerfeuchte plus Seifenresten. Abziehen, trocknen und lüften beugen vor (Luftfeuchte im Bad 40 bis 60 Prozent). Bei Unsicherheit oder geschwächtem Immunsystem: Fachleute fragen.",
+   "quelle_hinweis": "Faktenprüfer mit Primärquelle belegen (z. B. Umweltbundesamt/Robert Koch-Institut zu Serratia marcescens, UBA Schimmelleitfaden für Luftfeuchte); bis dahin nur Ratgeberseiten gefunden",
+   "herkunft": "firecrawl"
+  },
+  {
+   "thema": "Zweitkühlschrank im Keller: Stilllegen spart Geld",
+   "anlass": "Neujahrsvorsätze Energie sparen, 'strompreis' +1.000 % Trending DE (29.12.2026), Strom sparen steigend (Trending DE, Abruf 02.01.2027)",
+   "bis_datum": "2027-01-14",
+   "hook_idee": "Der alte Kühlschrank im Keller kostet dich mehr als du denkst.",
+   "faktenkern": "Ein altes Zweit-Kühl- oder Gefriergerät, das nur wenig genutzt wird, läuft rund um die Uhr; co2online nennt für das Stilllegen ein Sparpotenzial von rund 230 Euro im Jahr. Vorher prüfen, ob es wirklich gebraucht wird.",
+   "quelle_hinweis": "co2online.de Zweitgeräte/Stromspartipps (Faktenprüfer: Zahl 230 Euro mit Primärquelle und Strompreis-Stand belegen, sonst ohne Zahl)",
    "herkunft": "firecrawl"
   }
  ]
