@@ -39,7 +39,7 @@
   {
    "zeilen": [
     "Erstens: Frag nach einem Leihgerät",
-    "bei Verbraucherzentrale, Stadtwerken."
+    "bei der Verbraucherzentrale."
    ],
    "schluesselwoerter": [
     "Leihgerät"
@@ -85,18 +85,23 @@
   "Steckdosenleiste mit leuchtenden Standby-Lämpchen, Lupe",
   "Strommessgerät mit Display zwischen Steckdose und Lampe",
   "Fernseher im Standby, Uhr, Zahl Zehn Watt",
-  "Leihgerät wird über einen Tresen gereicht",
+  "Leihgerät wird an einem Beratungsschalter übergeben",
   "Messgerät wird in die Steckdose gesteckt, Gerät dahinter",
   "Display zeigt Watt, Router und Fernseher daneben",
   "Leihgerät, Steckdose, Display mit Watt"
  ],
- "caption": "Stromfresser finden geht mit einem Messgerät, das viele Verbraucherzentralen und Stadtwerke ausleihen 🔌 Auch Standby läuft rund um die Uhr: Zehn Watt sind knapp neunzig Kilowattstunden im Jahr.\nLeihgerät besorgen 📋 zwischen Steckdose und Gerät stecken 🔌 Watt ablesen 📟\nWas frisst bei dir heimlich Strom? 👇\nStimme: KI 🎙️\n#strom #stromsparen #alltagswissen #kurzwissen #energiesparen",
- "quellen": [],
- "status": "skript",
+ "caption": "Stromfresser finden geht mit einem Messgerät, das die Energieberatung der Verbraucherzentrale verleiht 🔌 Auch Standby läuft rund um die Uhr: Zehn Watt sind knapp neunzig Kilowattstunden im Jahr.\nLeihgerät besorgen 📋 zwischen Steckdose und Gerät stecken 🔌 Watt ablesen 📟\nWas frisst bei dir heimlich Strom? 👇\nStimme: KI 🎙️\n#strom #stromsparen #alltagswissen #kurzwissen #energiesparen",
+ "quellen": [
+  {
+   "titel": "Verbraucherzentrale Energieberatung: Die heimlichen Strommonster in Ihrer Wohnung (28.08.2025)",
+   "url": "https://verbraucherzentrale-energieberatung.de/kuehlschrank-trockner-durchlauferhitzer-die-heimlichen-strommonster-in-ihrer-wohnung/"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "Verbraucherzentrale Energieberatung: verleiht kostenlos Strommessgeräte zur Prüfung einzelner Geräte; Fernseher, Router u. a. verbrauchen im Standby Strom. Rechnung 10 W x 8760 h = 87,6 kWh ('knapp neunzig' stimmt). Geändert: 'Stadtwerke' entfernt (Verleih dort in Quellen nicht belegt), nur Verbraucherzentrale genannt (Video und Caption). Kein Eingriff in Strom nötig, Messgerät wird nur eingesteckt.",
+  "geprueft_am": "2027-01-02"
  },
  "erstellt_am": "2027-01-02"
 }

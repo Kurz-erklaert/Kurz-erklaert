@@ -26,8 +26,8 @@
   },
   {
    "zeilen": [
-    "Auch ihre Gifte verteilen sich im Brot.",
-    "Bei weichen Lebensmitteln schützt nur Wegwerfen.",
+    "Sie können auch Gifte bilden.",
+    "Bei Brot hilft nur Wegwerfen.",
     "Drei Dinge helfen."
    ],
    "schluesselwoerter": [
@@ -37,8 +37,8 @@
   },
   {
    "zeilen": [
-    "Erstens: Wirf weiche Lebensmittel",
-    "mit Schimmel ganz weg."
+    "Erstens: Wirf Brot mit Schimmel",
+    "ganz weg."
    ],
    "schluesselwoerter": [
     "ganz",
@@ -47,39 +47,39 @@
   },
   {
    "zeilen": [
-    "Zweitens: Riech nicht",
-    "am schimmligen Brot."
+    "Zweitens: Wirf auch Schnittbrot",
+    "komplett weg."
    ],
    "schluesselwoerter": [
-    "Riech"
+    "Schnittbrot",
+    "komplett"
    ]
   },
   {
    "zeilen": [
-    "Drittens: Nur bei Hartkäse am Stück",
-    "schneid die Stelle großzügig weg,",
-    "mindestens einen Zentimeter."
+    "Drittens: Nur Hartkäse am Stück",
+    "schneid großzügig aus."
    ],
    "schluesselwoerter": [
     "Hartkäse",
-    "Zentimeter."
+    "großzügig"
    ]
   },
   {
    "zeilen": [
     "Merk dir:",
-    "Wegwerfen, nicht riechen, Hartkäse."
+    "Brot, Schnittbrot, Hartkäse."
    ],
    "schluesselwoerter": [
-    "Wegwerfen",
-    "riechen",
+    "Brot",
+    "Schnittbrot",
     "Hartkäse"
    ]
   }
  ],
  "merksatz_woerter": [
-  "Wegwerfen",
-  "riechen",
+  "Brot",
+  "Schnittbrot",
   "Hartkäse"
  ],
  "bildideen": [
@@ -87,17 +87,26 @@
   "Querschnitt Brot mit unsichtbaren Fäden tief im Inneren",
   "Brot mit Giftwolken-Symbol, Mülleimer",
   "Ganzes Brot fällt in den Mülleimer",
-  "Nase vor Brot, durchgestrichen",
-  "Hartkäseblock, Messer schneidet einen Zentimeter großzügig ab",
-  "Mülleimer, durchgestrichene Nase, Hartkäse"
+  "Aufgeschnittenes Schnittbrot mit Schimmelfleck fällt in den Mülleimer",
+  "Hartkäseblock, Messer schneidet großzügig um die Stelle herum",
+  "Brot, Schnittbrot, Hartkäseblock als drei Symbole"
  ],
- "caption": "Schimmel auf dem Brot einfach abschneiden? Bei weichen Lebensmitteln ist das der Fehler 🍞 Die Pilze wachsen unsichtbar tief hinein.\nWeiche Lebensmittel mit Schimmel ganz wegwerfen 🗑️ nicht daran riechen 👃 nur Hartkäse am Stück großzügig abschneiden, mindestens einen Zentimeter 🧀\nWirfst du Brot mit Schimmelfleck weg? 👇\nStimme: KI 🎙️\n#schimmel #brot #alltagswissen #kurzwissen #küchentipps",
- "quellen": [],
- "status": "skript",
+ "caption": "Schimmel auf dem Brot einfach abschneiden? Das ist der Fehler 🍞 Die Pilze wachsen unsichtbar tief hinein.\nBrot mit Schimmel ganz wegwerfen 🗑️ auch Schnittbrot komplett 🍞 nur Hartkäse am Stück großzügig ausschneiden 🧀\nWirfst du Brot mit Schimmelfleck weg? 👇\nStimme: KI 🎙️\n#schimmel #brot #alltagswissen #kurzwissen #küchentipps",
+ "quellen": [
+  {
+   "titel": "BfR: Schimmelpilze in Lebensmitteln – Gesundheitliche Risiken und wie sie sich vermeiden lassen (FAQ, 11.03.2026)",
+   "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+  },
+  {
+   "titel": "LGL Bayern: Schimmelbefall bei Lebensmitteln – Was ist zu tun?",
+   "url": "https://www.lgl.bayern.de/lebensmittel/hygiene/verderb/et_schimmelpilzbefall.htm"
+  }
+ ],
+ "status": "geprueft",
  "faktencheck": {
-  "ergebnis": "",
-  "notizen": "",
-  "geprueft_am": ""
+  "ergebnis": "ok",
+  "notizen": "BfR: verschimmelte Lebensmittel (u. a. Brot) entsorgen, Schimmel dringt tief ein, Mykotoxine können gesundheitsschädlich sein. LGL Bayern: bei sichtbarem Schimmel ganzes Brot wegwerfen, auch Schnittbrot; Hartkäse am Stück: großzügiges Ausschneiden reicht. Geändert: Tipp 'nicht riechen' entfernt (in Quellen nicht belegt, ersetzt durch Schnittbrot); 'mindestens einen Zentimeter' entfernt (Quellen nennen nur 'großzügig'); 'Gifte verteilen sich' abgeschwächt zu 'können Gifte bilden' (BfR); 'weiche Lebensmittel' auf Brot eingegrenzt, Merkwörter angepasst.",
+  "geprueft_am": "2027-01-02"
  },
  "erstellt_am": "2027-01-02"
 }
