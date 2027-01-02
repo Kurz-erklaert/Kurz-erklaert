@@ -822,5 +822,16 @@
   "cover": "covers/s3_71_schlafzimmernacht.jpg",
   "name": "Schlafzimmer: Nachts gibst du einen Viertelliter Wasser an die Luft ab",
   "hook": "fehler"
+ },
+ {
+  "video": "videos/s3_74_stromfresser.mp4",
+  "caption": "Stromfresser finden geht mit einem Messgerät, das die Energieberatung der Verbraucherzentrale verleiht 🔌 Auch Standby läuft rund um die Uhr: Zehn Watt sind knapp neunzig Kilowattstunden im Jahr.\nLeihgerät besorgen 📋 zwischen Steckdose und Gerät stecken 🔌 Watt ablesen 📟\nWas frisst bei dir heimlich Strom? 👇\nStimme: KI 🎙️\n#strom #stromsparen #alltagswissen #kurzwissen #energiesparen",
+  "staffel": 3,
+  "variante": "B",
+  "thema": "Stromfresser finden: Messgerät ausleihen",
+  "stil": "text",
+  "cover": "covers/s3_74_stromfresser.jpg",
+  "name": "Stromfresser finden: Messgerät ausleihen",
+  "hook": "versprechen"
  }
 ]
